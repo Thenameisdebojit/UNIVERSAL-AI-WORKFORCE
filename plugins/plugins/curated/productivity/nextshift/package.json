@@ -1,0 +1,13 @@
+{
+  "name": "nextshift",
+  "version": "0.1.1",
+  "private": true,
+  "description": "Claude Code plugin: resume exactly where the last session stopped.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "name": "agentsys",
+  "description": "11 specialized plugins for AI workflow automation - GitHub issue queue for native agents, slop detection, negative behavior memory, skill and system prompt curation, topic research, agent config linting, workflow pattern learning, Zig language support, Mojo language support, and Ada/SPARK language support",
+  "version": "6.1.1",
+  "owner": {
+    "name": "Avi Fenesh",
+    "url": "https://github.com/avifenesh"
+  },
+  "repository": "https://github.com/agent-sh/agentsys",
+  "keywords": [
+    "ai",
+    "llm",
+    "agents",
+    "agentic",
+    "claude-code",
+    "opencode",
+    "codex",
+    "mcp",
+    "automation",
+    "workflow",
+    "code-review",
+    "multi-agent"
+  ],
+  "plugins": [
+    {
+      "name": "foreman",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/agent-sh/foreman.git",
+        "commit": "01a4964590072a747658741c26a3d306129b236d",
+        "sha": "01a4964590072a747658741c26a3d306129b236d"
+      },
+      "description": "GitHub issues as a task queue for native agents: pick, claim, worktree workers, Revuto findings, land through the repo's own land command",
+      "version": "0.1.5",
+      "category": "productivity",
+      "homepage": "https://github.com/agent-sh/foreman"
+    },
+    {
+      "name": "deslop",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/agent-sh/deslop.git",
+        "commit": "5b67bf191c135d8afc3ef3448a1a503078902a1c",
+        "sha": "5b67bf191c135d8afc3ef3448a1a503078902a1c"
+      },
+      "description": "3-phase AI slop detection: regex patterns (HIGH), multi-pass analyzers (MEDIUM), CLI tools (LOW)",
+      "version": "1.3.0",
+      "category": "development",
+      "homepage": "https://github.com/agent-sh/deslop"
+    },
+    {
+      "name": "skill-curator",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/agent-sh/skill-curator.git",
+        "ref": "v1.2.0",
+        "commit": "62f7a2682b3d04830abfbd72c163dada97e875de",
+        "sha": "62f7a2682b3d04830abfbd72c163dada97e875de"
+      },
+      "description": "Canonical guidance for writing, reviewing, and maintaining production-grade SKILL.md files across agent tools",
+      "version": "1.2.0",
+      "category": "development",
+      "homepage": "https://github.com/agent-sh/skill-curator"
+    },
+    {
+      "name": "system-prompt-curator",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/agent-sh/system-prompt-curator.git",
+        "ref": "v2.1.0",
+        "commit": "b51039f4dbc53229c3cfd310293ee34bec4a90e7",
+        "sha": "b51039f4dbc53229c3cfd310293ee34bec4a90e7"
+      },
+      "description": "Production-grade system prompt curation for autonomous coding agents and multi-agent orchestration",
+      "version": "2.1.0",
+      "category": "development",
+      "homepage": "https://github.com/agent-sh/system-prompt-curator"
+    },
+    {
+      "name": "learn",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/agent-sh/learn.git",
+        "commit": "37e674dce2be988b1709055d08793c16c99987b9",
+        "sha": "37e674dce2be988b1709055d08793c16c99987b9"
+      },
+      "description": "Research topics online and create comprehensive learning guides with RAG-optimized indexes",
+      "version": "1.3.0",
+      "category": "productivity",
+      "homepage": "https://github.com/agent-sh/learn"
+    },
+    {
+      "name": "banthis",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/agent-sh/banthis.git",
+        "ref": "v0.6.0",
+        "commit": "700cb0eea3f9de83d22724d6de38b01f7971cf1f",
+        "sha": "700cb0eea3f9de83d22724d6de38b01f7971cf1f"
+      },
+      "description": "Durable negative behavior memory: persist user-defined banned agent behaviors into CLAUDE.md or AGENTS.md",
+      "version": "0.6.0",
+      "category": "productivity",
+      "homepage": "https://github.com/agent-sh/banthis"
+    },
+    {
+      "name": "agnix",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/agent-sh/agnix.git",
+        "path": "plugin",
+        "commit": "2c0e4efede3181599eca37619e8067ae2d941c00",
+        "sha": "2c0e4efede3181599eca37619e8067ae2d941c00"
+      },
+      "description": "Lint agent configuration files (SKILL.md, CLAUDE.md, hooks, MCP) against 455 rules across 10+ AI tools",
+      "version": "0.57.0",
+      "category": "development",
+      "homepage": "https://github.com/agent-sh/agnix"
+    },
+    {
+      "name": "skillers",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/agent-sh/skillers.git",
+        "commit": "682e3355bdede71bfbdc3cc61e8f3ddf461a3c56",
+        "sha": "682e3355bdede71bfbdc3cc61e8f3ddf461a3c56",
+        "ref": "v0.3.0"
+      },
+      "description": "Learn from workflow patterns across sessions and suggest skills, hooks, and agents to automate repetitive work",
+      "version": "0.3.0",
+      "category": "productivity",
+      "homepage": "https://github.com/agent-sh/skillers"
+    },
+    {
+      "name": "zig-lsp",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/agent-sh/zig-lsp.git",
+        "commit": "ecf32677d7bb3cc8e28112bb3c70dd7809a3aea7",
+        "sha": "ecf32677d7bb3cc8e28112bb3c70dd7809a3aea7"
+      },
+      "description": "Zig language server for Claude Code via ZLS - automatic diagnostics after every edit, jump-to-definition, find-references, and hover. Requires zls in PATH",
+      "version": "0.1.1",
+      "category": "development",
+      "homepage": "https://github.com/agent-sh/zig-lsp"
+    },
+    {
+      "name": "mojo",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/agent-sh/mojo.git",
+        "ref": "v0.3.0",
+        "commit": "f6bac33ff5fa61f0fcf87349a5213758cb1f4dc4",
+        "sha": "f6bac33ff5fa61f0fcf87349a5213758cb1f4dc4"
+      },
+      "description": "Teach agents to write idiomatic, correct, performant, current Mojo (v1.0.0b1) - syntax, ownership and CPU/memory optimization (copies, SIMD, vectorize/parallelize), GPU kernels (DeviceContext/LayoutTensor), and Mojo/Python interop; prevents stale pre-2025 syntax",
+      "version": "0.3.0",
+      "category": "development",
+      "homepage": "https://github.com/agent-sh/mojo"
+    },
+    {
+      "name": "ada-spark",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/agent-sh/ada-spark.git",
+        "ref": "v0.2.0",
+        "commit": "cecb406acd326db38efac7fd475e846fd3541d24",
+        "sha": "cecb406acd326db38efac7fd475e846fd3541d24"
+      },
+      "description": "Teach agents to write idiomatic, correct, current Ada and SPARK (Ada 2022) - contracts (aspects, Pre'Class), the Alire ecosystem, SPARK proof (AoRTE, assurance levels, ownership/borrow), embedded (Ravenscar/Jorvik), and GNAT/GNAT SAS tooling; blocks stale pre-2022 advice (GNAT Community, pragma contracts, CodePeer)",
+      "version": "0.2.0",
+      "category": "development",
+      "homepage": "https://github.com/agent-sh/ada-spark"
+    }
+  ]
+}

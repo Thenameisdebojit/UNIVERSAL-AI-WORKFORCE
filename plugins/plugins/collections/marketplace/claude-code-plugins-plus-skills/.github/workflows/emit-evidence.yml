@@ -1,0 +1,617 @@
+# ── Emit this repo's own signed testing evidence for the labs dashboard ──
+#
+# PURELY ADDITIVE workflow: no existing workflow, gate, or branch-protection
+# context changes. It is NOT a PR check; required contexts remain
+# ci-required, gitleaks and the independent skill-conform.
+#
+# Run after main validation completes, rather than allocating a runner while
+# validation runs. workflow_run must be this repository's main push at the same
+# immutable SHA as the emitting workflow context for gate-only evidence.
+# Cowork observations may use an older main deployment under current controls;
+# they require the exact authenticated deployment attempt and served source.
+# Why protected-main identity (not tag/release triggered):
+#   (a) release.yml here is workflow_dispatch-only and pushes its tags/releases
+#       with GITHUB_TOKEN — and GITHUB_TOKEN-created refs SUPPRESS downstream
+#       workflow triggers, so a tag/release-triggered emit could never fire;
+#   (b) a dispatched release runs at refs/heads/main anyway, so a branch-ref
+#       OIDC subject is what the identity would pin to regardless;
+#   (c) per-package npm releases pollute `releases/latest` (100/100 recent),
+#       so the manifest lives on a FIXED rolling prerelease (`evidence-latest`)
+#       instead — prerelease so it never becomes the repo's `latest`.
+#
+# What it does (fail-closed at every step):
+#   1. re-runs two deterministic validation steps and records the exact
+#      completed protected-branch contexts for this source SHA:
+#      `ci-required`, `gitleaks`, and `skill-conform`;
+#   2. shapes each outcome into a kernel gate-result/v1 row wrapped in a kernel
+#      EvidenceBundle, validated against @intentsolutions/core@0.10.0 — the
+#      EXACT version the dashboard verifies with (ci/emit-evidence/);
+#   3. keyless-signs each bundle's canonical bytes with cosign (Fulcio OIDC +
+#      production Rekor), then verifies every signature back in-repo;
+#   4. assembles report-manifest.json and uploads it onto the rolling
+#      `evidence-latest` prerelease (--clobber).
+#
+# The dashboard fetches:
+#   releases/download/evidence-latest/report-manifest.json
+# and pins these OIDC claims for the `ccp` row:
+#   issuer      https://token.actions.githubusercontent.com
+#   subject     repo:jeremylongshore/tons-of-skills-marketplace:ref:refs/heads/main
+#   workflowRef jeremylongshore/tons-of-skills-marketplace/.github/workflows/emit-evidence.yml@refs/heads/main
+name: Emit signed evidence manifest
+
+on:
+  workflow_run:
+    workflows: [Validate Plugins, Deploy tonsofskills.com to VPS]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      cosign_v3_trial:
+        description: 'Cosign v3.0.6 trial: public keyless signing, no release publication. Requires the owner-review environment.'
+        type: boolean
+        default: false
+        required: false
+      approved_source_sha:
+        description: 'For a v3 trial, the exact main SHA approved by the owner; mismatch fails before signing.'
+        type: string
+        default: ''
+        required: false
+
+concurrency:
+  group: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.path == '.github/workflows/deploy-vps.yml' && format('cowork-publication-{0}-{1}', github.event.workflow_run.id, github.event.workflow_run.run_attempt) || github.event_name == 'workflow_dispatch' && inputs.cosign_v3_trial && format('cosign-v3-trial-{0}', github.run_id) || 'emit-evidence' }}
+  cancel-in-progress: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.path != '.github/workflows/deploy-vps.yml' }}
+
+permissions: {} # default-deny; the job grants exactly what it needs
+
+jobs:
+  emit:
+    name: Emit signed gate-result evidence for the dashboard
+    # Claims must pin refs/heads/main — a dispatch from any other ref would
+    # produce an unverifiable manifest, so guard instead of emitting one.
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      !(github.event_name == 'workflow_dispatch' && inputs.cosign_v3_trial) &&
+      (github.event_name != 'workflow_run' ||
+       (github.event.workflow_run.name == 'Validate Plugins' &&
+        github.event.workflow_run.path == '.github/workflows/validate-plugins.yml' &&
+        github.event.workflow_run.event == 'push' &&
+        github.event.workflow_run.conclusion == 'success' &&
+        github.event.workflow_run.head_branch == 'main' &&
+        github.event.workflow_run.head_repository.full_name == github.repository &&
+        github.event.workflow_run.head_sha == github.sha))
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      checks: read # read the three exact protected-branch contexts at this SHA
+      contents: write # create/upload the rolling evidence-latest release
+      id-token: write # cosign keyless (Fulcio OIDC)
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@0977fd99725f1db4007ccb2928dbb4e90d06cc86 # v6
+
+      - name: Setup Node.js
+        uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        with:
+          # Node >= 22.6 — the emit scripts run under --experimental-strip-types
+          # (TS without a build step), which Node 20 does NOT support.
+          node-version: 22
+
+      - name: Install cosign
+        uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6 # v4.1.2
+        with:
+          # Pinned to the cosign that installer v3 installed by default, so the
+          # installer upgrade does not change signing behavior. Cosign v3 (the v4
+          # installer default) signs with Rekor v2 / TSA by default; adopt it as a
+          # separate change once the reports-hub verifier is confirmed compatible.
+          cosign-release: 'v2.5.2'
+
+      # Standalone install (NOT a workspace member): pins the kernel validators
+      # to the exact version the dashboard verifies with, via the committed
+      # ci/emit-evidence/pnpm-lock.yaml. Root workspace + publish surfaces are
+      # untouched.
+      - name: Install kernel validators (standalone, frozen lockfile)
+        working-directory: ci/emit-evidence
+        run: pnpm install --frozen-lockfile --ignore-workspace
+
+      - name: Emit-evidence self-check (kernel-valid + canonical-stable)
+        run: node --experimental-strip-types ci/emit-evidence/emit-evidence.ts --self-check
+
+      - name: Await completed protected-branch contexts for this SHA
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for attempt in $(seq 1 30); do
+            if ! gh api --paginate --slurp "repos/${GITHUB_REPOSITORY}/commits/${GITHUB_SHA}/check-runs?per_page=100" | node ci/emit-evidence/merge-check-pages.mjs > /tmp/required-checks.json; then
+              echo "::warning::Incomplete check-run report; retrying (attempt $attempt/30)"
+              sleep 20
+              continue
+            fi
+            missing=$(jq -r '
+              .check_runs as $runs |
+              ["ci-required", "gitleaks", "skill-conform"] |
+              map(. as $name | ($runs | map(select(.name == $name and .status == "completed")) | length) as $n | select($n != 1) | $name) |
+              join(",")
+            ' /tmp/required-checks.json)
+            if [ -z "$missing" ]; then
+              echo "all three required contexts completed"
+              exit 0
+            fi
+            echo "waiting for required contexts: $missing (attempt $attempt/30)"
+            sleep 20
+          done
+          echo "::error::required contexts did not complete for ${GITHUB_SHA}"
+          exit 1
+
+      # Runs the two deterministic validation steps and attaches all three
+      # protected-branch contexts. Missing/in-progress/duplicate contexts abort
+      # rather than being represented as a pass.
+      - name: Emit gate-result/v1 EvidenceBundle(s)
+        run: node --experimental-strip-types ci/emit-evidence/emit-evidence.ts --out build/evidence --ref "${GITHUB_REF}" --workflow-ref "${GITHUB_WORKFLOW_REF}" --required-checks-report /tmp/required-checks.json
+
+      - name: Sign each EvidenceBundle (cosign keyless -> production Rekor)
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          signed=0
+          for bundle in build/evidence/bundle-*.json; do
+            case "$bundle" in *.sigstore.json) continue;; esac
+            sig="${bundle%.json}.sigstore.json"
+            echo "::group::cosign sign-blob $bundle"
+            cosign sign-blob --yes --new-bundle-format --bundle "$sig" "$bundle"
+            echo "::endgroup::"
+            signed=$((signed + 1))
+          done
+          if [ "$signed" -eq 0 ]; then
+            echo "::error::no EvidenceBundles were produced to sign"
+            exit 1
+          fi
+          echo "signed $signed bundle(s)"
+
+      # Verify each signature back, in-repo, before publishing — a signature
+      # nobody in the producing pipeline checks is not a verified chain. The
+      # pinned identity is the SAME claim pair the manifest skeleton records
+      # and the dashboard re-checks at ingest.
+      - name: Verify each EvidenceBundle signature (cosign verify-blob; fail-closed)
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          cert_identity="https://github.com/${GITHUB_REPOSITORY}/.github/workflows/emit-evidence.yml@${GITHUB_REF}"
+          cert_issuer="https://token.actions.githubusercontent.com"
+          echo "verifying against identity: ${cert_identity}"
+          verified=0
+          for bundle in build/evidence/bundle-*.json; do
+            case "$bundle" in *.sigstore.json) continue;; esac
+            sig="${bundle%.json}.sigstore.json"
+            if [ ! -s "$sig" ]; then
+              echo "::error::expected signature ${sig} for ${bundle} but it is missing/empty"
+              exit 1
+            fi
+            echo "::group::cosign verify-blob $bundle"
+            cosign verify-blob \
+              --new-bundle-format \
+              --bundle "$sig" \
+              --certificate-identity "$cert_identity" \
+              --certificate-oidc-issuer "$cert_issuer" \
+              "$bundle"
+            echo "::endgroup::"
+            verified=$((verified + 1))
+          done
+          if [ "$verified" -eq 0 ]; then
+            echo "::error::no signed EvidenceBundles were found to verify"
+            exit 1
+          fi
+          echo "verified $verified signed bundle(s) — emit->sign->verify chain closed in-repo"
+
+      - name: Assemble report-manifest.json (fail-closed on shape mismatch)
+        run: node --experimental-strip-types ci/emit-evidence/assemble-manifest.ts --dir build/evidence --out build/evidence/report-manifest.json
+
+      # Fixed rolling prerelease: created once (idempotent), then only the
+      # attached manifest asset moves. Prerelease => never shadows the repo's
+      # `latest` (which the per-package npm releases already own).
+      - name: Ensure rolling evidence-latest prerelease exists (idempotent)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          if gh release view evidence-latest --repo "${GITHUB_REPOSITORY}" >/dev/null 2>&1; then
+            echo "evidence-latest release already exists"
+          else
+            gh release create evidence-latest \
+              --repo "${GITHUB_REPOSITORY}" \
+              --prerelease \
+              --title "Evidence manifest (rolling)" \
+              --notes "Rolling signed-evidence manifest for the labs.intentsolutions.io reports hub (repo row key: ccp). The only meaningful artifact is the attached report-manifest.json, re-uploaded (--clobber) by .github/workflows/emit-evidence.yml on every push to main. Verify: cosign verify-blob against the OIDC identity pinned in the manifest's signing block."
+          fi
+
+      - name: Publish report-manifest.json onto evidence-latest (--clobber)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          gh release upload evidence-latest build/evidence/report-manifest.json \
+            --repo "${GITHUB_REPOSITORY}" --clobber
+          echo "report-manifest.json published to the evidence-latest rolling prerelease"
+
+  collect-cowork:
+    name: Confirm every served Cowork publication
+    if: >-
+      github.event_name == 'workflow_run' && github.ref == 'refs/heads/main' &&
+      github.event.workflow_run.path == '.github/workflows/deploy-vps.yml' &&
+      github.event.workflow_run.name == 'Deploy tonsofskills.com to VPS' &&
+      github.event.workflow_run.status == 'completed' &&
+      github.event.workflow_run.event == 'push' &&
+      github.event.workflow_run.head_branch == 'main' &&
+      github.event.workflow_run.head_repository.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      actions: read
+    outputs:
+      publication_report_sha256: ${{ steps.confirm.outputs.publication_report_sha256 }}
+      sbom_artifact_id: ${{ steps.sbom-files.outputs.artifact-id }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        with:
+          node-version: 22
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7
+        with:
+          python-version: '3.12'
+      - name: Read authenticated completed deployment receipts
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEPLOY_RUN_ID: ${{ github.event.workflow_run.id }}
+          DEPLOY_ATTEMPT: ${{ github.event.workflow_run.run_attempt }}
+        run: |
+          set -euo pipefail
+          [[ "$DEPLOY_RUN_ID" =~ ^[1-9][0-9]*$ ]]
+          [[ "$DEPLOY_ATTEMPT" =~ ^[1-9][0-9]*$ ]]
+          gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${DEPLOY_RUN_ID}/attempts/${DEPLOY_ATTEMPT}" > /tmp/cowork-deployment.json
+          gh api --paginate --slurp "repos/${GITHUB_REPOSITORY}/actions/runs/${DEPLOY_RUN_ID}/attempts/${DEPLOY_ATTEMPT}/jobs?per_page=100" > /tmp/cowork-deployment-jobs.json
+      - name: Confirm actual served source, ZIP and bill bytes
+        id: confirm
+        env:
+          SOURCE_SHA: ${{ github.event.workflow_run.head_sha }}
+          DEPLOY_RUN_ID: ${{ github.event.workflow_run.id }}
+        run: |
+          set -euo pipefail
+          node scripts/collect-cowork-publication.mjs \
+            --run /tmp/cowork-deployment.json --jobs /tmp/cowork-deployment-jobs.json \
+            --run-id "$DEPLOY_RUN_ID" --source-sha "$SOURCE_SHA" \
+            --sbom-dir /tmp/cowork-publication/sboms --report /tmp/cowork-publication/report.json
+          if [ -f /tmp/cowork-publication/report.json ]; then
+            report_sha=$(sha256sum /tmp/cowork-publication/report.json | cut -d ' ' -f 1)
+            echo "publication_report_sha256=${report_sha}" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Hand off confirmed served bill bytes
+        id: sbom-files
+        if: steps.confirm.outputs.publication_report_sha256 != ''
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: publication-sboms-${{ github.run_id }}-${{ github.run_attempt }}
+          path: /tmp/cowork-publication/
+          if-no-files-found: error
+          overwrite: false
+          retention-days: 7
+
+  emit-cowork:
+    name: Sign and retain confirmed Cowork publications
+    needs: collect-cowork
+    env:
+      SOURCE_SHA: ${{ github.event.workflow_run.head_sha }}
+    if: needs['collect-cowork'].outputs.publication_report_sha256 != '' && needs['collect-cowork'].outputs.sbom_artifact_id != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      actions: read
+      checks: read
+      contents: write
+      id-token: write
+    steps:
+      # Keep this job in the already pinned emit-evidence workflow identity.
+      # A reusable workflow's separate signing identity is not implicitly trusted.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        with:
+          node-version: 22
+      - name: Bind bill artifact to this exact workflow run
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SBOM_ARTIFACT_ID: ${{ needs.collect-cowork.outputs.sbom_artifact_id }}
+          WORKFLOW_HEAD: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          [[ "$SBOM_ARTIFACT_ID" =~ ^[1-9][0-9]*$ ]]
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/${SBOM_ARTIFACT_ID}" > /tmp/cowork-bill-artifact.json
+          node scripts/retain-publication-sboms.mjs --artifact /tmp/cowork-bill-artifact.json \
+            --artifact-id "$SBOM_ARTIFACT_ID" --run-id "$GITHUB_RUN_ID" --head-sha "$WORKFLOW_HEAD"
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          artifact-ids: ${{ needs.collect-cowork.outputs.sbom_artifact_id }}
+          path: ${{ runner.temp }}/cowork-publication
+          digest-mismatch: error
+      - name: Verify all confirmed bill bytes before requesting signing credentials
+        env:
+          PUBLICATION_REPORT_SHA256: ${{ needs.collect-cowork.outputs.publication_report_sha256 }}
+        run: |
+          set -euo pipefail
+          [[ "$PUBLICATION_REPORT_SHA256" =~ ^[a-f0-9]{64}$ ]]
+          printf '%s  %s\n' "$PUBLICATION_REPORT_SHA256" "${RUNNER_TEMP}/cowork-publication/report.json" | sha256sum --check --status
+          node scripts/retain-publication-sboms.mjs --report "${RUNNER_TEMP}/cowork-publication/report.json" --sboms "${RUNNER_TEMP}/cowork-publication/sboms"
+      - uses: pnpm/action-setup@0977fd99725f1db4007ccb2928dbb4e90d06cc86 # v6
+      - uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6 # v4.1.2
+        with:
+          cosign-release: 'v2.5.2'
+      - name: Install existing pinned kernel validators
+        working-directory: ci/emit-evidence
+        run: pnpm install --frozen-lockfile --ignore-workspace --ignore-scripts
+      - name: Await exact-source protected contexts
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SOURCE_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          set -euo pipefail
+          for attempt in $(seq 1 30); do
+            if gh api --paginate --slurp "repos/${GITHUB_REPOSITORY}/commits/${SOURCE_SHA}/check-runs?per_page=100" | node ci/emit-evidence/merge-check-pages.mjs > /tmp/required-checks.json; then
+              if jq -e '.check_runs as $runs | ["ci-required", "gitleaks", "skill-conform"] | all(. as $name | ($runs | map(select(.name == $name and .status == "completed")) | length) == 1)' /tmp/required-checks.json >/dev/null; then
+                exit 0
+              fi
+            fi
+            echo "waiting for exact-source contexts (attempt $attempt/30)"
+            sleep 20
+          done
+          echo '::error::Required contexts did not complete; no publication evidence signed'
+          exit 1
+      - name: Build every publication statement with bounded grouping
+        run: |
+          node --experimental-strip-types ci/emit-evidence/emit-evidence.ts \
+            --out build/cowork-evidence --ref "$GITHUB_REF" --workflow-ref "$GITHUB_WORKFLOW_REF" \
+            --commit-sha "$SOURCE_SHA" --publication-only --batch-size 64 \
+            --publication-report "${RUNNER_TEMP}/cowork-publication/report.json" --required-checks-report /tmp/required-checks.json
+      - name: Sign and verify every grouped payload
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          count=0
+          for bundle in build/cowork-evidence/bundle-*.json; do
+            case "$bundle" in *.sigstore.json) continue;; esac
+            sig="${bundle%.json}.sigstore.json"
+            cosign sign-blob --yes --new-bundle-format --bundle "$sig" "$bundle"
+            cosign verify-blob --new-bundle-format --bundle "$sig" \
+              --certificate-identity "https://github.com/${GITHUB_WORKFLOW_REF}" \
+              --certificate-oidc-issuer 'https://token.actions.githubusercontent.com' "$bundle"
+            count=$((count + 1))
+          done
+          expected=$(jq '.rows | length' build/cowork-evidence/manifest-skeleton.json)
+          test "$count" -gt 0
+          test "$count" -eq "$expected"
+      - name: Assemble and bind retained archive bills
+        run: |
+          set -euo pipefail
+          node --experimental-strip-types ci/emit-evidence/assemble-manifest.ts --dir build/cowork-evidence --out build/cowork-evidence/report-manifest.json
+          node scripts/retain-publication-sboms.mjs --report "${RUNNER_TEMP}/cowork-publication/report.json" \
+            --sboms "${RUNNER_TEMP}/cowork-publication/sboms" --manifest build/cowork-evidence/report-manifest.json --source-sha "$SOURCE_SHA"
+      - name: Retain the immutable publication evidence
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if ! gh release view evidence-latest --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release create evidence-latest --repo "$GITHUB_REPOSITORY" --prerelease \
+              --title 'Evidence manifest (rolling)' --notes 'Signed evidence retained by the release workflows.'
+          fi
+          asset="cowork-publication-manifest-${SOURCE_SHA}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          cp -- build/cowork-evidence/report-manifest.json "build/cowork-evidence/${asset}"
+          gh release upload evidence-latest "build/cowork-evidence/${asset}" --repo "$GITHUB_REPOSITORY"
+
+  approve-cosign-v3-trial:
+    name: Owner approval for exact Cosign v3 trial source
+    if: github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && inputs.cosign_v3_trial
+    environment: cosign-v3-trial
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      actions: read
+      contents: read
+    steps:
+      - name: Validate the approved trial source before signing
+        env:
+          APPROVED_SHA: ${{ inputs.approved_source_sha }}
+          SOURCE_SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          if ! [[ "$APPROVED_SHA" =~ ^[a-f0-9]{40}$ ]] || [ "$APPROVED_SHA" != "$SOURCE_SHA" ]; then
+            echo "::error::Trial requires the exact owner-approved main SHA; obtain fresh approval if main advanced."
+            exit 1
+          fi
+
+      - name: Checkout approval validator
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js for approval validation
+        uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        with:
+          node-version: 22
+
+      - name: Require configured owner reviewer and this run's actual approval
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api "repos/${GITHUB_REPOSITORY}/environments/cosign-v3-trial" > /tmp/trial-environment.json
+          gh api "repos/${GITHUB_REPOSITORY}/environments/cosign-v3-trial/deployment-branch-policies" > /tmp/trial-branches.json
+          gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}/approvals" > /tmp/trial-approvals.json
+          node ci/emit-evidence/check-trial-approval.mjs /tmp/trial-environment.json /tmp/trial-branches.json /tmp/trial-approvals.json
+
+  cosign-v3-trial:
+    name: Cosign v3 compatibility trial (public signing, no release)
+    needs: approve-cosign-v3-trial
+    # Keep environment approval in the preceding job: the signing job must retain
+    # the production branch-ref OIDC subject, not an environment-scoped subject.
+    # Manual, explicit opt-in on main preserves the consumer's workflow identity.
+    # Preparing this lane does not authorize its Fulcio/Rekor/TSA operations.
+    if: github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && inputs.cosign_v3_trial
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      checks: read
+      contents: read
+      id-token: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@0977fd99725f1db4007ccb2928dbb4e90d06cc86 # v6
+
+      - name: Setup Node.js
+        uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        with:
+          # Node >= 22.6 — the emit scripts run under --experimental-strip-types
+          # (TS without a build step), which Node 20 does NOT support.
+          node-version: 22
+
+      - name: Install cosign
+        uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6 # v4.1.2
+        with:
+          # Trial only; both production signers remain on v2.5.2.
+          cosign-release: 'v3.0.6'
+
+      # Use the existing producer's committed standalone validator lockfile.
+      # Actual reports-hub compatibility remains a separate acceptance step.
+      - name: Install kernel validators (standalone, frozen lockfile)
+        working-directory: ci/emit-evidence
+        run: pnpm install --frozen-lockfile --ignore-workspace
+
+      - name: Emit-evidence self-check (kernel-valid + canonical-stable)
+        run: node --experimental-strip-types ci/emit-evidence/emit-evidence.ts --self-check
+
+      - name: Await completed protected-branch contexts for this SHA
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for attempt in $(seq 1 30); do
+            if ! gh api --paginate --slurp "repos/${GITHUB_REPOSITORY}/commits/${GITHUB_SHA}/check-runs?per_page=100" | node ci/emit-evidence/merge-check-pages.mjs > /tmp/required-checks.json; then
+              echo "::warning::Incomplete check-run report; retrying (attempt $attempt/30)"
+              sleep 20
+              continue
+            fi
+            missing=$(jq -r '
+              .check_runs as $runs |
+              ["ci-required", "gitleaks", "skill-conform"] |
+              map(. as $name | ($runs | map(select(.name == $name and .status == "completed")) | length) as $n | select($n != 1) | $name) |
+              join(",")
+            ' /tmp/required-checks.json)
+            if [ -z "$missing" ]; then
+              echo "all three required contexts completed"
+              exit 0
+            fi
+            echo "waiting for required contexts: $missing (attempt $attempt/30)"
+            sleep 20
+          done
+          echo "::error::required contexts did not complete for ${GITHUB_SHA}"
+          exit 1
+
+      # The waiter requires one completed run per named context. The producer
+      # validates the complete report, including duplicates and conclusions;
+      # see ci/emit-evidence/emit-evidence.ts and its required-context tests.
+      - name: Emit gate-result/v1 EvidenceBundle(s)
+        run: node --experimental-strip-types ci/emit-evidence/emit-evidence.ts --out build/evidence --ref "${GITHUB_REF}" --workflow-ref "${GITHUB_WORKFLOW_REF}" --required-checks-report /tmp/required-checks.json
+
+      - name: Sign each EvidenceBundle (cosign keyless -> production Rekor)
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          signed=0
+          for bundle in build/evidence/bundle-*.json; do
+            case "$bundle" in *.sigstore.json) continue;; esac
+            sig="${bundle%.json}.sigstore.json"
+            echo "::group::cosign sign-blob $bundle"
+            cosign sign-blob --yes --new-bundle-format --bundle "$sig" "$bundle"
+            echo "::endgroup::"
+            signed=$((signed + 1))
+          done
+          if [ "$signed" -eq 0 ]; then
+            echo "::error::no EvidenceBundles were produced to sign"
+            exit 1
+          fi
+          echo "signed $signed bundle(s)"
+
+      # Verify each signature back, in-repo, before publishing — a signature
+      # nobody in the producing pipeline checks is not a verified chain. The
+      # pinned identity uses the existing producer-side workflow expression.
+      # This does not establish actual reports-hub acceptance.
+      - name: Verify each EvidenceBundle signature (cosign verify-blob; fail-closed)
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          cert_identity="https://github.com/${GITHUB_REPOSITORY}/.github/workflows/emit-evidence.yml@${GITHUB_REF}"
+          cert_issuer="https://token.actions.githubusercontent.com"
+          echo "verifying against identity: ${cert_identity}"
+          verified=0
+          for bundle in build/evidence/bundle-*.json; do
+            case "$bundle" in *.sigstore.json) continue;; esac
+            sig="${bundle%.json}.sigstore.json"
+            if [ ! -s "$sig" ]; then
+              echo "::error::expected signature ${sig} for ${bundle} but it is missing/empty"
+              exit 1
+            fi
+            echo "::group::cosign verify-blob $bundle"
+            cosign verify-blob \
+              --new-bundle-format \
+              --bundle "$sig" \
+              --certificate-identity "$cert_identity" \
+              --certificate-oidc-issuer "$cert_issuer" \
+              "$bundle"
+            echo "::endgroup::"
+            verified=$((verified + 1))
+          done
+          if [ "$verified" -eq 0 ]; then
+            echo "::error::no signed EvidenceBundles were found to verify"
+            exit 1
+          fi
+          echo "verified $verified signed bundle(s) — emit->sign->verify chain closed in-repo"
+
+      - name: Assemble report-manifest.json (fail-closed on shape mismatch)
+        run: node --experimental-strip-types ci/emit-evidence/assemble-manifest.ts --dir build/evidence --out build/evidence/report-manifest.json
+
+      - name: Record trial provenance and installed Cosign version
+        env:
+          SOURCE_SHA: ${{ github.sha }}
+          WORKFLOW_REF: ${{ github.workflow_ref }}
+          RUN_ID: ${{ github.run_id }}
+          RUN_ATTEMPT: ${{ github.run_attempt }}
+        run: |
+          set -euo pipefail
+          cosign version > build/evidence/cosign-version.txt
+          jq -n --arg source_sha "$SOURCE_SHA" --arg workflow_ref "$WORKFLOW_REF" \
+            --arg run_id "$RUN_ID" --arg run_attempt "$RUN_ATTEMPT" \
+            '{schema_version:"cosign-v3-trial/v1",source_sha:$source_sha,workflow_ref:$workflow_ref,run_id:$run_id,run_attempt:$run_attempt,requested_cosign_release:"v3.0.6",producer_commands_completed:true,consumer_verification:"not_run",published:false}' \
+            > build/evidence/trial-receipt.json
+
+      - name: Retain trial bundle for the actual reports-hub verifier
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: cosign-v3-trial-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: build/evidence/
+          if-no-files-found: error
+          retention-days: 14

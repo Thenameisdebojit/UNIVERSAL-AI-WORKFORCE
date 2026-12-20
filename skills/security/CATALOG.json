@@ -1,0 +1,206 @@
+[
+  {
+    "name": "Vulnerability Scanner",
+    "url": "https://www.aitmpl.com/component/skills/security/vulnerability-scanner"
+  },
+  {
+    "name": "Api Security Best Practices",
+    "url": "https://www.aitmpl.com/component/skills/security/api-security-best-practices"
+  },
+  {
+    "name": "Top Web Vulnerabilities",
+    "url": "https://www.aitmpl.com/component/skills/security/top-web-vulnerabilities"
+  },
+  {
+    "name": "Security Best Practices",
+    "url": "https://www.aitmpl.com/component/skills/security/security-best-practices"
+  },
+  {
+    "name": "Security Audit",
+    "url": "https://www.aitmpl.com/component/skills/security/security-audit"
+  },
+  {
+    "name": "Sql Injection Testing",
+    "url": "https://www.aitmpl.com/component/skills/security/sql-injection-testing"
+  },
+  {
+    "name": "Pentest Checklist",
+    "url": "https://www.aitmpl.com/component/skills/security/pentest-checklist"
+  },
+  {
+    "name": "Ethical Hacking Methodology",
+    "url": "https://www.aitmpl.com/component/skills/security/ethical-hacking-methodology"
+  },
+  {
+    "name": "Wordpress Penetration Testing",
+    "url": "https://www.aitmpl.com/component/skills/security/wordpress-penetration-testing"
+  },
+  {
+    "name": "Webapp Testing",
+    "url": "https://www.aitmpl.com/component/skills/security/webapp-testing"
+  },
+  {
+    "name": "Broken Authentication",
+    "url": "https://www.aitmpl.com/component/skills/security/broken-authentication"
+  },
+  {
+    "name": "Xss Html Injection",
+    "url": "https://www.aitmpl.com/component/skills/security/xss-html-injection"
+  },
+  {
+    "name": "Web Security Testing",
+    "url": "https://www.aitmpl.com/component/skills/security/web-security-testing"
+  },
+  {
+    "name": "Pentest Commands",
+    "url": "https://www.aitmpl.com/component/skills/security/pentest-commands"
+  },
+  {
+    "name": "Html Injection Testing",
+    "url": "https://www.aitmpl.com/component/skills/security/html-injection-testing"
+  },
+  {
+    "name": "Scanning Tools",
+    "url": "https://www.aitmpl.com/component/skills/security/scanning-tools"
+  },
+  {
+    "name": "Secrets Management",
+    "url": "https://www.aitmpl.com/component/skills/security/secrets-management"
+  },
+  {
+    "name": "Security Threat Model",
+    "url": "https://www.aitmpl.com/component/skills/security/security-threat-model"
+  },
+  {
+    "name": "Red Team Tools",
+    "url": "https://www.aitmpl.com/component/skills/security/red-team-tools"
+  },
+  {
+    "name": "File Uploads",
+    "url": "https://www.aitmpl.com/component/skills/security/file-uploads"
+  },
+  {
+    "name": "Red Team Tactics",
+    "url": "https://www.aitmpl.com/component/skills/security/red-team-tactics"
+  },
+  {
+    "name": "Cloud Penetration Testing",
+    "url": "https://www.aitmpl.com/component/skills/security/cloud-penetration-testing"
+  },
+  {
+    "name": "Api Fuzzing Bug Bounty",
+    "url": "https://www.aitmpl.com/component/skills/security/api-fuzzing-bug-bounty"
+  },
+  {
+    "name": "Ssh Penetration Testing",
+    "url": "https://www.aitmpl.com/component/skills/security/ssh-penetration-testing"
+  },
+  {
+    "name": "Burp Suite Testing",
+    "url": "https://www.aitmpl.com/component/skills/security/burp-suite-testing"
+  },
+  {
+    "name": "Api Security Testing",
+    "url": "https://www.aitmpl.com/component/skills/security/api-security-testing"
+  },
+  {
+    "name": "Idor Testing",
+    "url": "https://www.aitmpl.com/component/skills/security/idor-testing"
+  },
+  {
+    "name": "Wireshark Analysis",
+    "url": "https://www.aitmpl.com/component/skills/security/wireshark-analysis"
+  },
+  {
+    "name": "Active Directory Attacks",
+    "url": "https://www.aitmpl.com/component/skills/security/active-directory-attacks"
+  },
+  {
+    "name": "Linux Privilege Escalation",
+    "url": "https://www.aitmpl.com/component/skills/security/linux-privilege-escalation"
+  },
+  {
+    "name": "Sqlmap Database Pentesting",
+    "url": "https://www.aitmpl.com/component/skills/security/sqlmap-database-pentesting"
+  },
+  {
+    "name": "Aws Penetration Testing",
+    "url": "https://www.aitmpl.com/component/skills/security/aws-penetration-testing"
+  },
+  {
+    "name": "Smtp Penetration Testing",
+    "url": "https://www.aitmpl.com/component/skills/security/smtp-penetration-testing"
+  },
+  {
+    "name": "Supply Chain Guard",
+    "url": "https://www.aitmpl.com/component/skills/security/supply-chain-guard"
+  },
+  {
+    "name": "File Path Traversal",
+    "url": "https://www.aitmpl.com/component/skills/security/file-path-traversal"
+  },
+  {
+    "name": "Metasploit Framework",
+    "url": "https://www.aitmpl.com/component/skills/security/metasploit-framework"
+  },
+  {
+    "name": "Windows Privilege Escalation",
+    "url": "https://www.aitmpl.com/component/skills/security/windows-privilege-escalation"
+  },
+  {
+    "name": "Privilege Escalation Methods",
+    "url": "https://www.aitmpl.com/component/skills/security/privilege-escalation-methods"
+  },
+  {
+    "name": "Shodan Reconnaissance",
+    "url": "https://www.aitmpl.com/component/skills/security/shodan-reconnaissance"
+  },
+  {
+    "name": "Threat Modeling Expert",
+    "url": "https://www.aitmpl.com/component/skills/security/threat-modeling-expert"
+  },
+  {
+    "name": "Security Ownership Map",
+    "url": "https://www.aitmpl.com/component/skills/security/security-ownership-map"
+  },
+  {
+    "name": "Sast Configuration",
+    "url": "https://www.aitmpl.com/component/skills/security/sast-configuration"
+  },
+  {
+    "name": "Post Quantum Cryptography Check",
+    "url": "https://www.aitmpl.com/component/skills/security/post-quantum-cryptography-check"
+  },
+  {
+    "name": "Google Cloud Auth",
+    "url": "https://www.aitmpl.com/component/skills/security/google-cloud-auth"
+  },
+  {
+    "name": "Incident Reporting Navigator",
+    "url": "https://www.aitmpl.com/component/skills/security/incident-reporting-navigator"
+  },
+  {
+    "name": "Google Cloud Waf Security",
+    "url": "https://www.aitmpl.com/component/skills/security/google-cloud-waf-security"
+  },
+  {
+    "name": "Regulatory Threat Model",
+    "url": "https://www.aitmpl.com/component/skills/security/regulatory-threat-model"
+  },
+  {
+    "name": "Cra Vulnerability Obligations",
+    "url": "https://www.aitmpl.com/component/skills/security/cra-vulnerability-obligations"
+  },
+  {
+    "name": "Cloudflare Security Audit",
+    "url": "https://www.aitmpl.com/component/skills/security/cloudflare-security-audit"
+  },
+  {
+    "name": "System Prompt Defense Audit",
+    "url": "https://www.aitmpl.com/component/skills/security/system-prompt-defense-audit"
+  },
+  {
+    "name": "Npm Supply Chain Check",
+    "url": "https://www.aitmpl.com/component/skills/security/npm-supply-chain-check"
+  }
+]

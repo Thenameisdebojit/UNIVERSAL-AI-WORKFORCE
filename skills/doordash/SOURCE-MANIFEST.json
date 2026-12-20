@@ -1,0 +1,59 @@
+{
+  "catalogRepository": "https://github.com/davila7/claude-code-templates",
+  "commit": "744d10fc89807f522da9a49f6f4c7a61f5f96afd",
+  "tree": "1442953287ba251dc5036ea52c5f922a6a15c7f3",
+  "files": [
+    {
+      "path": "doordash-allergy-shield/SKILL.md",
+      "sha": "a095ab398aa9d80fbb7358ca65693362a0cb7512",
+      "size": 5405,
+      "mode": "100644"
+    },
+    {
+      "path": "doordash-allergy-shield/references/allergen-synonyms.md",
+      "sha": "9d12f18ef678a70241ef7ce3755502e3f4728879",
+      "size": 2444,
+      "mode": "100644"
+    },
+    {
+      "path": "doordash-group-orders/SKILL.md",
+      "sha": "3cbb8ef94c088acbc608d88c10b6ea8ed1961d83",
+      "size": 5423,
+      "mode": "100644"
+    },
+    {
+      "path": "doordash-order-ledger/SKILL.md",
+      "sha": "e461a2c75bf7dfed0465b0d132de285c34447685",
+      "size": 3699,
+      "mode": "100644"
+    },
+    {
+      "path": "doordash-order-playbooks/SKILL.md",
+      "sha": "52d048d6d77888ee1cfc8ca50f2664e5f15b5e02",
+      "size": 6341,
+      "mode": "100644"
+    },
+    {
+      "path": "doordash-spend-guard/SKILL.md",
+      "sha": "b498c743cc2d75a9f0fb1777de0d95e0fba34d99",
+      "size": 5187,
+      "mode": "100644"
+    },
+    {
+      "path": "doordash-spend-guard/scripts/dd-guard.sh",
+      "sha": "db83be1375bec4ce9cb46ed1ab290296a547ef97",
+      "size": 8267,
+      "mode": "100644"
+    }
+  ],
+  "rootLicense": {
+    "path": "LICENSE",
+    "sha": "b92d7062bc207a15cf2fee3d04280fec730c8440",
+    "size": 1075
+  },
+  "notes": [
+    "This package contains only skills in the DoorDash category. Companion hook and command components mentioned by some skills are not included.",
+    "dd-cli is required; the order-playbooks skill says macOS Apple Silicon and waitlist access are required.",
+    "Allergy matching is heuristic, not medical-grade, and spend caps apply to pre-fee subtotals."
+  ]
+}

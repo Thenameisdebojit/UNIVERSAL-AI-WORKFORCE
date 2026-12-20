@@ -1,0 +1,70 @@
+{
+  "schema_version": "freshie-run-delta/v3",
+  "run_id": 162,
+  "from_tag": "run-162.1",
+  "to_tag": "run-162.2",
+  "dolt_commit": "s25steoken67j9anv0o8uhiimjcke1f6",
+  "run_coherence": {
+    "discovery_run_id": 162,
+    "header_total_skills": 2730,
+    "skill_rows": 2730,
+    "skill_row_delta": 0,
+    "skill_compliance_rows": 3307
+  },
+  "grade_export": {
+    "row_count": 3307,
+    "csv_sha256": "a491743b00fec0e91aded0e5f3ceafa4f1fdace9ea2f7e28d7a146bf6728a1e2",
+    "grade_counts": {
+      "A": 2867,
+      "B": 160,
+      "C": 122,
+      "D": 154,
+      "F": 4
+    }
+  },
+  "forge_proofs": {
+    "row_count": 0,
+    "records_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "class_counts": {
+      "E0": 0,
+      "E1": 0,
+      "E2": 0,
+      "E3": 0
+    },
+    "retained_e2_e3": 0,
+    "total_e2_e3": 0,
+    "records": []
+  },
+  "tables_changed": 2,
+  "schema_changes": [],
+  "rows_added": 0,
+  "rows_deleted": 0,
+  "rows_modified": 62,
+  "tables": [
+    {
+      "table": "plugin_compliance",
+      "diff_type": "modified",
+      "schema_change": false,
+      "data_change": true,
+      "rows_added": 0,
+      "rows_deleted": 0,
+      "rows_modified": 2
+    },
+    {
+      "table": "skill_compliance",
+      "diff_type": "modified",
+      "schema_change": false,
+      "data_change": true,
+      "rows_added": 0,
+      "rows_deleted": 0,
+      "rows_modified": 60
+    }
+  ],
+  "grade_regressions": [
+    {
+      "skill_path": "plugins/saas-packs/supabase-pack/skills/supabase-debug-bundle",
+      "from_grade": "A",
+      "to_grade": "B"
+    }
+  ]
+}

@@ -1,0 +1,1420 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "claude-code-lsps",
+  "version": "1.0.0",
+  "description": "Claude Code marketplace providing language server integrations across popular programming languages.",
+  "owner": {
+    "name": "Piebald LLC",
+    "email": "support@piebald.ai"
+  },
+  "plugins": [
+    {
+      "name": "typescript-language-server",
+      "version": "0.1.0",
+      "source": "./typescript-language-server",
+      "description": "TypeScript and JavaScript language server integration (using typescript-language-server)",
+      "category": "development",
+      "tags": [
+        "typescript",
+        "javascript",
+        "lsp",
+        "language-server",
+        "typescript-language-server"
+      ],
+      "author": {
+        "name": "Kilian PAQUIER",
+        "email": "noreply@kilianpaquier.dev"
+      },
+      "lspServers": {
+        "typescript": {
+          "command": "typescript-language-server",
+          "args": [
+            "--stdio"
+          ],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".cjs": "javascript",
+            ".js": "javascript",
+            ".jsx": "javascriptreact",
+            ".mjs": "javascript",
+            ".ts": "typescript",
+            ".tsx": "typescriptreact"
+          },
+          "initializationOptions": {},
+          "settings": {},
+          "maxRestarts": 3
+        }
+      }
+    },
+    {
+      "name": "vtsls",
+      "version": "0.1.0",
+      "source": "./vtsls",
+      "description": "TypeScript and JavaScript language server integration (using vtsls)",
+      "category": "development",
+      "tags": [
+        "typescript",
+        "javascript",
+        "lsp",
+        "language-server",
+        "vtsls"
+      ],
+      "author": {
+        "name": "Piebald LLC",
+        "email": "support@piebald.ai"
+      },
+      "lspServers": {
+        "typescript": {
+          "command": "vtsls",
+          "args": [
+            "--stdio"
+          ],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".cjs": "javascript",
+            ".js": "javascript",
+            ".jsx": "javascriptreact",
+            ".mjs": "javascript",
+            ".ts": "typescript",
+            ".tsx": "typescriptreact"
+          },
+          "initializationOptions": {},
+          "settings": {},
+          "maxRestarts": 3
+        }
+      }
+    },
+    {
+      "name": "rust-analyzer",
+      "version": "0.1.0",
+      "source": "./rust-analyzer",
+      "description": "Rust language server integration with rust-analyzer",
+      "category": "development",
+      "tags": [
+        "rust",
+        "lsp"
+      ],
+      "author": {
+        "name": "Piebald LLC",
+        "email": "support@piebald.ai"
+      },
+      "lspServers": {
+        "rust": {
+          "command": "rust-analyzer",
+          "args": [],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".rs": "rust"
+          },
+          "initializationOptions": {},
+          "settings": {},
+          "maxRestarts": 3
+        }
+      }
+    },
+    {
+      "name": "pyright",
+      "version": "0.1.0",
+      "source": "./pyright",
+      "description": "Python language server with excellent type checking",
+      "category": "development",
+      "tags": [
+        "python",
+        "lsp",
+        "language-server",
+        "type-checking"
+      ],
+      "author": {
+        "name": "Piebald LLC",
+        "email": "support@piebald.ai"
+      },
+      "lspServers": {
+        "python": {
+          "command": "pyright-langserver",
+          "args": [
+            "--stdio"
+          ],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".py": "python",
+            ".pyi": "python",
+            ".pyw": "python"
+          },
+          "initializationOptions": {},
+          "settings": {},
+          "maxRestarts": 3
+        }
+      }
+    },
+    {
+      "name": "ty",
+      "version": "0.1.0",
+      "source": "./ty",
+      "description": "Extremely fast Python type checker by Astral",
+      "category": "development",
+      "tags": [
+        "python",
+        "lsp",
+        "language-server",
+        "type-checking",
+        "ty",
+        "astral"
+      ],
+      "author": {
+        "name": "Piebald LLC",
+        "email": "support@piebald.ai"
+      },
+      "lspServers": {
+        "python": {
+          "command": "ty",
+          "args": [
+            "server"
+          ],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".py": "python",
+            ".pyi": "python",
+            ".pyw": "python"
+          },
+          "initializationOptions": {},
+          "settings": {},
+          "maxRestarts": 3
+        }
+      }
+    },
+    {
+      "name": "basedpyright",
+      "version": "0.1.0",
+      "source": "./basedpyright",
+      "description": "Python language server using basedpyright with stricter type checking",
+      "category": "development",
+      "tags": [
+        "python",
+        "lsp",
+        "language-server",
+        "type-checking",
+        "basedpyright"
+      ],
+      "author": {
+        "name": "Tyler Laprade",
+        "email": "tyler@tylerlaprade.com"
+      },
+      "lspServers": {
+        "python": {
+          "command": "basedpyright-langserver",
+          "args": [
+            "--stdio"
+          ],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".py": "python",
+            ".pyi": "python",
+            ".pyw": "python"
+          },
+          "initializationOptions": {},
+          "settings": {},
+          "maxRestarts": 3
+        }
+      }
+    },
+    {
+      "name": "gopls",
+      "version": "0.1.0",
+      "source": "./gopls",
+      "description": "Official Go language server",
+      "category": "development",
+      "tags": [
+        "go",
+        "golang",
+        "lsp",
+        "language-server"
+      ],
+      "author": {
+        "name": "Piebald LLC",
+        "email": "support@piebald.ai"
+      },
+      "lspServers": {
+        "go": {
+          "command": "gopls",
+          "args": [],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".go": "go"
+          },
+          "initializationOptions": {},
+          "settings": {},
+          "maxRestarts": 3
+        }
+      }
+    },
+    {
+      "name": "jdtls",
+      "version": "0.1.0",
+      "source": "./jdtls",
+      "description": "Eclipse JDT Language Server for Java",
+      "category": "development",
+      "tags": [
+        "java",
+        "lsp",
+        "language-server",
+        "eclipse"
+      ],
+      "author": {
+        "name": "Piebald LLC",
+        "email": "support@piebald.ai"
+      },
+      "lspServers": {
+        "java": {
+          "command": "jdtls",
+          "args": [],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".java": "java"
+          },
+          "initializationOptions": {
+            "settings": {
+              "java": {
+                "maven": {
+                  "downloadJavadoc": true,
+                  "downloadSources": true
+                }
+              }
+            }
+          },
+          "settings": {},
+          "startupTimeout": 300000,
+          "shutdownTimeout": 15000,
+          "maxRestarts": 100
+        }
+      }
+    },
+    {
+      "name": "clangd",
+      "version": "0.1.0",
+      "source": "./clangd",
+      "description": "LLVM-based language server for C and C++",
+      "category": "development",
+      "tags": [
+        "c",
+        "cpp",
+        "c++",
+        "lsp",
+        "language-server",
+        "llvm",
+        "clang"
+      ],
+      "author": {
+        "name": "Piebald LLC",
+        "email": "support@piebald.ai"
+      },
+      "lspServers": {
+        "cpp": {
+          "command": "clangd",
+          "args": [],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".c": "c",
+            ".c++": "cpp",
+            ".cc": "cpp",
+            ".cpp": "cpp",
+            ".cxx": "cpp",
+            ".h": "c",
+            ".h++": "cpp",
+            ".hh": "cpp",
+            ".hpp": "cpp",
+            ".hxx": "cpp"
+          },
+          "initializationOptions": {},
+          "settings": {},
+          "maxRestarts": 3
+        }
+      }
+    },
+    {
+      "name": "ruby-lsp",
+      "version": "0.1.0",
+      "source": "./ruby-lsp",
+      "description": "Modern Ruby language server by Shopify",
+      "category": "development",
+      "tags": [
+        "ruby",
+        "lsp",
+        "language-server"
+      ],
+      "author": {
+        "name": "Piebald LLC",
+        "email": "support@piebald.ai"
+      },
+      "lspServers": {
+        "ruby": {
+          "command": "ruby-lsp",
+          "args": [],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".gemspec": "ruby",
+            ".rake": "ruby",
+            ".rb": "ruby",
+            ".rbw": "ruby"
+          },
+          "initializationOptions": {},
+          "settings": {},
+          "maxRestarts": 3
+        }
+      }
+    },
+    {
+      "name": "vscode-langservers",
+      "version": "0.1.0",
+      "source": "./vscode-langservers",
+      "description": "HTML and CSS language servers from VS Code",
+      "category": "development",
+      "tags": [
+        "html",
+        "css",
+        "lsp",
+        "language-server",
+        "vscode"
+      ],
+      "author": {
+        "name": "Piebald LLC",
+        "email": "support@piebald.ai"
+      },
+      "lspServers": {
+        "css": {
+          "command": "vscode-css-language-server",
+          "args": [
+            "--stdio"
+          ],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".css": "css",
+            ".less": "less",
+            ".sass": "sass",
+            ".scss": "scss"
+          },
+          "initializationOptions": {},
+          "settings": {},
+          "maxRestarts": 3
+        },
+        "eslint": {
+          "command": "vscode-eslint-language-server",
+          "args": [
+            "--stdio"
+          ],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".astro": "astro",
+            ".cjs": "javascript",
+            ".js": "javascript",
+            ".jsx": "javascriptreact",
+            ".mjs": "javascript",
+            ".svelte": "svelte",
+            ".ts": "typescript",
+            ".tsx": "typescriptreact",
+            ".vue": "vue"
+          },
+          "initializationOptions": {},
+          "settings": {
+            "codeAction": {
+              "disableRuleComment": {
+                "enable": true,
+                "location": "separateLine"
+              },
+              "showDocumentation": {
+                "enable": true
+              }
+            },
+            "codeActionOnSave": {
+              "mode": "all"
+            },
+            "format": false,
+            "onIgnoredFiles": "off",
+            "problems": {
+              "shortenToSingleLine": false
+            },
+            "quiet": false,
+            "run": "onType",
+            "useESLintClass": true,
+            "validate": "on",
+            "workingDirectory": {
+              "mode": "location"
+            }
+          },
+          "maxRestarts": 3
+        },
+        "html": {
+          "command": "vscode-html-language-server",
+          "args": [
+            "--stdio"
+          ],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".htm": "html",
+            ".html": "html"
+          },
+          "initializationOptions": {},
+          "settings": {},
+          "maxRestarts": 3
+        }
+      }
+    },
+    {
+      "name": "phpactor",
+      "version": "0.1.0",
+      "source": "./phpactor",
+      "description": "Intelligent PHP completion and refactoring language server",
+      "category": "development",
+      "tags": [
+        "php",
+        "lsp",
+        "language-server"
+      ],
+      "author": {
+        "name": "Piebald LLC",
+        "email": "support@piebald.ai"
+      },
+      "lspServers": {
+        "php": {
+          "command": "phpactor",
+          "args": [
+            "language-server"
+          ],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".php": "php",
+            ".php3": "php",
+            ".php4": "php",
+            ".php5": "php",
+            ".phps": "php",
+            ".phtml": "php"
+          },
+          "initializationOptions": {},
+          "settings": {},
+          "maxRestarts": 3
+        }
+      }
+    },
+    {
+      "name": "php-lsp",
+      "version": "0.1.0",
+      "source": "./php-lsp",
+      "description": "Full-featured PHP language server written in Rust — semantic diagnostics, code actions, refactoring, PSR-4/Composer, PHPUnit test runner",
+      "category": "development",
+      "tags": [
+        "php",
+        "lsp",
+        "language-server",
+        "diagnostics",
+        "refactoring"
+      ],
+      "author": {
+        "name": "Jorg Sowa",
+        "email": "jorg.sowa@gmail.com"
+      },
+      "lspServers": {
+        "php": {
+          "command": "php-lsp",
+          "args": [],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".php": "php",
+            ".php3": "php",
+            ".php4": "php",
+            ".php5": "php",
+            ".phps": "php",
+            ".phtml": "php"
+          },
+          "initializationOptions": {
+            "diagnostics": {
+              "arityErrors": true,
+              "deprecatedCalls": true,
+              "duplicateDeclarations": true,
+              "enabled": true,
+              "typeErrors": true,
+              "undefinedClasses": true,
+              "undefinedFunctions": true,
+              "undefinedVariables": true
+            },
+            "excludePaths": [],
+            "phpVersion": "8.1"
+          },
+          "settings": {},
+          "maxRestarts": 3
+        }
+      }
+    },
+    {
+      "name": "omnisharp",
+      "version": "0.1.0",
+      "source": "./omnisharp",
+      "description": "Official .NET language server with rich C# support",
+      "category": "development",
+      "tags": [
+        "csharp",
+        "c#",
+        "dotnet",
+        "lsp",
+        "language-server"
+      ],
+      "author": {
+        "name": "Piebald LLC",
+        "email": "support@piebald.ai"
+      },
+      "lspServers": {
+        "csharp": {
+          "command": "OmniSharp",
+          "args": [
+            "--languageserver"
+          ],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".cs": "csharp",
+            ".csx": "csharp"
+          },
+          "initializationOptions": {},
+          "settings": {},
+          "startupTimeout": 90000,
+          "maxRestarts": 3
+        }
+      }
+    },
+    {
+      "name": "powershell-editor-services",
+      "version": "0.1.0",
+      "source": "./powershell-editor-services",
+      "description": "Official PowerShell language server by Microsoft",
+      "category": "development",
+      "tags": [
+        "powershell",
+        "ps1",
+        "lsp",
+        "language-server",
+        "microsoft",
+        "scripting"
+      ],
+      "author": {
+        "name": "Piebald LLC",
+        "email": "support@piebald.ai"
+      },
+      "lspServers": {
+        "powershell": {
+          "command": "pwsh",
+          "args": [
+            "-NoLogo",
+            "-NoProfile",
+            "-Command",
+            "$module = Get-Module -ListAvailable PowerShellEditorServices | Sort-Object Version -Descending | Select-Object -First 1; if (-not $module) { throw 'PowerShellEditorServices is not installed. Run: Install-Module -Name PowerShellEditorServices -Scope CurrentUser' }; Import-Module $module.Path; Start-EditorServices -HostName 'Claude Code' -HostProfileId 'ClaudeCode' -HostVersion '1.0.0' -Stdio -BundledModulesPath (Split-Path $module.Path) -SessionDetailsPath ([System.IO.Path]::Combine([System.IO.Path]::GetTempPath(), \"pses-claude-$PID.json\")) -LogPath ([System.IO.Path]::Combine([System.IO.Path]::GetTempPath(), 'PowerShellEditorServices')) -LogLevel 'None' -EnableConsoleRepl"
+          ],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".ps1": "powershell",
+            ".psd1": "powershell",
+            ".psm1": "powershell"
+          },
+          "initializationOptions": {},
+          "settings": {},
+          "startupTimeout": 120000,
+          "shutdownTimeout": 20000,
+          "maxRestarts": 3
+        }
+      }
+    },
+    {
+      "name": "kotlin-lsp",
+      "version": "0.1.0",
+      "source": "./kotlin-lsp",
+      "description": "Kotlin language server by JetBrains",
+      "category": "development",
+      "tags": [
+        "kotlin",
+        "lsp",
+        "language-server",
+        "jetbrains"
+      ],
+      "author": {
+        "name": "Piebald LLC",
+        "email": "support@piebald.ai"
+      },
+      "lspServers": {
+        "kotlin": {
+          "command": "kotlin-lsp",
+          "args": [
+            "--stdio"
+          ],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".kt": "kotlin",
+            ".kts": "kotlin"
+          },
+          "initializationOptions": {},
+          "settings": {},
+          "startupTimeout": 60000,
+          "maxRestarts": 3
+        }
+      }
+    },
+    {
+      "name": "texlab",
+      "version": "0.1.0",
+      "source": "./texlab",
+      "description": "LaTeX language server with completion, references, and document symbols",
+      "category": "development",
+      "tags": [
+        "latex",
+        "tex",
+        "lsp",
+        "language-server",
+        "texlab"
+      ],
+      "author": {
+        "name": "Micah Stubbs",
+        "email": "git@micah.fyi"
+      },
+      "lspServers": {
+        "latex": {
+          "command": "texlab",
+          "args": [],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".bib": "bibtex",
+            ".cls": "latex",
+            ".sty": "latex",
+            ".tex": "latex"
+          },
+          "initializationOptions": {},
+          "settings": {},
+          "maxRestarts": 3
+        }
+      }
+    },
+    {
+      "name": "bsl-lsp",
+      "version": "0.1.0",
+      "source": "./bsl-lsp",
+      "description": "BSL Language Server for 1C:Enterprise and OneScript",
+      "category": "development",
+      "tags": [
+        "bsl",
+        "1c",
+        "onescript",
+        "lsp",
+        "language-server"
+      ],
+      "author": {
+        "name": "Nikita Fedkin",
+        "email": "nixel2007@gmail.com"
+      },
+      "lspServers": {
+        "bsl": {
+          "command": "bsl-language-server",
+          "args": [],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".bsl": "bsl",
+            ".os": "bsl"
+          },
+          "initializationOptions": {},
+          "settings": {},
+          "maxRestarts": 3
+        }
+      }
+    },
+    {
+      "name": "julia-lsp",
+      "version": "0.1.0",
+      "source": "./julia-lsp",
+      "description": "Julia language server using LanguageServer.jl",
+      "category": "development",
+      "tags": [
+        "julia",
+        "lsp",
+        "language-server",
+        "scientific-computing"
+      ],
+      "author": {
+        "name": "Piebald LLC",
+        "email": "support@piebald.ai"
+      },
+      "lspServers": {
+        "julia": {
+          "command": "julia",
+          "args": [
+            "--startup-file=no",
+            "--history-file=no",
+            "--quiet",
+            "-e",
+            "using LanguageServer; runserver()"
+          ],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".jl": "julia"
+          },
+          "initializationOptions": {},
+          "settings": {},
+          "startupTimeout": 90000,
+          "maxRestarts": 3
+        }
+      }
+    },
+    {
+      "name": "vue-volar",
+      "version": "0.1.0",
+      "source": "./vue-volar",
+      "description": "Vue.js language server integration (Volar)",
+      "category": "development",
+      "tags": [
+        "vue",
+        "volar",
+        "lsp",
+        "language-server",
+        "vue3"
+      ],
+      "author": {
+        "name": "Piebald LLC",
+        "email": "support@piebald.ai"
+      },
+      "lspServers": {
+        "vue": {
+          "command": "sh",
+          "args": [
+            "-c",
+            "set -eu; best_candidate=''; best_version=''; is_newer_version(){ awk -v lhs=\"$1\" -v rhs=\"$2\" 'BEGIN{split(lhs,l,\".\");split(rhs,r,\".\");for(i=1;i<=3;i++){li=l[i]+0;ri=r[i]+0;if(li>ri)exit 0;if(li<ri)exit 1}exit 1}'; }; is_shim_path(){ case \"$1\" in */shims/*) return 0 ;; *) return 1 ;; esac; }; old_ifs=$IFS; IFS=:; for dir in $PATH; do [ -z \"$dir\" ] && dir='.'; candidate=\"$dir/vue-language-server\"; [ -x \"$candidate\" ] || continue; raw_version=$(\"$candidate\" --version 2>&1 || \"$candidate\" -v 2>&1 || true); version=$(printf %s \"$raw_version\" | awk '{while(match($0,/[0-9]+[.][0-9]+[.][0-9]+/)){found=substr($0,RSTART,RLENGTH);$0=substr($0,RSTART+RLENGTH)}} END{if(found!=\"\")print found}'); [ -n \"$version\" ] || continue; [ \"${version%%.*}\" = '2' ] || continue; replace='false'; if [ -z \"$best_version\" ] || is_newer_version \"$version\" \"$best_version\"; then replace='true'; elif [ \"$version\" = \"$best_version\" ] && is_shim_path \"$best_candidate\" && ! is_shim_path \"$candidate\"; then replace='true'; fi; if [ \"$replace\" = 'true' ]; then best_candidate=\"$candidate\"; best_version=\"$version\"; fi; done; IFS=$old_ifs; if [ -z \"$best_candidate\" ]; then echo 'vue-volar plugin requires vue-language-server v2.x.x; no compatible version found on PATH.' >&2; echo 'Install with: npm install -g @vue/language-server@2' >&2; echo 'Version 3.x is incompatible because it requires tsserver request forwarding.' >&2; exit 1; fi; exec \"$best_candidate\" --stdio"
+          ],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".vue": "vue"
+          },
+          "initializationOptions": {
+            "typescript": {
+              "tsdk": "node_modules/typescript/lib"
+            },
+            "vue": {
+              "hybridMode": false
+            }
+          },
+          "settings": {},
+          "maxRestarts": 3
+        }
+      }
+    },
+    {
+      "name": "ocaml-lsp",
+      "version": "0.1.0",
+      "source": "./ocaml-lsp",
+      "description": "OCaml language server (ocaml-lsp-server)",
+      "category": "development",
+      "tags": [
+        "ocaml",
+        "ml",
+        "functional",
+        "lsp",
+        "language-server"
+      ],
+      "author": {
+        "name": "yousleepwhen",
+        "email": "yousleepwhen@gmail.com"
+      },
+      "lspServers": {
+        "ocaml": {
+          "command": "opam",
+          "args": [
+            "exec",
+            "--",
+            "ocamllsp"
+          ],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".ml": "ocaml",
+            ".mli": "ocaml.interface",
+            ".mll": "ocamllex",
+            ".mly": "menhir"
+          },
+          "initializationOptions": {},
+          "settings": {},
+          "startupTimeout": 60000,
+          "maxRestarts": 3
+        }
+      }
+    },
+    {
+      "name": "ada-language-server",
+      "version": "0.1.0",
+      "source": "./ada-language-server",
+      "description": "Ada/SPARK and GPR language server",
+      "category": "development",
+      "tags": [
+        "ada",
+        "spark",
+        "gpr",
+        "lsp",
+        "language-server"
+      ],
+      "author": {
+        "name": "Quentin DAUPRAT",
+        "email": "cc-ada-lsp-support@adarium.dev"
+      },
+      "lspServers": {
+        "ada": {
+          "command": "ada_language_server",
+          "args": [],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".adb": "ada",
+            ".adc": "ada",
+            ".ads": "ada"
+          },
+          "initializationOptions": {},
+          "settings": {},
+          "maxRestarts": 3
+        },
+        "gpr": {
+          "command": "ada_language_server",
+          "args": [
+            "--language-gpr"
+          ],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".gpr": "gpr"
+          },
+          "initializationOptions": {},
+          "settings": {},
+          "maxRestarts": 3
+        }
+      }
+    },
+    {
+      "name": "dart",
+      "version": "0.1.0",
+      "source": "./dart",
+      "description": "Dart language server for Claude Code, providing code intelligence for Dart and Flutter projects",
+      "category": "development",
+      "tags": [
+        "dart",
+        "flutter",
+        "lsp",
+        "language-server"
+      ],
+      "author": {
+        "name": "Piebald LLC",
+        "email": "support@piebald.ai"
+      },
+      "lspServers": {
+        "dart": {
+          "command": "dart",
+          "args": [
+            "language-server",
+            "--protocol=lsp"
+          ],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".dart": "dart"
+          },
+          "initializationOptions": {},
+          "settings": {},
+          "startupTimeout": 60000,
+          "maxRestarts": 3
+        }
+      }
+    },
+    {
+      "name": "solidity-language-server",
+      "version": "0.1.0",
+      "source": "./solidity-language-server",
+      "description": "Fast Solidity language server powered by Foundry and solc",
+      "category": "development",
+      "tags": [
+        "solidity",
+        "ethereum",
+        "evm",
+        "lsp",
+        "language-server",
+        "smart-contracts"
+      ],
+      "author": {
+        "name": "Piebald LLC",
+        "email": "support@piebald.ai"
+      },
+      "lspServers": {
+        "solidity": {
+          "command": "solidity-language-server",
+          "args": [
+            "--stdio"
+          ],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".sol": "solidity"
+          },
+          "initializationOptions": {},
+          "settings": {},
+          "maxRestarts": 3
+        }
+      }
+    },
+    {
+      "name": "metals",
+      "version": "0.1.0",
+      "source": "./metals",
+      "description": "Scala language server with rich IDE features",
+      "category": "development",
+      "tags": [
+        "scala",
+        "lsp",
+        "language-server",
+        "metals"
+      ],
+      "author": {
+        "name": "Piebald LLC",
+        "email": "support@piebald.ai"
+      },
+      "lspServers": {
+        "scala": {
+          "command": "metals",
+          "args": [],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".sbt": "sbt",
+            ".sc": "scala",
+            ".scala": "scala"
+          },
+          "initializationOptions": {
+            "isExitOnShutdown": true,
+            "statusBarProvider": "log-message"
+          },
+          "settings": {},
+          "startupTimeout": 90000,
+          "maxRestarts": 3
+        }
+      }
+    },
+    {
+      "name": "mdbase-lsp",
+      "version": "0.1.0",
+      "source": "./mdbase-lsp",
+      "description": "Language server for mdbase markdown collections",
+      "category": "development",
+      "tags": [
+        "markdown",
+        "mdbase",
+        "lsp",
+        "language-server"
+      ],
+      "author": {
+        "name": "Piebald LLC",
+        "email": "support@piebald.ai"
+      },
+      "lspServers": {
+        "markdown": {
+          "command": "mdbase-lsp",
+          "args": [],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".md": "markdown"
+          },
+          "initializationOptions": {},
+          "settings": {},
+          "maxRestarts": 3
+        }
+      }
+    },
+    {
+      "name": "lean4-lsp",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/LucianoXu/claude-lean4-lsp.git",
+        "path": "plugins/lean4-lsp"
+      },
+      "description": "Lean 4 language server with per-file Lake project-root detection (lake serve, or lean --server for standalone files), elan toolchain discovery, multi-project and worktree routing, and bounded memory (Lean workers are closed when idle or past a cap). Bundles the lean-goal CLI for proof goals, candidate tactics and Mathlib-wide lemma search.",
+      "category": "development",
+      "tags": [
+        "lean",
+        "lean4",
+        "theorem-proving",
+        "mathematics",
+        "formal-verification",
+        "lake"
+      ],
+      "author": {
+        "name": "Yingte Xu",
+        "email": "lucianoxu@foxmail.com"
+      }
+    },
+    {
+      "name": "svelte-lsp",
+      "version": "0.1.0",
+      "source": "./svelte",
+      "description": "Svelte language server integration",
+      "category": "development",
+      "tags": [
+        "svelte",
+        "lsp",
+        "language-server"
+      ],
+      "author": {
+        "name": "RaviTharuma",
+        "email": "ravi.tharuma@lava.agency"
+      },
+      "lspServers": {
+        "svelte": {
+          "command": "svelteserver",
+          "args": [
+            "--stdio"
+          ],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".svelte": "svelte"
+          },
+          "initializationOptions": {},
+          "settings": {},
+          "startupTimeout": 60000,
+          "shutdownTimeout": 15000,
+          "maxRestarts": 3
+        }
+      }
+    },
+    {
+      "name": "haskell-language-server",
+      "version": "0.1.0",
+      "source": "./haskell-language-server",
+      "description": "Haskell language server with completion, references, type info, and document symbols",
+      "category": "development",
+      "tags": [
+        "haskell",
+        "lsp",
+        "language-server",
+        "hls",
+        "ghc"
+      ],
+      "author": {
+        "name": "Micah Stubbs",
+        "email": "git@micah.fyi"
+      },
+      "lspServers": {
+        "haskell": {
+          "command": "haskell-language-server-wrapper",
+          "args": [
+            "--lsp"
+          ],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".hs": "haskell",
+            ".lhs": "haskell"
+          },
+          "initializationOptions": {},
+          "settings": {},
+          "maxRestarts": 3
+        }
+      }
+    },
+    {
+      "name": "graphql-lsp",
+      "version": "0.1.0",
+      "source": "./graphql-lsp",
+      "description": "GraphQL language server for schema and operation intelligence",
+      "category": "development",
+      "tags": [
+        "graphql",
+        "lsp",
+        "language-server",
+        "schema"
+      ],
+      "author": {
+        "name": "Dale Seo"
+      },
+      "lspServers": {
+        "graphql": {
+          "command": "graphql-lsp",
+          "args": [
+            "server",
+            "-m",
+            "stream"
+          ],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".gql": "graphql",
+            ".graphql": "graphql",
+            ".graphqls": "graphql"
+          },
+          "initializationOptions": {},
+          "settings": {},
+          "maxRestarts": 3
+        }
+      }
+    },
+    {
+      "name": "elixir-ls",
+      "version": "0.1.0",
+      "source": "./elixir-ls",
+      "description": "Elixir language server (ElixirLS) with definitions, references, hover, and symbols",
+      "category": "development",
+      "tags": [
+        "elixir",
+        "lsp",
+        "language-server",
+        "elixir-ls",
+        "phoenix"
+      ],
+      "author": {
+        "name": "Morgan Allen",
+        "email": "morgan@skyslope.com"
+      },
+      "lspServers": {
+        "elixir": {
+          "command": "elixir-ls",
+          "args": [],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".ex": "elixir",
+            ".exs": "elixir",
+            ".heex": "phoenix-heex"
+          },
+          "initializationOptions": {},
+          "settings": {},
+          "startupTimeout": 60000,
+          "maxRestarts": 3
+        }
+      }
+    },
+    {
+      "name": "gleam",
+      "version": "0.1.0",
+      "source": "./gleam",
+      "description": "Gleam language server integration (bundled with the Gleam compiler)",
+      "category": "development",
+      "tags": [
+        "gleam",
+        "lsp",
+        "language-server",
+        "functional"
+      ],
+      "author": {
+        "name": "Piebald LLC",
+        "email": "support@piebald.ai"
+      },
+      "lspServers": {
+        "gleam": {
+          "command": "gleam",
+          "args": [
+            "lsp"
+          ],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".gleam": "gleam"
+          },
+          "initializationOptions": {},
+          "settings": {},
+          "maxRestarts": 3
+        }
+      }
+    },
+    {
+      "name": "bash-language-server",
+      "version": "0.1.0",
+      "source": "./bash-language-server",
+      "description": "Bash language server (bash-lsp) providing IDE features for shell scripts",
+      "category": "development",
+      "tags": [
+        "bash",
+        "shell",
+        "sh",
+        "lsp",
+        "language-server"
+      ],
+      "author": {
+        "name": "Piebald LLC",
+        "email": "support@piebald.ai"
+      },
+      "lspServers": {
+        "shellscript": {
+          "command": "bash-language-server",
+          "args": [
+            "start"
+          ],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".bash": "shellscript",
+            ".sh": "shellscript"
+          },
+          "initializationOptions": {},
+          "settings": {},
+          "maxRestarts": 3
+        }
+      }
+    },
+    {
+      "name": "swift-lsp",
+      "version": "0.1.0",
+      "source": "./swift-lsp",
+      "description": "Swift and Objective-C language server (sourcekit-lsp, macOS/Xcode)",
+      "category": "development",
+      "tags": [
+        "swift",
+        "objective-c",
+        "lsp",
+        "language-server",
+        "sourcekit",
+        "xcode",
+        "macos"
+      ],
+      "author": {
+        "name": "Piebald LLC",
+        "email": "support@piebald.ai"
+      },
+      "lspServers": {
+        "swift": {
+          "command": "sourcekit-lsp",
+          "args": [],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".c": "c",
+            ".h": "objective-c",
+            ".m": "objective-c",
+            ".mm": "objective-cpp",
+            ".swift": "swift"
+          },
+          "initializationOptions": {},
+          "settings": {},
+          "maxRestarts": 3
+        }
+      }
+    },
+    {
+      "name": "perl-lsp",
+      "version": "0.1.0",
+      "source": "./perl-lsp",
+      "description": "Perl language server (perl-lsp) with type inference, cross-file navigation, and framework intelligence",
+      "category": "development",
+      "tags": [
+        "perl",
+        "lsp",
+        "language-server"
+      ],
+      "author": {
+        "name": "Piebald LLC",
+        "email": "support@piebald.ai"
+      },
+      "lspServers": {
+        "perl": {
+          "command": "perl-lsp",
+          "args": [],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".cgi": "perl",
+            ".pl": "perl",
+            ".pm": "perl",
+            ".pod": "perl",
+            ".psgi": "perl",
+            ".t": "perl"
+          },
+          "initializationOptions": {},
+          "settings": {},
+          "maxRestarts": 3
+        }
+      }
+    },
+    {
+      "name": "tofu-ls",
+      "version": "0.1.0",
+      "source": "./tofu-ls",
+      "description": "Official OpenTofu language server",
+      "category": "development",
+      "tags": [
+        "opentofu",
+        "terraform",
+        "hcl",
+        "lsp",
+        "language-server"
+      ],
+      "author": {
+        "name": "Kilian PAQUIER",
+        "email": "noreply@kilianpaquier.dev"
+      },
+      "lspServers": {
+        "opentofu": {
+          "command": "tofu-ls",
+          "args": [
+            "serve"
+          ],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".tf": "opentofu",
+            ".tfvars": "opentofu-vars",
+            ".tofu": "opentofu"
+          },
+          "initializationOptions": {},
+          "settings": {},
+          "maxRestarts": 3
+        }
+      }
+    },
+    {
+      "name": "terraform-ls",
+      "version": "0.1.0",
+      "source": "./terraform-ls",
+      "description": "Official Terraform language server",
+      "category": "development",
+      "tags": [
+        "terraform",
+        "hcl",
+        "lsp",
+        "language-server"
+      ],
+      "author": {
+        "name": "Kilian PAQUIER",
+        "email": "noreply@kilianpaquier.dev"
+      },
+      "lspServers": {
+        "terraform": {
+          "command": "terraform-ls",
+          "args": [
+            "serve"
+          ],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".policy.hcl": "terraform-policy",
+            ".policytest.hcl": "terraform-policytest",
+            ".tf": "terraform",
+            ".tfcomponent.hcl": "terraform-stack",
+            ".tfdeploy.hcl": "terraform-deploy",
+            ".tfquery.hcl": "terraform-search",
+            ".tfvars": "terraform-vars"
+          },
+          "initializationOptions": {},
+          "settings": {},
+          "maxRestarts": 3
+        }
+      }
+    },
+    {
+      "name": "robotframework-lint-lsp",
+      "version": "0.1.0",
+      "source": "./robotframework-lint-lsp",
+      "description": "Robot Framework lint diagnostics (robocop rules plus RF 7.5 checks) for .robot and .resource files",
+      "category": "development",
+      "tags": [
+        "robotframework",
+        "robocop",
+        "lsp",
+        "language-server"
+      ],
+      "author": {
+        "name": "ai94iq"
+      },
+      "lspServers": {
+        "robotframework": {
+          "command": "robotframework-lint-lsp",
+          "args": [],
+          "transport": "stdio",
+          "extensionToLanguage": {
+            ".resource": "robotframework",
+            ".robot": "robotframework"
+          },
+          "initializationOptions": {},
+          "settings": {},
+          "startupTimeout": 60000,
+          "shutdownTimeout": 15000,
+          "maxRestarts": 3
+        }
+      }
+    }
+  ]
+}

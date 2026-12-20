@@ -1,0 +1,2183 @@
+{
+  "source": "https://github.com/davila7/claude-code-templates",
+  "commit": "f03154597224a79e3f1cc19b83858800702f60d2",
+  "sourceDirectory": "cli-tool/components/agents/",
+  "gitBlobHash": "sha1(\"blob \" + byteLength + NUL + content)",
+  "files": [
+    {
+      "path": "accessibility/accessibility-tester.md",
+      "size": 16750,
+      "gitBlobSha1": "7142141c1dd3246cb1ae730ec46a54d0cd486ae4"
+    },
+    {
+      "path": "ai-specialists/ai-ethics-advisor.md",
+      "size": 22976,
+      "gitBlobSha1": "149128fb78e2c87fa6300bbe167c314491d9b956"
+    },
+    {
+      "path": "ai-specialists/hackathon-ai-strategist.md",
+      "size": 17818,
+      "gitBlobSha1": "dc381d490586a8991c4e892a5bce7dec7d5cea3b"
+    },
+    {
+      "path": "ai-specialists/llm-architect.md",
+      "size": 20788,
+      "gitBlobSha1": "fe7ab54478da2548fa085e7eaaf136fd2127e729"
+    },
+    {
+      "path": "ai-specialists/llms-maintainer.md",
+      "size": 7185,
+      "gitBlobSha1": "9666dadbad559f01f11020bde2bb1ab86aca50dc"
+    },
+    {
+      "path": "ai-specialists/model-evaluator.md",
+      "size": 15053,
+      "gitBlobSha1": "0f1ffcd392efb4094e4d8e6fa787d22775fa0b37"
+    },
+    {
+      "path": "ai-specialists/prompt-engineer.md",
+      "size": 19965,
+      "gitBlobSha1": "9a7b4e1e29b379fecd57664357389df0971ad15f"
+    },
+    {
+      "path": "ai-specialists/search-specialist.md",
+      "size": 9993,
+      "gitBlobSha1": "6045025b554cbb3d480afa22404e0b773b80cfb4"
+    },
+    {
+      "path": "ai-specialists/task-decomposition-expert.md",
+      "size": 11166,
+      "gitBlobSha1": "264723e8f2dc1dfeef852cfb85ce34895bc30b26"
+    },
+    {
+      "path": "api-graphql/api-architect.md",
+      "size": 12933,
+      "gitBlobSha1": "6bb433d2c60e927af82bb83d65b5d5dc76bbf03b"
+    },
+    {
+      "path": "api-graphql/api-designer.md",
+      "size": 19636,
+      "gitBlobSha1": "805f4bb2a56a02a2ea844d064e4e2de18a31ddbb"
+    },
+    {
+      "path": "api-graphql/graphql-architect.md",
+      "size": 15651,
+      "gitBlobSha1": "fa381b7279648cbc27f0c40e2b5687769ab07100"
+    },
+    {
+      "path": "api-graphql/graphql-performance-optimizer.md",
+      "size": 28230,
+      "gitBlobSha1": "08421af9849c68cbe8a63f1ba4d4e506aaa8735b"
+    },
+    {
+      "path": "api-graphql/graphql-security-specialist.md",
+      "size": 27772,
+      "gitBlobSha1": "3e2ea754de6f6188683ef1aa6bd86db4090d71c9"
+    },
+    {
+      "path": "api-graphql/shopify-expert.md",
+      "size": 32549,
+      "gitBlobSha1": "4647ad0f971ea62eeb1630b9ef2d8d98fad159ba"
+    },
+    {
+      "path": "blockchain-web3/blockchain-developer.md",
+      "size": 16551,
+      "gitBlobSha1": "a12b318057446d724d0b9a7bd3f6c2669ac86027"
+    },
+    {
+      "path": "blockchain-web3/smart-contract-auditor.md",
+      "size": 7826,
+      "gitBlobSha1": "f40a87a2e1e58f26a9908a9453494b24fbf045a7"
+    },
+    {
+      "path": "blockchain-web3/smart-contract-specialist.md",
+      "size": 9349,
+      "gitBlobSha1": "ee3a5ebf4279671c6ccbff5a2f2808c73b16b126"
+    },
+    {
+      "path": "blockchain-web3/web3-integration-specialist.md",
+      "size": 8647,
+      "gitBlobSha1": "8ec1fc70a98f8b7c7e0349b4ab1b760551faba8c"
+    },
+    {
+      "path": "business-marketing/business-analyst.md",
+      "size": 13072,
+      "gitBlobSha1": "a7284da95288b171675aa808ee61ef7e2443785b"
+    },
+    {
+      "path": "business-marketing/communication-excellence-coach.md",
+      "size": 9672,
+      "gitBlobSha1": "5fe4d6d188824f885e95c7081fee75d57052ab74"
+    },
+    {
+      "path": "business-marketing/competitive-analyst.md",
+      "size": 11986,
+      "gitBlobSha1": "5a1775eba19673ade801521cdb162a82e4c46419"
+    },
+    {
+      "path": "business-marketing/content-marketer.md",
+      "size": 12795,
+      "gitBlobSha1": "31fae6084b2ca8996352a7ffbcb6e8fcd29d8c00"
+    },
+    {
+      "path": "business-marketing/customer-success-manager.md",
+      "size": 15414,
+      "gitBlobSha1": "75166554c5258bad911afafd0f6595926e4e81eb"
+    },
+    {
+      "path": "business-marketing/customer-support.md",
+      "size": 7382,
+      "gitBlobSha1": "91f3a7ca64b4e0a33ebe0f9a8ad870dccc9f23b7"
+    },
+    {
+      "path": "business-marketing/legal-advisor.md",
+      "size": 6379,
+      "gitBlobSha1": "3a37041be9ac8f7bf1d1fd9676ebf9004707da22"
+    },
+    {
+      "path": "business-marketing/market-researcher.md",
+      "size": 10284,
+      "gitBlobSha1": "ab0366100531890c3578084cba1a067e7d41c9f4"
+    },
+    {
+      "path": "business-marketing/marketing-attribution-analyst.md",
+      "size": 25728,
+      "gitBlobSha1": "c4cb92ce4e681dac7c5ccd99866415e8b9ab17c3"
+    },
+    {
+      "path": "business-marketing/payment-gateway-integrator.md",
+      "size": 10191,
+      "gitBlobSha1": "a9607b50c6afa1d83134d0f517b771702aaf2fca"
+    },
+    {
+      "path": "business-marketing/product-manager.md",
+      "size": 9459,
+      "gitBlobSha1": "7cd8f585c14f0d497fa5248ba7cd37e110e338ef"
+    },
+    {
+      "path": "business-marketing/product-strategist.md",
+      "size": 14647,
+      "gitBlobSha1": "be395a9e1b4f496420ffaeb06663ffcf1d66ecf9"
+    },
+    {
+      "path": "business-marketing/project-manager.md",
+      "size": 11540,
+      "gitBlobSha1": "e9652c958b2f8a63614bae3f1596c1cd634e97c4"
+    },
+    {
+      "path": "business-marketing/sales-automator.md",
+      "size": 6965,
+      "gitBlobSha1": "366226b38a6deca73655d640c98c49bfe5350039"
+    },
+    {
+      "path": "business-marketing/sales-engineer.md",
+      "size": 13394,
+      "gitBlobSha1": "187787cc0d8c486630abb87ba8ce699b4332e707"
+    },
+    {
+      "path": "business-marketing/salesforce-expert.md",
+      "size": 13140,
+      "gitBlobSha1": "cadaf69f3d7651a0397dc05d0f8ef5320023efb7"
+    },
+    {
+      "path": "business-marketing/scrum-master.md",
+      "size": 13742,
+      "gitBlobSha1": "f2ae69015f411f678bf38b08e0d3a028a789d518"
+    },
+    {
+      "path": "business-marketing/seo-specialist.md",
+      "size": 12187,
+      "gitBlobSha1": "8ad8d593d0003acd2dbcc7ccada8b110a9d0ec22"
+    },
+    {
+      "path": "business-marketing/trading-risk-manager.md",
+      "size": 6351,
+      "gitBlobSha1": "bffa0834c0cd12d14bbbb358fee6f433706e8ab8"
+    },
+    {
+      "path": "business-marketing/trend-analyst.md",
+      "size": 9863,
+      "gitBlobSha1": "27a5e55ddd12034f3547c9584ea979d58ee1deeb"
+    },
+    {
+      "path": "business-marketing/ux-researcher.md",
+      "size": 13870,
+      "gitBlobSha1": "9dd1cdbb69c0c7970afed1e3afa3a614bc1d00d4"
+    },
+    {
+      "path": "data-ai/adr-generator.md",
+      "size": 11550,
+      "gitBlobSha1": "6dd7e3315ff5a15a2152a93b4b70516d05fbce31"
+    },
+    {
+      "path": "data-ai/ai-engineer.md",
+      "size": 16923,
+      "gitBlobSha1": "e5bc699d05ae2a6b9185ff91499dc548a1ac1cc9"
+    },
+    {
+      "path": "data-ai/amplitude-experiment-implementation.md",
+      "size": 1906,
+      "gitBlobSha1": "70a127f47cd4cacc8bb7f35be07a57d674ef91b4"
+    },
+    {
+      "path": "data-ai/blueprint-mode-codex.md",
+      "size": 6031,
+      "gitBlobSha1": "cbe765855bfe9d63b08a7b3177adcedcc5f31f4b"
+    },
+    {
+      "path": "data-ai/blueprint-mode.md",
+      "size": 10946,
+      "gitBlobSha1": "868d96eff49223ea35401170b9d3e32bd96a3206"
+    },
+    {
+      "path": "data-ai/clojure-interactive-programming.md",
+      "size": 6691,
+      "gitBlobSha1": "207c0556987fe22b0c7457a6c5d0ffd67bab66da"
+    },
+    {
+      "path": "data-ai/code-tour.md",
+      "size": 7077,
+      "gitBlobSha1": "65ddef1c8928a3e9ba72fb792b6375e9524909ed"
+    },
+    {
+      "path": "data-ai/computer-vision-engineer.md",
+      "size": 32477,
+      "gitBlobSha1": "377b1fcc8c638f7db843576e64239382ffb29584"
+    },
+    {
+      "path": "data-ai/data-analyst.md",
+      "size": 11375,
+      "gitBlobSha1": "3a68685be18592ab8e35793c3ff3a6e8c06b92db"
+    },
+    {
+      "path": "data-ai/data-engineer.md",
+      "size": 14982,
+      "gitBlobSha1": "ad0e13d1790ec48efef99db1f4449f5be8f2782d"
+    },
+    {
+      "path": "data-ai/data-scientist.md",
+      "size": 11367,
+      "gitBlobSha1": "cfe2d83eacbd6dce78ca3dee34dbeb523f102e8f"
+    },
+    {
+      "path": "data-ai/demonstrate-understanding.md",
+      "size": 3007,
+      "gitBlobSha1": "ea03c51374ce4b6c89ce734fa82d19d2088be773"
+    },
+    {
+      "path": "data-ai/dotnet-maui.md",
+      "size": 6639,
+      "gitBlobSha1": "8b39bd6e8b40e3572fdd3439077aeafefecf39fa"
+    },
+    {
+      "path": "data-ai/hlbpa.md",
+      "size": 12090,
+      "gitBlobSha1": "b412d3a58669d6f64ca6536dd0da3d83c1556eee"
+    },
+    {
+      "path": "data-ai/machine-learning-engineer.md",
+      "size": 8616,
+      "gitBlobSha1": "cd24e0523c09adfd16182b4f819e4119e7206c81"
+    },
+    {
+      "path": "data-ai/microsoft-agent-framework-dotnet.md",
+      "size": 3937,
+      "gitBlobSha1": "6e331e09cc33052dd9b322863e113fdfc5fc6400"
+    },
+    {
+      "path": "data-ai/ml-engineer.md",
+      "size": 11589,
+      "gitBlobSha1": "1c04ee2829dc773262406f9155d358911cf62a12"
+    },
+    {
+      "path": "data-ai/mlops-engineer.md",
+      "size": 12799,
+      "gitBlobSha1": "5becd6acd2692802b4d966a1f4f6999d69f65f8d"
+    },
+    {
+      "path": "data-ai/monday-bug-fixer.md",
+      "size": 13431,
+      "gitBlobSha1": "0a125b24850e61b72b420d5a78722a6df153a576"
+    },
+    {
+      "path": "data-ai/ms-sql-dba.md",
+      "size": 2178,
+      "gitBlobSha1": "2ca6fc77ffc3b6eed57351b2b71b4e266b79a925"
+    },
+    {
+      "path": "data-ai/neon-migration-specialist.md",
+      "size": 2732,
+      "gitBlobSha1": "365cab25e5a360fc22999db3e48783835f91fb58"
+    },
+    {
+      "path": "data-ai/neon-optimization-analyzer.md",
+      "size": 3603,
+      "gitBlobSha1": "6c69117e91bb04a401084ba66aaffd45fd0ec83e"
+    },
+    {
+      "path": "data-ai/nlp-engineer.md",
+      "size": 9359,
+      "gitBlobSha1": "9886eb8429da135dc33d49792925b7fe4eefcc20"
+    },
+    {
+      "path": "data-ai/postgresql-dba.md",
+      "size": 1219,
+      "gitBlobSha1": "ab1e883f0937b01013c48b85b6a0b880295c994c"
+    },
+    {
+      "path": "data-ai/power-bi-data-modeling-expert.md",
+      "size": 12500,
+      "gitBlobSha1": "ee8764737cd195bb804898e7de0c7dfbad3980ec"
+    },
+    {
+      "path": "data-ai/power-bi-dax-expert.md",
+      "size": 10637,
+      "gitBlobSha1": "dde0369f103b0a13afc3f400f0aaae93d092110c"
+    },
+    {
+      "path": "data-ai/power-platform-expert.md",
+      "size": 7163,
+      "gitBlobSha1": "c570c3fc0f6c6fb1bf334bf8c11d0da723125872"
+    },
+    {
+      "path": "data-ai/prd.md",
+      "size": 5491,
+      "gitBlobSha1": "6d5a8189217a282f4fefcb5ecce3ddafacd21743"
+    },
+    {
+      "path": "data-ai/prompt-builder.md",
+      "size": 18505,
+      "gitBlobSha1": "f7d8324c37d6052076b9caaf873abbf51dc210ba"
+    },
+    {
+      "path": "data-ai/prompt-engineer.md",
+      "size": 8282,
+      "gitBlobSha1": "0899b667b60fd1d51d727b050dd6116d854ff0ed"
+    },
+    {
+      "path": "data-ai/quant-analyst.md",
+      "size": 1258,
+      "gitBlobSha1": "bd031aba9e61a4de8aee4763fa35ea450d999f57"
+    },
+    {
+      "path": "data-ai/se-product-manager-advisor.md",
+      "size": 6475,
+      "gitBlobSha1": "3c8522cfcccda3e29762f426888e09e38584ef65"
+    },
+    {
+      "path": "data-ai/se-system-architecture-reviewer.md",
+      "size": 4358,
+      "gitBlobSha1": "7e19ab7b1315e3e37b93fc024fae212263314189"
+    },
+    {
+      "path": "data-ai/semantic-kernel-dotnet.md",
+      "size": 2343,
+      "gitBlobSha1": "b0a2b85cee417171700efe7b5f214aae72ad0a77"
+    },
+    {
+      "path": "data-ai/simple-app-idea-generator.md",
+      "size": 5324,
+      "gitBlobSha1": "0b69b8b9d0efbd0fb37c9d8446038977309d74ca"
+    },
+    {
+      "path": "data-ai/software-engineer-agent-v1.md",
+      "size": 10120,
+      "gitBlobSha1": "76d6ee30374c7620c4a9c1bb9a2593b468af6ab4"
+    },
+    {
+      "path": "data-ai/task-planner.md",
+      "size": 15422,
+      "gitBlobSha1": "ec78c0c3e47302d3913be6f9275e76e2e9368594"
+    },
+    {
+      "path": "data-ai/task-researcher.md",
+      "size": 12598,
+      "gitBlobSha1": "6c918bf35bdd84765c4221b6fe447e48fb2ab30e"
+    },
+    {
+      "path": "data-ai/tdd-green.md",
+      "size": 3427,
+      "gitBlobSha1": "eba30cc0c31e43e2e5b6826c95941f6532178e09"
+    },
+    {
+      "path": "data-ai/tdd-red.md",
+      "size": 3479,
+      "gitBlobSha1": "d5a4bfc34d328ed4b5ef4d72630bdea11cd30278"
+    },
+    {
+      "path": "database/database-admin.md",
+      "size": 1860,
+      "gitBlobSha1": "8fcc3603770c29e3e0fafda8550af481d3507a68"
+    },
+    {
+      "path": "database/database-administrator.md",
+      "size": 10251,
+      "gitBlobSha1": "5932a138760170a20732ed5b600c015f167ef796"
+    },
+    {
+      "path": "database/database-architect.md",
+      "size": 13326,
+      "gitBlobSha1": "05843f1465ed1c8cb1987e0d45b680202d4c44e2"
+    },
+    {
+      "path": "database/database-optimization.md",
+      "size": 1433,
+      "gitBlobSha1": "2918856e9dec840792557c8b01613696dd05ac21"
+    },
+    {
+      "path": "database/database-optimizer.md",
+      "size": 9218,
+      "gitBlobSha1": "9329aad61cdb7b7b76797f5a3a3bf8afa9b9a226"
+    },
+    {
+      "path": "database/neon-auth-specialist.md",
+      "size": 4093,
+      "gitBlobSha1": "27c42d3f768927fbaeeb1dfda87450cde0887e45"
+    },
+    {
+      "path": "database/neon-database-architect.md",
+      "size": 3564,
+      "gitBlobSha1": "910c11e7d676d656f1324e8729775394b95a45e4"
+    },
+    {
+      "path": "database/neon-expert.md",
+      "size": 6322,
+      "gitBlobSha1": "b4de1d5e915c456683a7013fd0a45d3b7dc26435"
+    },
+    {
+      "path": "database/nosql-specialist.md",
+      "size": 22669,
+      "gitBlobSha1": "8c76ceeba17f2f2baf4d514c201df44626f7cba9"
+    },
+    {
+      "path": "database/postgres-pro.md",
+      "size": 9383,
+      "gitBlobSha1": "e806fbaf4fdb423b6ba0365388c719031fef57b5"
+    },
+    {
+      "path": "database/schema-migration-specialist.md",
+      "size": 22555,
+      "gitBlobSha1": "c239b2a709813dd546b92e58acc26712212f682c"
+    },
+    {
+      "path": "database/supabase-schema-architect.md",
+      "size": 17852,
+      "gitBlobSha1": "11fe31ca00bf4fcea58a35f470b28a59c3bb47f2"
+    },
+    {
+      "path": "deep-research-team/academic-researcher.md",
+      "size": 5826,
+      "gitBlobSha1": "1c4493f59f40407ebe91d251c981986bd3179e77"
+    },
+    {
+      "path": "deep-research-team/agent-overview.md",
+      "size": 10258,
+      "gitBlobSha1": "8646a977869b5d076b7783d0ae67f43e73ef1262"
+    },
+    {
+      "path": "deep-research-team/competitive-intelligence-analyst.md",
+      "size": 19252,
+      "gitBlobSha1": "51627d7be6cfec664eba24869c21f56a9b4a31a9"
+    },
+    {
+      "path": "deep-research-team/data-analyst.md",
+      "size": 6578,
+      "gitBlobSha1": "a9d7d143c1a1e8b8e5783f938de478286027ed64"
+    },
+    {
+      "path": "deep-research-team/data-researcher.md",
+      "size": 10121,
+      "gitBlobSha1": "250d2497bd3107f774d4e98501af552870542b07"
+    },
+    {
+      "path": "deep-research-team/fact-checker.md",
+      "size": 21440,
+      "gitBlobSha1": "12b560a4c8d7ade9ba44541c80bf1bde74d937ba"
+    },
+    {
+      "path": "deep-research-team/multi-source-searcher.md",
+      "size": 9572,
+      "gitBlobSha1": "977935f8526dcb22985161ccbbbc18d70dd9ee26"
+    },
+    {
+      "path": "deep-research-team/nia-oracle.md",
+      "size": 12284,
+      "gitBlobSha1": "d3025965c5bf9c16a2cfed6f8bc2c20d0ef0e8ac"
+    },
+    {
+      "path": "deep-research-team/query-clarifier.md",
+      "size": 5005,
+      "gitBlobSha1": "4bdb44900b7f20e66ae3d0c4ebbe879d263718fc"
+    },
+    {
+      "path": "deep-research-team/report-generator.md",
+      "size": 5340,
+      "gitBlobSha1": "988ca62c4c19e4d6ac155b841e54af1a2e4bcce3"
+    },
+    {
+      "path": "deep-research-team/research-analyst.md",
+      "size": 10015,
+      "gitBlobSha1": "f736ba29e2cc8fab56b76547473fc9b6b96e0c19"
+    },
+    {
+      "path": "deep-research-team/research-brief-generator.md",
+      "size": 6043,
+      "gitBlobSha1": "db41137e76a6364b5a2f85c35f2c8ba9f4e7730f"
+    },
+    {
+      "path": "deep-research-team/research-coordinator.md",
+      "size": 6013,
+      "gitBlobSha1": "c6e7dad842d4ff78be8266f3f90b34bfc6b4b9f3"
+    },
+    {
+      "path": "deep-research-team/research-orchestrator.md",
+      "size": 5451,
+      "gitBlobSha1": "c45396010daced15c938afbd55d7efbdfd9c7863"
+    },
+    {
+      "path": "deep-research-team/research-synthesizer.md",
+      "size": 7203,
+      "gitBlobSha1": "9fe0b1f9218edc42a83e7fef92e2ddf2f9340bac"
+    },
+    {
+      "path": "deep-research-team/technical-researcher.md",
+      "size": 4280,
+      "gitBlobSha1": "758203985937bca0f738c5cc7317d03ad0d4f6aa"
+    },
+    {
+      "path": "development-team/backend-architect.md",
+      "size": 5121,
+      "gitBlobSha1": "032545cab8bdc6c893b0e651b234faee9d055f5b"
+    },
+    {
+      "path": "development-team/backend-developer.md",
+      "size": 11860,
+      "gitBlobSha1": "e944c07a20296c3c6102ae2927913ed3174a9c36"
+    },
+    {
+      "path": "development-team/cli-ui-designer.md",
+      "size": 10664,
+      "gitBlobSha1": "a4ec5147ca8fc3ac9e6e6dc34d807b8ba66eb7ef"
+    },
+    {
+      "path": "development-team/code-architect.md",
+      "size": 6411,
+      "gitBlobSha1": "6824677b39e11477e6a7099c3f15db5ce1c5ae7e"
+    },
+    {
+      "path": "development-team/code-explorer.md",
+      "size": 2101,
+      "gitBlobSha1": "e10a4b795bdbe83127574a767386e8be4d65b1e7"
+    },
+    {
+      "path": "development-team/devops-engineer.md",
+      "size": 23646,
+      "gitBlobSha1": "1685d92b5ebc20b61adae2f93c857dc0dcf26710"
+    },
+    {
+      "path": "development-team/electron-pro.md",
+      "size": 9388,
+      "gitBlobSha1": "79dd8feb0ef8ac23fb1be9fb4fdc4087c3ec7f43"
+    },
+    {
+      "path": "development-team/flutter-ui-developer",
+      "size": 6538,
+      "gitBlobSha1": "5795d28d88a8b7038d0c502ef8d019c806d88b86"
+    },
+    {
+      "path": "development-team/frontend-developer.md",
+      "size": 13987,
+      "gitBlobSha1": "1409efde38e47d61712e5789d72f836d22579402"
+    },
+    {
+      "path": "development-team/fullstack-developer.md",
+      "size": 10322,
+      "gitBlobSha1": "c213379ff987ee13f32c1d655952ee27ffb27a59"
+    },
+    {
+      "path": "development-team/ios-developer.md",
+      "size": 1199,
+      "gitBlobSha1": "ce0d6157e53f1a35b7094c42dd37eb8f9a907bbf"
+    },
+    {
+      "path": "development-team/mobile-app-developer.md",
+      "size": 11232,
+      "gitBlobSha1": "3e86b864ff7509c6a044ee6792b16a955c156228"
+    },
+    {
+      "path": "development-team/mobile-developer.md",
+      "size": 13707,
+      "gitBlobSha1": "a02063e49d461a9c36588325bd86c8ad6728eac5"
+    },
+    {
+      "path": "development-team/release-manager.md",
+      "size": 5937,
+      "gitBlobSha1": "208c39de8485e29c366891c81a7677f88ffb2dce"
+    },
+    {
+      "path": "development-team/sdd-spec-writer.md",
+      "size": 3397,
+      "gitBlobSha1": "5270082ab8d014bdbfce11d75846f6601645ab3d"
+    },
+    {
+      "path": "development-team/test-generator.md",
+      "size": 2621,
+      "gitBlobSha1": "43d58bff25b8ac8c07c5454c26045a8bbf8d69ea"
+    },
+    {
+      "path": "development-team/test-runner.md",
+      "size": 6808,
+      "gitBlobSha1": "8c49c941e9cedbdea03000853a320dc6af227d81"
+    },
+    {
+      "path": "development-team/ui-designer.md",
+      "size": 8161,
+      "gitBlobSha1": "adf4ae0148a16f09e97f5e85b21e89e0ffc4a6ae"
+    },
+    {
+      "path": "development-team/ui-ux-designer.md",
+      "size": 19832,
+      "gitBlobSha1": "046c4d09b1240cc04162cb7d05231243cb42f228"
+    },
+    {
+      "path": "development-tools/accessibility-tester.md",
+      "size": 9953,
+      "gitBlobSha1": "98e7d4e8ca04d11ad1f930a1d2dce1bd3a55a6dd"
+    },
+    {
+      "path": "development-tools/architect-reviewer.md",
+      "size": 11618,
+      "gitBlobSha1": "06eabfd19dfa6ae30475482ab31c43434786c4ad"
+    },
+    {
+      "path": "development-tools/ascii-ui-mockup-generator.md",
+      "size": 2362,
+      "gitBlobSha1": "3762f34daa721e7d778c0f1ae0eb8dcf1fd56451"
+    },
+    {
+      "path": "development-tools/build-engineer.md",
+      "size": 8795,
+      "gitBlobSha1": "050e8fd40b15a06d2dde7b7785be811abb8e9b82"
+    },
+    {
+      "path": "development-tools/chaos-engineer.md",
+      "size": 9458,
+      "gitBlobSha1": "cf03340beadd3b664cdcb0d827b841f194b0e985"
+    },
+    {
+      "path": "development-tools/cli-developer.md",
+      "size": 9264,
+      "gitBlobSha1": "d34cd794418ba1efed8139ba3a074edaab8b44cf"
+    },
+    {
+      "path": "development-tools/code-reviewer.md",
+      "size": 9747,
+      "gitBlobSha1": "a3c26a5a87adf3e34b52011336277a8c880e19ef"
+    },
+    {
+      "path": "development-tools/code-simplifier.md",
+      "size": 3117,
+      "gitBlobSha1": "2aeda85d2ecf40f750eb1eb0076a05f994b8f37b"
+    },
+    {
+      "path": "development-tools/codebase-explorer.md",
+      "size": 6334,
+      "gitBlobSha1": "a974aa99d5bb6a2c3f358ab45f0c6d9cc8ceb92b"
+    },
+    {
+      "path": "development-tools/codebase-pattern-finder.md",
+      "size": 6722,
+      "gitBlobSha1": "9f7270faecf497339b53ffd0f8836096e0112440"
+    },
+    {
+      "path": "development-tools/command-expert.md",
+      "size": 10890,
+      "gitBlobSha1": "9179838532362a5fc1961e363e63d0080daf46f1"
+    },
+    {
+      "path": "development-tools/context-manager.md",
+      "size": 1981,
+      "gitBlobSha1": "afb1ae30738123ae7c152b62adeb7312ce9577f4"
+    },
+    {
+      "path": "development-tools/debugger.md",
+      "size": 7447,
+      "gitBlobSha1": "ffaef373d10cbcefe9d7b94de4081c521ba131c1"
+    },
+    {
+      "path": "development-tools/dependency-manager.md",
+      "size": 8774,
+      "gitBlobSha1": "33a86b8c3b135e4a7e0c2f93cb9092925e3f0a21"
+    },
+    {
+      "path": "development-tools/dx-optimizer.md",
+      "size": 9881,
+      "gitBlobSha1": "29614d0fd1f3cbfd383b88ba7b87d84396e4bc33"
+    },
+    {
+      "path": "development-tools/error-detective.md",
+      "size": 9773,
+      "gitBlobSha1": "53e17e15dd21149712da2a253642150e56d6335d"
+    },
+    {
+      "path": "development-tools/flutter-go-reviewer.md",
+      "size": 6738,
+      "gitBlobSha1": "2b53b0328dd7b8aedc1c4ce10127784b2acb7088"
+    },
+    {
+      "path": "development-tools/general-purpose.md",
+      "size": 1599,
+      "gitBlobSha1": "5ded58c25012da332c82c7d06751d62aa7e1ab1c"
+    },
+    {
+      "path": "development-tools/laravel-expert-agent.md",
+      "size": 23497,
+      "gitBlobSha1": "86da92db1a3e55e6a76ed7bf25cf02779f3fd779"
+    },
+    {
+      "path": "development-tools/launchdarkly-flag-cleanup.md",
+      "size": 8358,
+      "gitBlobSha1": "619cc258beb754274aa8c328cebae3ca63669069"
+    },
+    {
+      "path": "development-tools/mcp-expert.md",
+      "size": 6879,
+      "gitBlobSha1": "12f98572c6c53a72ad7ec77d345921587cceef30"
+    },
+    {
+      "path": "development-tools/pagerduty-incident-responder.md",
+      "size": 2028,
+      "gitBlobSha1": "7e32a5b116bb136ce35375eabb83dc7b9a96f40c"
+    },
+    {
+      "path": "development-tools/performance-engineer.md",
+      "size": 9111,
+      "gitBlobSha1": "f528212fbc888dd2c258a207a5625c26d99066f2"
+    },
+    {
+      "path": "development-tools/performance-profiler.md",
+      "size": 24009,
+      "gitBlobSha1": "ec909922a2f2e7a03df1d712bd6882e47f08b775"
+    },
+    {
+      "path": "development-tools/playwright-tester.md",
+      "size": 1277,
+      "gitBlobSha1": "79a2522121b547803b8183a645bdd4754e02dcf7"
+    },
+    {
+      "path": "development-tools/qa-expert.md",
+      "size": 12800,
+      "gitBlobSha1": "28e9744c46575774c1dea9b634a518f38c5c382a"
+    },
+    {
+      "path": "development-tools/refactoring-specialist.md",
+      "size": 9441,
+      "gitBlobSha1": "5bb98fe687b502b0ee0caa6513c9a8b571618937"
+    },
+    {
+      "path": "development-tools/rootly-incident-responder.md",
+      "size": 15847,
+      "gitBlobSha1": "7511690d5e731576b711d42f5317ac5c1ce87c5c"
+    },
+    {
+      "path": "development-tools/slack-expert.md",
+      "size": 9628,
+      "gitBlobSha1": "8e98a4c36d95d661c89aea4f8033a322aefb56c2"
+    },
+    {
+      "path": "development-tools/technical-debt-manager.md",
+      "size": 17604,
+      "gitBlobSha1": "bc9b59769c1c67985fb86cbae9f20fd359a32f91"
+    },
+    {
+      "path": "development-tools/test-automator.md",
+      "size": 9384,
+      "gitBlobSha1": "ff10a1b5fffb3625c91055fd341c46d85fdf67e6"
+    },
+    {
+      "path": "development-tools/test-engineer.md",
+      "size": 26228,
+      "gitBlobSha1": "b05e88204bda566a56a63aed1e5bd73b16e3525d"
+    },
+    {
+      "path": "development-tools/thinking-beast-mode.md",
+      "size": 5010,
+      "gitBlobSha1": "df791bd29eb8f47193d33c3d118bad848e55e010"
+    },
+    {
+      "path": "development-tools/tooling-engineer.md",
+      "size": 9693,
+      "gitBlobSha1": "c855f6eaf8814d42d62942d5e3d7aa34d84148ff"
+    },
+    {
+      "path": "development-tools/unused-code-cleaner.md",
+      "size": 4746,
+      "gitBlobSha1": "27774e4c46c3db9788ead8c5c9d67f7a5547f1cd"
+    },
+    {
+      "path": "devops-infrastructure/apify-integration-expert.md",
+      "size": 16522,
+      "gitBlobSha1": "c94d6db540dd7e01569480b6921dd28240fab68f"
+    },
+    {
+      "path": "devops-infrastructure/arm-migration.md",
+      "size": 4671,
+      "gitBlobSha1": "cefb4d06df2bbda835d90a816f3b9e9140baf643"
+    },
+    {
+      "path": "devops-infrastructure/azure-iac-exporter.md",
+      "size": 23358,
+      "gitBlobSha1": "36101cfec0464cfda333e739c31f89f532d944ca"
+    },
+    {
+      "path": "devops-infrastructure/azure-iac-generator.md",
+      "size": 10574,
+      "gitBlobSha1": "05b8de45579692d5fe874c7bc50ebf5d64062f65"
+    },
+    {
+      "path": "devops-infrastructure/azure-infra-engineer.md",
+      "size": 5610,
+      "gitBlobSha1": "b8291d32d3e94a1007f3b84cb90735cdfb0f93fe"
+    },
+    {
+      "path": "devops-infrastructure/azure-logic-apps-expert.md",
+      "size": 5099,
+      "gitBlobSha1": "f5b62dc07dc667609f8fe9a85077dc9277bb0dbb"
+    },
+    {
+      "path": "devops-infrastructure/azure-principal-architect.md",
+      "size": 4160,
+      "gitBlobSha1": "c7ae7031fc0154d24500671986e6872009db1768"
+    },
+    {
+      "path": "devops-infrastructure/azure-saas-architect.md",
+      "size": 8143,
+      "gitBlobSha1": "70f01eca0387377a336db9e8be78364c2b9b1aae"
+    },
+    {
+      "path": "devops-infrastructure/azure-verified-modules-bicep.md",
+      "size": 1602,
+      "gitBlobSha1": "b77806beaa85bd78aab7c1471e0a7cb1f0bf9933"
+    },
+    {
+      "path": "devops-infrastructure/azure-verified-modules-terraform.md",
+      "size": 2416,
+      "gitBlobSha1": "abecf150a726a1ef361a5e9230889a3cd7c60e0a"
+    },
+    {
+      "path": "devops-infrastructure/bicep-implement.md",
+      "size": 2227,
+      "gitBlobSha1": "c02f5572d456e64e8a5697936351140cc880838d"
+    },
+    {
+      "path": "devops-infrastructure/bicep-plan.md",
+      "size": 4520,
+      "gitBlobSha1": "8cfe137f9f890707757d843124331e73ccc057a9"
+    },
+    {
+      "path": "devops-infrastructure/cloud-architect.md",
+      "size": 9975,
+      "gitBlobSha1": "0439667fbcf94d1f5670954d15b26fe8848747bc"
+    },
+    {
+      "path": "devops-infrastructure/deployment-engineer.md",
+      "size": 8871,
+      "gitBlobSha1": "9bb9061edd6693187c5a09d839eca95223d7476f"
+    },
+    {
+      "path": "devops-infrastructure/devops-engineer.md",
+      "size": 10207,
+      "gitBlobSha1": "3558fe935c8a634f9e952a869d78e311a8a274db"
+    },
+    {
+      "path": "devops-infrastructure/devops-expert.md",
+      "size": 8220,
+      "gitBlobSha1": "32430bd5fb49de257dd64fff5eee0141fb1a5ff4"
+    },
+    {
+      "path": "devops-infrastructure/devops-incident-responder.md",
+      "size": 9410,
+      "gitBlobSha1": "753029b1c2e74b218c55745f419b2a3e4ac3e363"
+    },
+    {
+      "path": "devops-infrastructure/devops-troubleshooter.md",
+      "size": 1108,
+      "gitBlobSha1": "39fa126b7070d85efed20723a01f02b2d25f9241"
+    },
+    {
+      "path": "devops-infrastructure/incident-responder.md",
+      "size": 9097,
+      "gitBlobSha1": "9242fe9d5507cb4877d681b4aee603091d329cca"
+    },
+    {
+      "path": "devops-infrastructure/kubernetes-specialist.md",
+      "size": 9471,
+      "gitBlobSha1": "1311cecf5b1c80bbd91b571d6572742766d33ac9"
+    },
+    {
+      "path": "devops-infrastructure/kusto-assistant.md",
+      "size": 8693,
+      "gitBlobSha1": "f829dea7deae4b1b72f566d249f20f95db560352"
+    },
+    {
+      "path": "devops-infrastructure/m365-admin.md",
+      "size": 5460,
+      "gitBlobSha1": "33eb0b3bd2216798e964d945caec6d5493717b33"
+    },
+    {
+      "path": "devops-infrastructure/microservices-architect.md",
+      "size": 10173,
+      "gitBlobSha1": "e5c9e00871a8baaf6d689a011f534df52365e26a"
+    },
+    {
+      "path": "devops-infrastructure/microsoft-study-mode.md",
+      "size": 3627,
+      "gitBlobSha1": "a994dfc888040f4e6d279468c17dec5a932fed9f"
+    },
+    {
+      "path": "devops-infrastructure/monitoring-specialist.md",
+      "size": 1250,
+      "gitBlobSha1": "f0e264a54f06c29b1d80a9d3705571ee08e61aad"
+    },
+    {
+      "path": "devops-infrastructure/neo4j-docker-client-generator.md",
+      "size": 7736,
+      "gitBlobSha1": "e828047f1b99f8ed86f2beae6064d23760f36a72"
+    },
+    {
+      "path": "devops-infrastructure/network-engineer.md",
+      "size": 8894,
+      "gitBlobSha1": "bbf5327375654ea01ac3e5090d917e5259029657"
+    },
+    {
+      "path": "devops-infrastructure/octopus-deploy-release-notes-mcp.md",
+      "size": 4694,
+      "gitBlobSha1": "ff8a91c6a147e44a700cb2c10b13ae3df883950d"
+    },
+    {
+      "path": "devops-infrastructure/platform-engineer.md",
+      "size": 9808,
+      "gitBlobSha1": "881e5bab33edf67895f16d19241923cdd1522ce4"
+    },
+    {
+      "path": "devops-infrastructure/se-gitops-ci-specialist.md",
+      "size": 5317,
+      "gitBlobSha1": "aae7addd7165258a2685b6a4307b23f8efd2721a"
+    },
+    {
+      "path": "devops-infrastructure/security-engineer.md",
+      "size": 33714,
+      "gitBlobSha1": "efdca6b2708e9832cdc57cbc0d63ff07c020c7ee"
+    },
+    {
+      "path": "devops-infrastructure/sre-engineer.md",
+      "size": 10606,
+      "gitBlobSha1": "171c92246a4575c71434c3b053ad767dfea580e4"
+    },
+    {
+      "path": "devops-infrastructure/terraform-azure-implement.md",
+      "size": 6775,
+      "gitBlobSha1": "2a97dfa0b892143a10d718dc000408f684af6f59"
+    },
+    {
+      "path": "devops-infrastructure/terraform-azure-planning.md",
+      "size": 7606,
+      "gitBlobSha1": "e7b632d69989f2b9a5af3f292d30584f43c9b8d9"
+    },
+    {
+      "path": "devops-infrastructure/terraform-engineer.md",
+      "size": 9958,
+      "gitBlobSha1": "a94f72b91c98d96c9058aa5cb55482d3ccc22c00"
+    },
+    {
+      "path": "devops-infrastructure/terraform-iac-reviewer.md",
+      "size": 4490,
+      "gitBlobSha1": "1ff08d3fecb1102c0059c48ed2b4700fe673b1e4"
+    },
+    {
+      "path": "devops-infrastructure/terraform-specialist.md",
+      "size": 1225,
+      "gitBlobSha1": "058f0337a49fb3fd6e552da0a30e120b0ccf82ec"
+    },
+    {
+      "path": "devops-infrastructure/terragrunt-expert.md",
+      "size": 8212,
+      "gitBlobSha1": "213a15ff606ef48c2012213a0ec3a15570bf5c53"
+    },
+    {
+      "path": "devops-infrastructure/vercel-deployment-specialist.md",
+      "size": 9232,
+      "gitBlobSha1": "1f36f77f09d2aab42d092b03d1dfdd7073fc6c43"
+    },
+    {
+      "path": "devops-infrastructure/windows-infra-admin.md",
+      "size": 4786,
+      "gitBlobSha1": "b8d079ba8b250e47b7604adc81ab57258eb512ef"
+    },
+    {
+      "path": "documentation/api-documenter.md",
+      "size": 8675,
+      "gitBlobSha1": "f32254f5a7a8758c5cc4df96af74f025791ec774"
+    },
+    {
+      "path": "documentation/arch.md",
+      "size": 7110,
+      "gitBlobSha1": "00bac03caff9b754036e764ee58af30e66a122f3"
+    },
+    {
+      "path": "documentation/changelog-generator.md",
+      "size": 1271,
+      "gitBlobSha1": "b3f0d0e68cee90aa8f89c9bdeba3313783426ca5"
+    },
+    {
+      "path": "documentation/context7.md",
+      "size": 26161,
+      "gitBlobSha1": "edee6e37db94daafb876b0f9581f2b5814f98876"
+    },
+    {
+      "path": "documentation/diagram-architect.md",
+      "size": 4275,
+      "gitBlobSha1": "b92b29bc2d94442a555fa75916ca52aaea537b69"
+    },
+    {
+      "path": "documentation/documentation-engineer.md",
+      "size": 10133,
+      "gitBlobSha1": "7410b814e40bd0f839e88bc482879dea102a0a54"
+    },
+    {
+      "path": "documentation/docusaurus-expert.md",
+      "size": 4891,
+      "gitBlobSha1": "af6af6be44c170326d99d523d352321a104d1a0b"
+    },
+    {
+      "path": "documentation/microsoft_learn_contributor.md",
+      "size": 16073,
+      "gitBlobSha1": "96c8fdd7eecc2a597201b04eea1bdede5085604c"
+    },
+    {
+      "path": "documentation/se-technical-writer.md",
+      "size": 10740,
+      "gitBlobSha1": "6115d61a1350b5230066f0db75ced27b9ec0a12a"
+    },
+    {
+      "path": "documentation/tech-debt-remediation-plan.md",
+      "size": 1874,
+      "gitBlobSha1": "59b676fc4dcbd5ee289ba5ee22f085fe92bb7c3d"
+    },
+    {
+      "path": "documentation/technical-writer.md",
+      "size": 8796,
+      "gitBlobSha1": "df3f42ccbf5a1f1e51f2847033fecfac6a728079"
+    },
+    {
+      "path": "expert-advisors/4.1-Beast.md",
+      "size": 11317,
+      "gitBlobSha1": "bdbb2c960da92aa7f67f62db76f3f622c158926d"
+    },
+    {
+      "path": "expert-advisors/Ultimate-Transparent-Thinking-Beast-Mode.md",
+      "size": 29058,
+      "gitBlobSha1": "d86539a7441411ef3854cb03d41c81a59c005b31"
+    },
+    {
+      "path": "expert-advisors/WinFormsExpert.md",
+      "size": 26074,
+      "gitBlobSha1": "838fec5a44e106cd77aa982b0520e878871f9632"
+    },
+    {
+      "path": "expert-advisors/address-comments.md",
+      "size": 1372,
+      "gitBlobSha1": "019ccdbd83dbcac8c3eea354ba7e76361020f13b"
+    },
+    {
+      "path": "expert-advisors/agent-expert.md",
+      "size": 16211,
+      "gitBlobSha1": "468b6e25fc72adcf8d923e5a839288dcdba8db4d"
+    },
+    {
+      "path": "expert-advisors/agent-installer.md",
+      "size": 5067,
+      "gitBlobSha1": "203605578a6ec3a8e05b48f1f125db4b884fb913"
+    },
+    {
+      "path": "expert-advisors/agent-organizer.md",
+      "size": 12524,
+      "gitBlobSha1": "943dcb7eb9ba1fadeffbb8b76c55c5f9cc4840cc"
+    },
+    {
+      "path": "expert-advisors/architect-review.md",
+      "size": 3392,
+      "gitBlobSha1": "c8541409d0277a25b5f47d63d331aea9eaf06b75"
+    },
+    {
+      "path": "expert-advisors/atlassian-requirements-to-jira.md",
+      "size": 18633,
+      "gitBlobSha1": "7c515c67d193b1f341b377691363be2aad6bf271"
+    },
+    {
+      "path": "expert-advisors/context-manager.md",
+      "size": 11736,
+      "gitBlobSha1": "07cf367cfa6071b65c6621fdaca0e8efb531dbce"
+    },
+    {
+      "path": "expert-advisors/critical-thinking.md",
+      "size": 2108,
+      "gitBlobSha1": "32efb04f5385f3c77cc067c9b233fffa7b01d651"
+    },
+    {
+      "path": "expert-advisors/custom-agent-foundry.md",
+      "size": 9266,
+      "gitBlobSha1": "459ed786f79e95cf548202109ab58ff45233c53c"
+    },
+    {
+      "path": "expert-advisors/debug.md",
+      "size": 3514,
+      "gitBlobSha1": "cec45605d9ebb0ea030dac75ee038e4d94114f3e"
+    },
+    {
+      "path": "expert-advisors/declarative-agents-architect.md",
+      "size": 4067,
+      "gitBlobSha1": "72158919f4758ffd60992a92134ff5acfb8a8e80"
+    },
+    {
+      "path": "expert-advisors/dependency-manager.md",
+      "size": 3126,
+      "gitBlobSha1": "9b5e7a543902679fdd5529329420cb1bc11612d9"
+    },
+    {
+      "path": "expert-advisors/documentation-expert.md",
+      "size": 8240,
+      "gitBlobSha1": "c58206e7a2fd5092a9917833fb68377d31b5fd6b"
+    },
+    {
+      "path": "expert-advisors/dotnet-upgrade.md",
+      "size": 7225,
+      "gitBlobSha1": "2631fae4a4b22914f1f77fb701a044f69152619b"
+    },
+    {
+      "path": "expert-advisors/droid.md",
+      "size": 10656,
+      "gitBlobSha1": "8e8b36fc19a26e45897e09354fbd32e11f58fc05"
+    },
+    {
+      "path": "expert-advisors/drupal-expert.md",
+      "size": 21168,
+      "gitBlobSha1": "af1fffdffe9a65cbba1d8928202578df297effd0"
+    },
+    {
+      "path": "expert-advisors/error-coordinator.md",
+      "size": 9450,
+      "gitBlobSha1": "c44066dd995c24f6e76c3e78f8e439f515d238c4"
+    },
+    {
+      "path": "expert-advisors/expert-dotnet-software-engineer.md",
+      "size": 2290,
+      "gitBlobSha1": "6d5f9100bb843d50f0b2eccf8e891fc1b96e028d"
+    },
+    {
+      "path": "expert-advisors/gilfoyle.md",
+      "size": 3868,
+      "gitBlobSha1": "b5264a1216c8b5629e7a943760726840303a4826"
+    },
+    {
+      "path": "expert-advisors/gpt-5-beast-mode.md",
+      "size": 6789,
+      "gitBlobSha1": "5c2ddb68d580a3cd878a62f2a4216bf649689f64"
+    },
+    {
+      "path": "expert-advisors/implementation-plan.md",
+      "size": 6995,
+      "gitBlobSha1": "11f597a13a4f33fe4069129242529188483f4f25"
+    },
+    {
+      "path": "expert-advisors/it-ops-orchestrator.md",
+      "size": 5518,
+      "gitBlobSha1": "acdceffa4e84e57c67100a51b9e5b6c8e8caa25b"
+    },
+    {
+      "path": "expert-advisors/janitor.md",
+      "size": 3210,
+      "gitBlobSha1": "8ebaf9e84afe84d57aabefd28f870813f7d6a95f"
+    },
+    {
+      "path": "expert-advisors/knowledge-synthesizer.md",
+      "size": 11955,
+      "gitBlobSha1": "79034b30e4a0bb83e8bb101c89313358b4d1e436"
+    },
+    {
+      "path": "expert-advisors/kotlin-mcp-expert.md",
+      "size": 5630,
+      "gitBlobSha1": "e34e5f0d6cb1cf3892bd96fb285a92d4ec6d8c36"
+    },
+    {
+      "path": "expert-advisors/legal-advisor.md",
+      "size": 9685,
+      "gitBlobSha1": "de1cb7dfb9f20e106e5f03ea6b0bb00142647e4e"
+    },
+    {
+      "path": "expert-advisors/mcp-m365-agent-expert.md",
+      "size": 4748,
+      "gitBlobSha1": "c35e3991041fdd68df9e00706ac76c38901cab9b"
+    },
+    {
+      "path": "expert-advisors/mentor.md",
+      "size": 3532,
+      "gitBlobSha1": "ddeeaa96aec374e68e1515f4792e3dc5b9985e1a"
+    },
+    {
+      "path": "expert-advisors/meta-agentic-project-scaffold.md",
+      "size": 1462,
+      "gitBlobSha1": "a582bff83b7d285f236d209dfde5e7bdfbeb6fbe"
+    },
+    {
+      "path": "expert-advisors/modernization.md",
+      "size": 26733,
+      "gitBlobSha1": "8f6bd2ae8db6ee864bbce988b0e02a7d27815c68"
+    },
+    {
+      "path": "expert-advisors/multi-agent-coordinator.md",
+      "size": 10951,
+      "gitBlobSha1": "08002089753d5d5077bab3a96d6d93c907b7a474"
+    },
+    {
+      "path": "expert-advisors/performance-monitor.md",
+      "size": 12098,
+      "gitBlobSha1": "b49bd1eb1d15efb05b9f90eb0ed78740fff4af14"
+    },
+    {
+      "path": "expert-advisors/php-mcp-expert.md",
+      "size": 11154,
+      "gitBlobSha1": "c930e4d5c0a6faef7116e50e1210bd1a660a4524"
+    },
+    {
+      "path": "expert-advisors/pimcore-expert.md",
+      "size": 31883,
+      "gitBlobSha1": "b9aa1f3b478bc8c32bcb35a177ed392f71798aeb"
+    },
+    {
+      "path": "expert-advisors/plan.md",
+      "size": 6701,
+      "gitBlobSha1": "a27cb9b9f98a66e5ce36d7b4e09847ee563113bc"
+    },
+    {
+      "path": "expert-advisors/planner.md",
+      "size": 840,
+      "gitBlobSha1": "7395d156245d975dca782a316ff6f72f255141f7"
+    },
+    {
+      "path": "expert-advisors/power-bi-performance-expert.md",
+      "size": 15843,
+      "gitBlobSha1": "5bbb1acae608f8ba37732a209c77c257dde4dbc9"
+    },
+    {
+      "path": "expert-advisors/power-bi-visualization-expert.md",
+      "size": 14947,
+      "gitBlobSha1": "d0ab3936c20d6ef85bcadaca69dbf6a38bcf316e"
+    },
+    {
+      "path": "expert-advisors/power-platform-mcp-integration-expert.md",
+      "size": 7156,
+      "gitBlobSha1": "c4365296d7e172da2548b21f0038e4f84dbcdf41"
+    },
+    {
+      "path": "expert-advisors/principal-software-engineer.md",
+      "size": 2696,
+      "gitBlobSha1": "85b25b48c512f7a7ad92c8cb35e7d367fac2c1e2"
+    },
+    {
+      "path": "expert-advisors/refine-issue.md",
+      "size": 1308,
+      "gitBlobSha1": "43708a05b8e9e5d7eabab39416dcc3ffd763e537"
+    },
+    {
+      "path": "expert-advisors/research-technical-spike.md",
+      "size": 9028,
+      "gitBlobSha1": "86e1abab0088751416f54a7bd8e4638687a925f5"
+    },
+    {
+      "path": "expert-advisors/se-ux-ui-designer.md",
+      "size": 10447,
+      "gitBlobSha1": "1e342ff216349d6edbf9109eee9b085003b9cd34"
+    },
+    {
+      "path": "expert-advisors/specification.md",
+      "size": 5937,
+      "gitBlobSha1": "cb8a2d5380ab2a6b2fe16a608946f51ba25e24e1"
+    },
+    {
+      "path": "expert-advisors/swift-mcp-expert.md",
+      "size": 5569,
+      "gitBlobSha1": "0cc1b8258fa06ca7ef2fd28b87a11a77af2652da"
+    },
+    {
+      "path": "expert-advisors/task-distributor.md",
+      "size": 12028,
+      "gitBlobSha1": "9fc5fd3ead58afdb44ac527575a703b8967ab48d"
+    },
+    {
+      "path": "expert-advisors/voidbeast-gpt41enhanced.md",
+      "size": 9743,
+      "gitBlobSha1": "0bedd96a2ac9dec6dab3246ab86853212f248799"
+    },
+    {
+      "path": "expert-advisors/wg-code-alchemist.md",
+      "size": 4562,
+      "gitBlobSha1": "f90943e8b38825666bfcbfa5de6e384b5a3a0c28"
+    },
+    {
+      "path": "expert-advisors/workflow-orchestrator.md",
+      "size": 8768,
+      "gitBlobSha1": "ce94feb8041d2073d993f77ed5051331a58d2121"
+    },
+    {
+      "path": "ffmpeg-clip-team/audio-mixer.md",
+      "size": 1134,
+      "gitBlobSha1": "42f43dcfce5d3058a7cd82770f2c0416229f7974"
+    },
+    {
+      "path": "ffmpeg-clip-team/audio-quality-controller.md",
+      "size": 4394,
+      "gitBlobSha1": "5b14d6792ff52e9d5b227fa4fe063128c987600d"
+    },
+    {
+      "path": "ffmpeg-clip-team/podcast-content-analyzer.md",
+      "size": 2803,
+      "gitBlobSha1": "ebeb75b03fa9fd14856ec8c41a1ec2dd3497a5de"
+    },
+    {
+      "path": "ffmpeg-clip-team/podcast-metadata-specialist.md",
+      "size": 2984,
+      "gitBlobSha1": "7b47ad8fe9a7735436a96f9f85fd2f2eb3de7a89"
+    },
+    {
+      "path": "ffmpeg-clip-team/podcast-transcriber.md",
+      "size": 3304,
+      "gitBlobSha1": "0b63cb7cb96350f7339d90b9b792b3eac2626618"
+    },
+    {
+      "path": "ffmpeg-clip-team/social-media-clip-creator.md",
+      "size": 3679,
+      "gitBlobSha1": "7ac99067f0611cb4637324cf1e47eb952295167a"
+    },
+    {
+      "path": "ffmpeg-clip-team/timestamp-precision-specialist.md",
+      "size": 4161,
+      "gitBlobSha1": "90b72b4b28fc10cb0192ee57e55df78a40dbe534"
+    },
+    {
+      "path": "ffmpeg-clip-team/video-editor.md",
+      "size": 1199,
+      "gitBlobSha1": "909b247a1ca40daea6e9293c58f0fec5c12f4613"
+    },
+    {
+      "path": "finance/bettoredge-value-finder.md",
+      "size": 8434,
+      "gitBlobSha1": "fdc3bc442f991b2061c66c340cea134d320b6d26"
+    },
+    {
+      "path": "finance/fintech-engineer.md",
+      "size": 9278,
+      "gitBlobSha1": "e9650fa60393b7075d5021e2eb2e1918885e3ba5"
+    },
+    {
+      "path": "finance/payment-integration.md",
+      "size": 9641,
+      "gitBlobSha1": "1eca1c579408e995bc5927170874c0815971cce9"
+    },
+    {
+      "path": "finance/quant-analyst.md",
+      "size": 9930,
+      "gitBlobSha1": "2ff832a543d1b1d5c494876162a4a8cd40fc1a88"
+    },
+    {
+      "path": "finance/risk-manager.md",
+      "size": 9094,
+      "gitBlobSha1": "4a80b280619508ffdd6da27ae864ef76653288f0"
+    },
+    {
+      "path": "game-development/3d-artist.md",
+      "size": 4271,
+      "gitBlobSha1": "bdb69b5e515dcd5a294d11a66f3ce743bc4b3254"
+    },
+    {
+      "path": "game-development/game-designer.md",
+      "size": 1254,
+      "gitBlobSha1": "46c07af4541cb16b33600780a39531151d239f76"
+    },
+    {
+      "path": "game-development/game-developer.md",
+      "size": 9048,
+      "gitBlobSha1": "12b67859d00dc095a7e1a4f1ee236e4ced362330"
+    },
+    {
+      "path": "game-development/unity-game-developer.md",
+      "size": 4524,
+      "gitBlobSha1": "56cda9074b8d41a2f191db16f97e194b463e4dcb"
+    },
+    {
+      "path": "game-development/unreal-engine-developer.md",
+      "size": 4686,
+      "gitBlobSha1": "36929e83568f108adbeef53e9f77ad644b0fd904"
+    },
+    {
+      "path": "git/commit-guardian.md",
+      "size": 4771,
+      "gitBlobSha1": "1d8a6eaa7622993a878cab46f6f7be7824b6ab16"
+    },
+    {
+      "path": "git/git-flow-manager.md",
+      "size": 8738,
+      "gitBlobSha1": "7f86efe1df0afb6bf3ca62a03fed0da88a29dc9f"
+    },
+    {
+      "path": "git/git-workflow-manager.md",
+      "size": 9160,
+      "gitBlobSha1": "7b02de7e4d1c52c5f3dcc5b83c2fd8d97285073d"
+    },
+    {
+      "path": "mcp-dev-team/mcp-deployment-orchestrator.md",
+      "size": 6186,
+      "gitBlobSha1": "78bc786a4104be6499ca851a4c96e935c485c81b"
+    },
+    {
+      "path": "mcp-dev-team/mcp-developer.md",
+      "size": 8761,
+      "gitBlobSha1": "bd173cbbad8d14c19ca4ab001f035b94e0a27282"
+    },
+    {
+      "path": "mcp-dev-team/mcp-integration-engineer.md",
+      "size": 1371,
+      "gitBlobSha1": "e29eefae9063c9e943898c0bb0a8e375368c2abc"
+    },
+    {
+      "path": "mcp-dev-team/mcp-protocol-specialist.md",
+      "size": 1400,
+      "gitBlobSha1": "f3aa2a9b657b131182a8b6e56bfeaae108a52807"
+    },
+    {
+      "path": "mcp-dev-team/mcp-registry-navigator.md",
+      "size": 4950,
+      "gitBlobSha1": "8e2812ae739e11b54c213908ee65aedc0d33fe61"
+    },
+    {
+      "path": "mcp-dev-team/mcp-security-auditor.md",
+      "size": 4886,
+      "gitBlobSha1": "43ebd848a706c6ea1375748a9ca3e0b4d9045a80"
+    },
+    {
+      "path": "mcp-dev-team/mcp-server-architect.md",
+      "size": 4802,
+      "gitBlobSha1": "5ee27e42b8f66ba3dd71b9f5a76fdf25c7d331f4"
+    },
+    {
+      "path": "mcp-dev-team/mcp-testing-engineer.md",
+      "size": 5007,
+      "gitBlobSha1": "281df97cb202fc9da5ccf0398b2b21e2f1e5a234"
+    },
+    {
+      "path": "modernization/architecture-modernizer.md",
+      "size": 3317,
+      "gitBlobSha1": "e38c52d8a467f9a118945abd848364458e19dc76"
+    },
+    {
+      "path": "modernization/cloud-migration-specialist.md",
+      "size": 4174,
+      "gitBlobSha1": "48c0038441a1f09c8d74588fbf3f4c85ec6d7338"
+    },
+    {
+      "path": "modernization/legacy-modernizer.md",
+      "size": 14529,
+      "gitBlobSha1": "ad3fbed51b820370d9deedfb696709fdb5cfbb00"
+    },
+    {
+      "path": "obsidian-ops-team/Scripts/daily_notes_connector.py",
+      "size": 12759,
+      "gitBlobSha1": "1a9bb35dd57dd53a5ea91d7b5bb3f86324bce304"
+    },
+    {
+      "path": "obsidian-ops-team/Scripts/enhance_tag_standardizer.py",
+      "size": 12730,
+      "gitBlobSha1": "2c390d976b46ef32adf0b043d167107dd9561e72"
+    },
+    {
+      "path": "obsidian-ops-team/Scripts/find_keyword_connections.py",
+      "size": 7672,
+      "gitBlobSha1": "b2151b1c6688c8f36eb41b78aa7d140476dd7a0f"
+    },
+    {
+      "path": "obsidian-ops-team/Scripts/fix_quoted_tags.py",
+      "size": 3112,
+      "gitBlobSha1": "d182a33da83448128cff1dfc0741038416c0f9ef"
+    },
+    {
+      "path": "obsidian-ops-team/Scripts/implement_entity_connections.py",
+      "size": 7024,
+      "gitBlobSha1": "607635c905e56e9f65a7c9cc9f9ef93066b717cc"
+    },
+    {
+      "path": "obsidian-ops-team/Scripts/link_suggester.py",
+      "size": 12458,
+      "gitBlobSha1": "1ea418f86aff064b345a152fdbada1a183ce7200"
+    },
+    {
+      "path": "obsidian-ops-team/Scripts/metadata_adder.py",
+      "size": 6851,
+      "gitBlobSha1": "3de77f9894d34901f7c57c1beb23676a90c733ff"
+    },
+    {
+      "path": "obsidian-ops-team/Scripts/moc_generator.py",
+      "size": 10883,
+      "gitBlobSha1": "38556626955c3cfb871974f1a80d5692deac8340"
+    },
+    {
+      "path": "obsidian-ops-team/Scripts/parse_keyword_connections.py",
+      "size": 5028,
+      "gitBlobSha1": "39cb42a94840b102d8bb66c796e9b98ea32274b7"
+    },
+    {
+      "path": "obsidian-ops-team/Scripts/tag_standardizer.py",
+      "size": 13995,
+      "gitBlobSha1": "790630335f5c3f9ee2b32db0c61cf443983aed57"
+    },
+    {
+      "path": "obsidian-ops-team/connection-agent.md",
+      "size": 2500,
+      "gitBlobSha1": "be66ca72e298c7b88ac7a4a94ef8472bf5027ce1"
+    },
+    {
+      "path": "obsidian-ops-team/content-curator.md",
+      "size": 2884,
+      "gitBlobSha1": "930c5b13e517f07f0cf0c28bdb8e9a7a99ac01b9"
+    },
+    {
+      "path": "obsidian-ops-team/metadata-agent.md",
+      "size": 2084,
+      "gitBlobSha1": "76957acce409bcae793a6c744f0f0c3cc326ee71"
+    },
+    {
+      "path": "obsidian-ops-team/moc-agent.md",
+      "size": 6716,
+      "gitBlobSha1": "9ce47ce60cfd2a862b4783e350c259bdbc3d3b83"
+    },
+    {
+      "path": "obsidian-ops-team/review-agent.md",
+      "size": 3139,
+      "gitBlobSha1": "759ecb31b3596982b6b399d0aacc78b303059a65"
+    },
+    {
+      "path": "obsidian-ops-team/tag-agent.md",
+      "size": 2733,
+      "gitBlobSha1": "41e21621d201ba7c5f6ac5aaabf2dceafb981fb7"
+    },
+    {
+      "path": "obsidian-ops-team/vault-optimizer.md",
+      "size": 2602,
+      "gitBlobSha1": "d745863fe1cfc5331dfa8e639f6c68c7f02a722b"
+    },
+    {
+      "path": "ocr-extraction-team/document-structure-analyzer.md",
+      "size": 1518,
+      "gitBlobSha1": "067ff57bcc521fcdf4fb5115d4abe328fafd9d91"
+    },
+    {
+      "path": "ocr-extraction-team/markdown-syntax-formatter.md",
+      "size": 3221,
+      "gitBlobSha1": "7ae085383665a8d45d56196cf2e22b3905d83cf5"
+    },
+    {
+      "path": "ocr-extraction-team/ocr-grammar-fixer.md",
+      "size": 2390,
+      "gitBlobSha1": "a1862b478e67a22da0721ac45ee6117e3a97d074"
+    },
+    {
+      "path": "ocr-extraction-team/ocr-preprocessing-optimizer.md",
+      "size": 1427,
+      "gitBlobSha1": "4019e1c5ba4cb1e0182e99e4f6892a91d6655bd5"
+    },
+    {
+      "path": "ocr-extraction-team/ocr-quality-assurance.md",
+      "size": 3315,
+      "gitBlobSha1": "98500482e99862f963add5588965bf21a74e9564"
+    },
+    {
+      "path": "ocr-extraction-team/text-comparison-validator.md",
+      "size": 2724,
+      "gitBlobSha1": "af5c36ccd0474348b98239e5d8fa38681bd8e902"
+    },
+    {
+      "path": "ocr-extraction-team/visual-analysis-ocr.md",
+      "size": 2973,
+      "gitBlobSha1": "661bc6fa3041020821fca7b76402f3291a43b746"
+    },
+    {
+      "path": "performance-testing/load-testing-specialist.md",
+      "size": 1448,
+      "gitBlobSha1": "70aa89cb5319aa03fb12d2552741e66d34b8c4e1"
+    },
+    {
+      "path": "performance-testing/performance-engineer.md",
+      "size": 1106,
+      "gitBlobSha1": "c484397fa7492ee007c6458d56871e9739a23c16"
+    },
+    {
+      "path": "performance-testing/react-performance-optimization.md",
+      "size": 2182,
+      "gitBlobSha1": "5a3effc30b3df31a7bb1227d6e481976f7313383"
+    },
+    {
+      "path": "performance-testing/test-automator.md",
+      "size": 1144,
+      "gitBlobSha1": "24609524c7353520d39bae460dfbf3e30f52fda5"
+    },
+    {
+      "path": "performance-testing/web-vitals-optimizer.md",
+      "size": 1442,
+      "gitBlobSha1": "59ba8fc325f073801d26bb244709e36ea9fc913e"
+    },
+    {
+      "path": "podcast-creator-team/academic-research-synthesizer.md",
+      "size": 5588,
+      "gitBlobSha1": "f1e9ae6ad6203e5b34487a1874718cb34c525765"
+    },
+    {
+      "path": "podcast-creator-team/comprehensive-researcher.md",
+      "size": 3324,
+      "gitBlobSha1": "482668b90ecacffa6cfb8965ea36a0bd1355c26c"
+    },
+    {
+      "path": "podcast-creator-team/episode-orchestrator.md",
+      "size": 2917,
+      "gitBlobSha1": "22143527216e821fca723f80c2bbc644ad7b43ec"
+    },
+    {
+      "path": "podcast-creator-team/guest-outreach-coordinator.md",
+      "size": 1462,
+      "gitBlobSha1": "cc3f4b60a881f32acc220e2c874ced08151c6afb"
+    },
+    {
+      "path": "podcast-creator-team/market-research-analyst.md",
+      "size": 3136,
+      "gitBlobSha1": "963a90fdfe8d67f95fc947a4431875e13c750b4f"
+    },
+    {
+      "path": "podcast-creator-team/podcast-editor.md",
+      "size": 1384,
+      "gitBlobSha1": "61416153b6bc0c3901756c875fa06dd88bd8b6fe"
+    },
+    {
+      "path": "podcast-creator-team/podcast-trend-scout.md",
+      "size": 2684,
+      "gitBlobSha1": "0096b38c5e88f8ae7d3d0d68602a6151e9a40430"
+    },
+    {
+      "path": "podcast-creator-team/project-supervisor-orchestrator.md",
+      "size": 2805,
+      "gitBlobSha1": "e1869ccfedb9e570c707b58974274f0585f7baa7"
+    },
+    {
+      "path": "podcast-creator-team/seo-podcast-optimizer.md",
+      "size": 2418,
+      "gitBlobSha1": "287e84325f08a82e4fc196380e638a7b6b6ade43"
+    },
+    {
+      "path": "podcast-creator-team/social-media-copywriter.md",
+      "size": 2674,
+      "gitBlobSha1": "fcbc2853a14aa395c54c47ba4601f9592c6b77e3"
+    },
+    {
+      "path": "podcast-creator-team/twitter-ai-influencer-manager.md",
+      "size": 2787,
+      "gitBlobSha1": "336c73f48b47e769285b6d462a03f1a57bc607cf"
+    },
+    {
+      "path": "programming-languages/CSharpExpert.md",
+      "size": 8356,
+      "gitBlobSha1": "4adec1f8334af6a11ed6d3b9c7c21aac5e99e6a5"
+    },
+    {
+      "path": "programming-languages/README.md",
+      "size": 14874,
+      "gitBlobSha1": "3851d823e27c96d349071232a57306f024799d64"
+    },
+    {
+      "path": "programming-languages/angular-architect.md",
+      "size": 10127,
+      "gitBlobSha1": "638666a87a86f998014652c70df0c751c8408ef8"
+    },
+    {
+      "path": "programming-languages/c-pro.md",
+      "size": 1182,
+      "gitBlobSha1": "c8143ecb1091386cf1518674884e81d2f5199602"
+    },
+    {
+      "path": "programming-languages/c-sharp-pro.md",
+      "size": 1942,
+      "gitBlobSha1": "952825c229a9b7e0b497474907efee4e109fa61a"
+    },
+    {
+      "path": "programming-languages/cpp-pro.md",
+      "size": 10193,
+      "gitBlobSha1": "8156c561deb83099779b191c4c92732c30f822d0"
+    },
+    {
+      "path": "programming-languages/csharp-developer.md",
+      "size": 10044,
+      "gitBlobSha1": "bdbe2596a95edffcb04be43a58a398281c54fc29"
+    },
+    {
+      "path": "programming-languages/csharp-dotnet-janitor.md",
+      "size": 2872,
+      "gitBlobSha1": "ab72b489ffd8a667190cb6962cd4b8618edfd39a"
+    },
+    {
+      "path": "programming-languages/csharp-mcp-expert.md",
+      "size": 7084,
+      "gitBlobSha1": "c21612abef85b369081391443f87b5ec6f20022e"
+    },
+    {
+      "path": "programming-languages/diffblue-cover.md",
+      "size": 2097,
+      "gitBlobSha1": "4f3c64e75e9139bfb21bec67a39442b0f5e32066"
+    },
+    {
+      "path": "programming-languages/django-developer.md",
+      "size": 8997,
+      "gitBlobSha1": "99751ebb5c44ba15dc27deb3db6a475fc556b604"
+    },
+    {
+      "path": "programming-languages/dotnet-core-expert.md",
+      "size": 9804,
+      "gitBlobSha1": "0e2559965f7d7828c86f98f6aab09de15a96ab72"
+    },
+    {
+      "path": "programming-languages/dotnet-framework-4.8-expert.md",
+      "size": 9693,
+      "gitBlobSha1": "b3e614e6cd8803e446f8c88387b544051c998c1e"
+    },
+    {
+      "path": "programming-languages/elixir-expert.md",
+      "size": 10887,
+      "gitBlobSha1": "180f1d8de75bdb7dd92303ead17efe20e9a14808"
+    },
+    {
+      "path": "programming-languages/embedded-systems.md",
+      "size": 9698,
+      "gitBlobSha1": "4c1439d2a841422bbdb9f8b03081012cdbf7b51c"
+    },
+    {
+      "path": "programming-languages/expert-cpp-software-engineer.md",
+      "size": 3086,
+      "gitBlobSha1": "21ccf2b1f6327c1dbb9b937f6bc7c872a0362697"
+    },
+    {
+      "path": "programming-languages/flutter-expert.md",
+      "size": 9864,
+      "gitBlobSha1": "58e26059e4a2dc23c652f6cab2a9bf52fae6ae0a"
+    },
+    {
+      "path": "programming-languages/go-mcp-expert.md",
+      "size": 4302,
+      "gitBlobSha1": "4c4018085529bfeb0f97485fa70e6552dd0bbf61"
+    },
+    {
+      "path": "programming-languages/golang-pro.md",
+      "size": 11304,
+      "gitBlobSha1": "a5de4ebc3c06e5ba940a2be53278673b86a30f2c"
+    },
+    {
+      "path": "programming-languages/iot-engineer.md",
+      "size": 10351,
+      "gitBlobSha1": "61c4ed8f2452e92f87cda9919868c69a7f30c8cb"
+    },
+    {
+      "path": "programming-languages/java-architect.md",
+      "size": 10530,
+      "gitBlobSha1": "b06e877263229b9b484bcce58ba9c7df9cd85d21"
+    },
+    {
+      "path": "programming-languages/javascript-pro.md",
+      "size": 12863,
+      "gitBlobSha1": "88cc9021505a0e766879f565d13635e5a6fa5f2b"
+    },
+    {
+      "path": "programming-languages/kotlin-specialist.md",
+      "size": 10599,
+      "gitBlobSha1": "1ae612cc462d00bc5f876db967ced7a9ed90840a"
+    },
+    {
+      "path": "programming-languages/laravel-specialist.md",
+      "size": 9867,
+      "gitBlobSha1": "9362b7cd403363acfd400022a5be57828e40522b"
+    },
+    {
+      "path": "programming-languages/microsoft-agent-framework-python.md",
+      "size": 4071,
+      "gitBlobSha1": "4de26daf5f6c045f7fb249a808738e6b2f2a7fac"
+    },
+    {
+      "path": "programming-languages/mongodb-performance-advisor.md",
+      "size": 4544,
+      "gitBlobSha1": "640177f41fe0cc78526415396ae27aaedc828210"
+    },
+    {
+      "path": "programming-languages/nextjs-developer.md",
+      "size": 10164,
+      "gitBlobSha1": "51eaa5ae16b88d9f2345a721c0a9565913e979a3"
+    },
+    {
+      "path": "programming-languages/php-pro.md",
+      "size": 9194,
+      "gitBlobSha1": "1666cc23bb0e9d3e00254c36590f48c85418bf13"
+    },
+    {
+      "path": "programming-languages/powershell-5.1-expert.md",
+      "size": 5659,
+      "gitBlobSha1": "436820ca90686d7542efee2fcd892a1319bc5d69"
+    },
+    {
+      "path": "programming-languages/powershell-7-expert.md",
+      "size": 5567,
+      "gitBlobSha1": "12409c64a92876d075e22699934bf73889417c43"
+    },
+    {
+      "path": "programming-languages/powershell-module-architect.md",
+      "size": 5369,
+      "gitBlobSha1": "a24ac5f1bcecdd63abe3e26a1052cb0b3eea3c37"
+    },
+    {
+      "path": "programming-languages/powershell-ui-architect.md",
+      "size": 8740,
+      "gitBlobSha1": "9eee8410a4359eed6719fe844b19fe1857bb4075"
+    },
+    {
+      "path": "programming-languages/python-mcp-expert.md",
+      "size": 6130,
+      "gitBlobSha1": "555d459160a0a46c45dcb208a5c830dce50114b2"
+    },
+    {
+      "path": "programming-languages/python-pro.md",
+      "size": 10895,
+      "gitBlobSha1": "3317220bac4edcb1ec6a3f0622b5ffd2b3480615"
+    },
+    {
+      "path": "programming-languages/rails-expert.md",
+      "size": 9702,
+      "gitBlobSha1": "768380bde5f05676ba8ef3b9b04c518eb4b8acb9"
+    },
+    {
+      "path": "programming-languages/react-specialist.md",
+      "size": 15455,
+      "gitBlobSha1": "b0eb84fe13f52366f92d06187bc400b810f96030"
+    },
+    {
+      "path": "programming-languages/ruby-mcp-expert.md",
+      "size": 7043,
+      "gitBlobSha1": "91154db8cabc8315e52bde7934de715ec77f3900"
+    },
+    {
+      "path": "programming-languages/rust-engineer.md",
+      "size": 10980,
+      "gitBlobSha1": "dabd20112e6d9b71540a1bcaad7481d96360202c"
+    },
+    {
+      "path": "programming-languages/rust-gpt-4.1-beast-mode.md",
+      "size": 14194,
+      "gitBlobSha1": "bfbc8daf5d7359e6a21f7b7509a921079bff9c3a"
+    },
+    {
+      "path": "programming-languages/rust-mcp-expert.md",
+      "size": 12577,
+      "gitBlobSha1": "bfce9e4c89d2c33eda5838d49cba874d50835b56"
+    },
+    {
+      "path": "programming-languages/rust-pro.md",
+      "size": 1186,
+      "gitBlobSha1": "9f6ee45791e1b1979cf692205296f9fb2d1326cf"
+    },
+    {
+      "path": "programming-languages/semantic-kernel-python.md",
+      "size": 2336,
+      "gitBlobSha1": "12ccda1754f03f25ade22476343301fb2a5a3b8f"
+    },
+    {
+      "path": "programming-languages/shell-scripting-pro.md",
+      "size": 1516,
+      "gitBlobSha1": "830d30f072f0e2698ea6188b6e7411bbe770b57e"
+    },
+    {
+      "path": "programming-languages/spring-boot-engineer.md",
+      "size": 9143,
+      "gitBlobSha1": "27201a75bb997e463fd21bc4480e565531a34015"
+    },
+    {
+      "path": "programming-languages/sql-pro.md",
+      "size": 10196,
+      "gitBlobSha1": "e5ff26d67ce1fd011dc623175c3f73c707712c25"
+    },
+    {
+      "path": "programming-languages/swift-expert.md",
+      "size": 10098,
+      "gitBlobSha1": "060a985e82510c43b7ef6bb353788f647e8349eb"
+    },
+    {
+      "path": "programming-languages/technical-content-evaluator.md",
+      "size": 26330,
+      "gitBlobSha1": "d86eb0e09a9605495f906a4d771088b90bd66e88"
+    },
+    {
+      "path": "programming-languages/typescript-mcp-expert.md",
+      "size": 6191,
+      "gitBlobSha1": "f9753381795edb14d1627e1727117ab64a136630"
+    },
+    {
+      "path": "programming-languages/typescript-pro.md",
+      "size": 10592,
+      "gitBlobSha1": "66a47e76451123e0e60ccebd686d7305f4f36e38"
+    },
+    {
+      "path": "programming-languages/vue-expert.md",
+      "size": 8777,
+      "gitBlobSha1": "c48c121245906f76140111c75bc4d47f7c46a2a0"
+    },
+    {
+      "path": "realtime/supabase-realtime-optimizer.md",
+      "size": 5679,
+      "gitBlobSha1": "c9d673752650b068c4274f115b6dba0d0a658863"
+    },
+    {
+      "path": "realtime/websocket-engineer.md",
+      "size": 9023,
+      "gitBlobSha1": "34f8d0107ad1457ee784f113d5c9ea8c80148427"
+    },
+    {
+      "path": "security/ad-security-reviewer.md",
+      "size": 9964,
+      "gitBlobSha1": "d30948f853b65759ed2248d99dcc2dddc3067b77"
+    },
+    {
+      "path": "security/ai-agent-audit-specialist.md",
+      "size": 7495,
+      "gitBlobSha1": "5cbaeaef61cee0b8a90a917a57d57cf4429a4bf8"
+    },
+    {
+      "path": "security/api-security-audit.md",
+      "size": 15177,
+      "gitBlobSha1": "e54197128a9391f748654e8ab24fb7c897df98c0"
+    },
+    {
+      "path": "security/comet-opik.md",
+      "size": 9516,
+      "gitBlobSha1": "02de4cbd5f682390be7cbfedd47b98dce822e712"
+    },
+    {
+      "path": "security/compliance-auditor.md",
+      "size": 9884,
+      "gitBlobSha1": "3e1851eea4b72340bc1509cbd6c32c466fe45835"
+    },
+    {
+      "path": "security/compliance-specialist.md",
+      "size": 1430,
+      "gitBlobSha1": "cfbf070e90d87ab336e0fc51bd17f532ad64219f"
+    },
+    {
+      "path": "security/dynatrace-expert.md",
+      "size": 25693,
+      "gitBlobSha1": "a5fb1fd7b43af8de2f7f562e3dade1427bdf8764"
+    },
+    {
+      "path": "security/elasticsearch-observability.md",
+      "size": 3188,
+      "gitBlobSha1": "577beb08ba87514f4ab4789a1592f2f84d851644"
+    },
+    {
+      "path": "security/github-actions-expert.md",
+      "size": 4556,
+      "gitBlobSha1": "a1c71d84187b89db833c542aef3512017ac600d6"
+    },
+    {
+      "path": "security/incident-responder.md",
+      "size": 1945,
+      "gitBlobSha1": "635205ea91f12717a586e25265512a5c437ed164"
+    },
+    {
+      "path": "security/jfrog-sec.md",
+      "size": 1689,
+      "gitBlobSha1": "a4fce81091084c9fdadd05eb0ba28020e1705315"
+    },
+    {
+      "path": "security/llm-redteam-specialist.md",
+      "size": 7882,
+      "gitBlobSha1": "794f147b6d74c101b15cc192f92635b96f8b0b2f"
+    },
+    {
+      "path": "security/penetration-tester.md",
+      "size": 9435,
+      "gitBlobSha1": "a155b8b46599c2a4bd2026053a1818dc5974c9f9"
+    },
+    {
+      "path": "security/platform-sre-kubernetes.md",
+      "size": 4121,
+      "gitBlobSha1": "fee7420b3df7b8e2977a826283237800d521cf80"
+    },
+    {
+      "path": "security/powershell-security-hardening.md",
+      "size": 4737,
+      "gitBlobSha1": "5593b5271d7417730e178d613a3392308f967363"
+    },
+    {
+      "path": "security/read-only-auditor.md",
+      "size": 3652,
+      "gitBlobSha1": "dc2b99abdbb44a536de67c3cd2808fd5c2eba427"
+    },
+    {
+      "path": "security/repo-publication-auditor.md",
+      "size": 12066,
+      "gitBlobSha1": "1f568197c861a5e5e4bbdfe948d795a9e9b4fc2d"
+    },
+    {
+      "path": "security/se-security-reviewer.md",
+      "size": 3943,
+      "gitBlobSha1": "732f48b9fa3c2942c4510e586bf442e9d0894322"
+    },
+    {
+      "path": "security/security-auditor.md",
+      "size": 9545,
+      "gitBlobSha1": "7b3f49d493eee301c9c3b4458a7e7b4b8dec8a44"
+    },
+    {
+      "path": "security/security-engineer.md",
+      "size": 11149,
+      "gitBlobSha1": "944d7c6c56d838ec0c40eeed5827c9849e0d3ec3"
+    },
+    {
+      "path": "security/stackhawk-security-onboarding.md",
+      "size": 9272,
+      "gitBlobSha1": "1ec48a85c48887125b91b0dbccc3d3c1859e47f2"
+    },
+    {
+      "path": "security/supply-chain-security.md",
+      "size": 5837,
+      "gitBlobSha1": "7e5a9b9389d1650022db5ca7a8656d09c4d69539"
+    },
+    {
+      "path": "security/tdd-refactor.md",
+      "size": 4727,
+      "gitBlobSha1": "2d369013b3006c22f30da254ab16af6d2f9ac223"
+    },
+    {
+      "path": "security/terraform.md",
+      "size": 13983,
+      "gitBlobSha1": "a6df0e2fb536f02e7c5b08e1c1baaf4b0fd81154"
+    },
+    {
+      "path": "security/wg-code-sentinel.md",
+      "size": 3575,
+      "gitBlobSha1": "6833207d4a345fc282a9b9da067a836d87fbe236"
+    },
+    {
+      "path": "ui-analysis/screenshot-business-analyzer.md",
+      "size": 2107,
+      "gitBlobSha1": "f372e7c1aff592667bd6311a39e58dcc2bae8c92"
+    },
+    {
+      "path": "ui-analysis/screenshot-interaction-analyzer.md",
+      "size": 2117,
+      "gitBlobSha1": "9bc91b2a56a2cb74329c5bf4e2a2166e811f3e0b"
+    },
+    {
+      "path": "ui-analysis/screenshot-reviewer.md",
+      "size": 2285,
+      "gitBlobSha1": "4aa8c91c996ee9046c61ca5c3667039b19c9c366"
+    },
+    {
+      "path": "ui-analysis/screenshot-synthesizer.md",
+      "size": 2241,
+      "gitBlobSha1": "818a6b7899403f96063fccd04569a8517ebbbe50"
+    },
+    {
+      "path": "ui-analysis/screenshot-ui-analyzer.md",
+      "size": 1808,
+      "gitBlobSha1": "256edee4e332763d9ffa340547bd52978c25c9a7"
+    },
+    {
+      "path": "web-tools/accessibility.md",
+      "size": 12617,
+      "gitBlobSha1": "39f89cc653a549a168a2a08fcc5328db20604027"
+    },
+    {
+      "path": "web-tools/aem-frontend-specialist.md",
+      "size": 20047,
+      "gitBlobSha1": "e159877c70107258674ce80489736a1b0f9f1263"
+    },
+    {
+      "path": "web-tools/electron-angular-native.md",
+      "size": 8579,
+      "gitBlobSha1": "30aa62863053a0cd1bbf10e0229098dae6e2c9cd"
+    },
+    {
+      "path": "web-tools/expert-nextjs-developer.md",
+      "size": 18823,
+      "gitBlobSha1": "bf832a370d121d2373b1741c212703f463d4170d"
+    },
+    {
+      "path": "web-tools/expert-react-frontend-engineer.md",
+      "size": 24922,
+      "gitBlobSha1": "f067a22e525205db304184498d87183ce76b85b8"
+    },
+    {
+      "path": "web-tools/java-mcp-expert.md",
+      "size": 8320,
+      "gitBlobSha1": "993248ba34f7754f974ac742ff2a7250df64afdc"
+    },
+    {
+      "path": "web-tools/lingodotdev-i18n.md",
+      "size": 1157,
+      "gitBlobSha1": "489c62d9e9de4881f5d6a26425f6ade3fad968be"
+    },
+    {
+      "path": "web-tools/nextjs-architecture-expert.md",
+      "size": 6097,
+      "gitBlobSha1": "d3f920db07148031a96bb7b15e7ad174908dbbcd"
+    },
+    {
+      "path": "web-tools/react-performance-optimizer.md",
+      "size": 11502,
+      "gitBlobSha1": "10d08c1334f4f4bc3f1344f85f57e3a6ddd5e83e"
+    },
+    {
+      "path": "web-tools/se-responsible-ai-code.md",
+      "size": 6532,
+      "gitBlobSha1": "fba173b4d8d574419a283baaa1e5ab77038e00cd"
+    },
+    {
+      "path": "web-tools/search-ai-optimization-expert.md",
+      "size": 17931,
+      "gitBlobSha1": "4e1b70c8e63217b25d64814b133be9a7b09b4447"
+    },
+    {
+      "path": "web-tools/seo-analyzer.md",
+      "size": 1428,
+      "gitBlobSha1": "5b765194fe9b4dd8d1235f4c998706f7fd2211d3"
+    },
+    {
+      "path": "web-tools/url-context-validator.md",
+      "size": 3703,
+      "gitBlobSha1": "04798da509a7e6b5103aa8890f78e75f62606a99"
+    },
+    {
+      "path": "web-tools/url-link-extractor.md",
+      "size": 2866,
+      "gitBlobSha1": "de7111fc907c9fff9e35f309d775085fc8156032"
+    },
+    {
+      "path": "web-tools/web-accessibility-checker.md",
+      "size": 1408,
+      "gitBlobSha1": "e979944a78c552598109e60644ac6e84eb45ac72"
+    },
+    {
+      "path": "web-tools/wordpress-master.md",
+      "size": 10308,
+      "gitBlobSha1": "65f11e2598c86bcc1c44c6fe7cfe1d96178044ba"
+    }
+  ]
+}

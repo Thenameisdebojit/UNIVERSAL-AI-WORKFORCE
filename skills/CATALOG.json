@@ -1,0 +1,542 @@
+[
+  {
+    "name": "Generate Image",
+    "url": "https://www.aitmpl.com/component/skills/scientific/generate-image"
+  },
+  {
+    "name": "Markitdown",
+    "url": "https://www.aitmpl.com/component/skills/scientific/markitdown"
+  },
+  {
+    "name": "Scientific Critical Thinking",
+    "url": "https://www.aitmpl.com/component/skills/scientific/scientific-critical-thinking"
+  },
+  {
+    "name": "Scientific Slides",
+    "url": "https://www.aitmpl.com/component/skills/scientific/scientific-slides"
+  },
+  {
+    "name": "Literature Review",
+    "url": "https://www.aitmpl.com/component/skills/scientific/literature-review"
+  },
+  {
+    "name": "Statistical Analysis",
+    "url": "https://www.aitmpl.com/component/skills/scientific/statistical-analysis"
+  },
+  {
+    "name": "Scientific Writing",
+    "url": "https://www.aitmpl.com/component/skills/scientific/scientific-writing"
+  },
+  {
+    "name": "Market Research Reports",
+    "url": "https://www.aitmpl.com/component/skills/scientific/market-research-reports"
+  },
+  {
+    "name": "Scientific Visualization",
+    "url": "https://www.aitmpl.com/component/skills/scientific/scientific-visualization"
+  },
+  {
+    "name": "Plotly",
+    "url": "https://www.aitmpl.com/component/skills/scientific/plotly"
+  },
+  {
+    "name": "Scientific Brainstorming",
+    "url": "https://www.aitmpl.com/component/skills/scientific/scientific-brainstorming"
+  },
+  {
+    "name": "Citation Management",
+    "url": "https://www.aitmpl.com/component/skills/scientific/citation-management"
+  },
+  {
+    "name": "Exploratory Data Analysis",
+    "url": "https://www.aitmpl.com/component/skills/scientific/exploratory-data-analysis"
+  },
+  {
+    "name": "Pptx Posters",
+    "url": "https://www.aitmpl.com/component/skills/scientific/pptx-posters"
+  },
+  {
+    "name": "Matplotlib",
+    "url": "https://www.aitmpl.com/component/skills/scientific/matplotlib"
+  },
+  {
+    "name": "Perplexity Search",
+    "url": "https://www.aitmpl.com/component/skills/scientific/perplexity-search"
+  },
+  {
+    "name": "Scientific Schematics",
+    "url": "https://www.aitmpl.com/component/skills/scientific/scientific-schematics"
+  },
+  {
+    "name": "Research Lookup",
+    "url": "https://www.aitmpl.com/component/skills/scientific/research-lookup"
+  },
+  {
+    "name": "Peer Review",
+    "url": "https://www.aitmpl.com/component/skills/scientific/peer-review"
+  },
+  {
+    "name": "Scikit Learn",
+    "url": "https://www.aitmpl.com/component/skills/scientific/scikit-learn"
+  },
+  {
+    "name": "Pubmed Database",
+    "url": "https://www.aitmpl.com/component/skills/scientific/pubmed-database"
+  },
+  {
+    "name": "Paper 2 Web",
+    "url": "https://www.aitmpl.com/component/skills/scientific/paper-2-web"
+  },
+  {
+    "name": "Pymoo",
+    "url": "https://www.aitmpl.com/component/skills/scientific/pymoo"
+  },
+  {
+    "name": "Latex Posters",
+    "url": "https://www.aitmpl.com/component/skills/scientific/latex-posters"
+  },
+  {
+    "name": "Hypothesis Generation",
+    "url": "https://www.aitmpl.com/component/skills/scientific/hypothesis-generation"
+  },
+  {
+    "name": "Statsmodels",
+    "url": "https://www.aitmpl.com/component/skills/scientific/statsmodels"
+  },
+  {
+    "name": "Geopandas",
+    "url": "https://www.aitmpl.com/component/skills/scientific/geopandas"
+  },
+  {
+    "name": "Networkx",
+    "url": "https://www.aitmpl.com/component/skills/scientific/networkx"
+  },
+  {
+    "name": "Clinical Reports",
+    "url": "https://www.aitmpl.com/component/skills/scientific/clinical-reports"
+  },
+  {
+    "name": "Research Grants",
+    "url": "https://www.aitmpl.com/component/skills/scientific/research-grants"
+  },
+  {
+    "name": "Cellxgene Census",
+    "url": "https://www.aitmpl.com/component/skills/scientific/cellxgene-census"
+  },
+  {
+    "name": "Seaborn",
+    "url": "https://www.aitmpl.com/component/skills/scientific/seaborn"
+  },
+  {
+    "name": "Openalex Database",
+    "url": "https://www.aitmpl.com/component/skills/scientific/openalex-database"
+  },
+  {
+    "name": "Clinical Decision Support",
+    "url": "https://www.aitmpl.com/component/skills/scientific/clinical-decision-support"
+  },
+  {
+    "name": "Polars",
+    "url": "https://www.aitmpl.com/component/skills/scientific/polars"
+  },
+  {
+    "name": "Aeon",
+    "url": "https://www.aitmpl.com/component/skills/scientific/aeon"
+  },
+  {
+    "name": "Pytorch Lightning",
+    "url": "https://www.aitmpl.com/component/skills/scientific/pytorch-lightning"
+  },
+  {
+    "name": "Treatment Plans",
+    "url": "https://www.aitmpl.com/component/skills/scientific/treatment-plans"
+  },
+  {
+    "name": "Scholar Evaluation",
+    "url": "https://www.aitmpl.com/component/skills/scientific/scholar-evaluation"
+  },
+  {
+    "name": "Sympy",
+    "url": "https://www.aitmpl.com/component/skills/scientific/sympy"
+  },
+  {
+    "name": "Shap",
+    "url": "https://www.aitmpl.com/component/skills/scientific/shap"
+  },
+  {
+    "name": "Transformers",
+    "url": "https://www.aitmpl.com/component/skills/scientific/transformers"
+  },
+  {
+    "name": "Venue Templates",
+    "url": "https://www.aitmpl.com/component/skills/scientific/venue-templates"
+  },
+  {
+    "name": "Biopython",
+    "url": "https://www.aitmpl.com/component/skills/scientific/biopython"
+  },
+  {
+    "name": "Clinicaltrials Database",
+    "url": "https://www.aitmpl.com/component/skills/scientific/clinicaltrials-database"
+  },
+  {
+    "name": "Geo Database",
+    "url": "https://www.aitmpl.com/component/skills/scientific/geo-database"
+  },
+  {
+    "name": "Kegg Database",
+    "url": "https://www.aitmpl.com/component/skills/scientific/kegg-database"
+  },
+  {
+    "name": "Pyhealth",
+    "url": "https://www.aitmpl.com/component/skills/scientific/pyhealth"
+  },
+  {
+    "name": "Get Available Resources",
+    "url": "https://www.aitmpl.com/component/skills/scientific/get-available-resources"
+  },
+  {
+    "name": "Biorxiv Database",
+    "url": "https://www.aitmpl.com/component/skills/scientific/biorxiv-database"
+  },
+  {
+    "name": "Clinvar Database",
+    "url": "https://www.aitmpl.com/component/skills/scientific/clinvar-database"
+  },
+  {
+    "name": "Dask",
+    "url": "https://www.aitmpl.com/component/skills/scientific/dask"
+  },
+  {
+    "name": "Bioservices",
+    "url": "https://www.aitmpl.com/component/skills/scientific/bioservices"
+  },
+  {
+    "name": "Medchem",
+    "url": "https://www.aitmpl.com/component/skills/scientific/medchem"
+  },
+  {
+    "name": "Neurokit2",
+    "url": "https://www.aitmpl.com/component/skills/scientific/neurokit2"
+  },
+  {
+    "name": "Pydicom",
+    "url": "https://www.aitmpl.com/component/skills/scientific/pydicom"
+  },
+  {
+    "name": "Scanpy",
+    "url": "https://www.aitmpl.com/component/skills/scientific/scanpy"
+  },
+  {
+    "name": "Biomni",
+    "url": "https://www.aitmpl.com/component/skills/scientific/biomni"
+  },
+  {
+    "name": "Denario",
+    "url": "https://www.aitmpl.com/component/skills/scientific/denario"
+  },
+  {
+    "name": "Fluidsim",
+    "url": "https://www.aitmpl.com/component/skills/scientific/fluidsim"
+  },
+  {
+    "name": "Torch Geometric",
+    "url": "https://www.aitmpl.com/component/skills/scientific/torch_geometric"
+  },
+  {
+    "name": "Hypogenic",
+    "url": "https://www.aitmpl.com/component/skills/scientific/hypogenic"
+  },
+  {
+    "name": "Modal",
+    "url": "https://www.aitmpl.com/component/skills/scientific/modal"
+  },
+  {
+    "name": "Qutip",
+    "url": "https://www.aitmpl.com/component/skills/scientific/qutip"
+  },
+  {
+    "name": "Fda Database",
+    "url": "https://www.aitmpl.com/component/skills/scientific/fda-database"
+  },
+  {
+    "name": "Simpy",
+    "url": "https://www.aitmpl.com/component/skills/scientific/simpy"
+  },
+  {
+    "name": "Chembl Database",
+    "url": "https://www.aitmpl.com/component/skills/scientific/chembl-database"
+  },
+  {
+    "name": "Pymc",
+    "url": "https://www.aitmpl.com/component/skills/scientific/pymc"
+  },
+  {
+    "name": "Anndata",
+    "url": "https://www.aitmpl.com/component/skills/scientific/anndata"
+  },
+  {
+    "name": "Clinpgx Database",
+    "url": "https://www.aitmpl.com/component/skills/scientific/clinpgx-database"
+  },
+  {
+    "name": "Alphafold Database",
+    "url": "https://www.aitmpl.com/component/skills/scientific/alphafold-database"
+  },
+  {
+    "name": "Qiskit",
+    "url": "https://www.aitmpl.com/component/skills/scientific/qiskit"
+  },
+  {
+    "name": "Astropy",
+    "url": "https://www.aitmpl.com/component/skills/scientific/astropy"
+  },
+  {
+    "name": "Cirq",
+    "url": "https://www.aitmpl.com/component/skills/scientific/cirq"
+  },
+  {
+    "name": "Dnanexus Integration",
+    "url": "https://www.aitmpl.com/component/skills/scientific/dnanexus-integration"
+  },
+  {
+    "name": "Gene Database",
+    "url": "https://www.aitmpl.com/component/skills/scientific/gene-database"
+  },
+  {
+    "name": "Opentargets Database",
+    "url": "https://www.aitmpl.com/component/skills/scientific/opentargets-database"
+  },
+  {
+    "name": "Pymatgen",
+    "url": "https://www.aitmpl.com/component/skills/scientific/pymatgen"
+  },
+  {
+    "name": "Umap Learn",
+    "url": "https://www.aitmpl.com/component/skills/scientific/umap-learn"
+  },
+  {
+    "name": "Uspto Database",
+    "url": "https://www.aitmpl.com/component/skills/scientific/uspto-database"
+  },
+  {
+    "name": "Zarr Python",
+    "url": "https://www.aitmpl.com/component/skills/scientific/zarr-python"
+  },
+  {
+    "name": "Adaptyv",
+    "url": "https://www.aitmpl.com/component/skills/scientific/adaptyv"
+  },
+  {
+    "name": "Datacommons Client",
+    "url": "https://www.aitmpl.com/component/skills/scientific/datacommons-client"
+  },
+  {
+    "name": "Datamol",
+    "url": "https://www.aitmpl.com/component/skills/scientific/datamol"
+  },
+  {
+    "name": "Deepchem",
+    "url": "https://www.aitmpl.com/component/skills/scientific/deepchem"
+  },
+  {
+    "name": "Deeptools",
+    "url": "https://www.aitmpl.com/component/skills/scientific/deeptools"
+  },
+  {
+    "name": "Gget",
+    "url": "https://www.aitmpl.com/component/skills/scientific/gget"
+  },
+  {
+    "name": "Histolab",
+    "url": "https://www.aitmpl.com/component/skills/scientific/histolab"
+  },
+  {
+    "name": "Labarchive Integration",
+    "url": "https://www.aitmpl.com/component/skills/scientific/labarchive-integration"
+  },
+  {
+    "name": "Matchms",
+    "url": "https://www.aitmpl.com/component/skills/scientific/matchms"
+  },
+  {
+    "name": "Stable Baselines3",
+    "url": "https://www.aitmpl.com/component/skills/scientific/stable-baselines3"
+  },
+  {
+    "name": "Gwas Database",
+    "url": "https://www.aitmpl.com/component/skills/scientific/gwas-database"
+  },
+  {
+    "name": "Hmdb Database",
+    "url": "https://www.aitmpl.com/component/skills/scientific/hmdb-database"
+  },
+  {
+    "name": "Scikit Survival",
+    "url": "https://www.aitmpl.com/component/skills/scientific/scikit-survival"
+  },
+  {
+    "name": "Benchling Integration",
+    "url": "https://www.aitmpl.com/component/skills/scientific/benchling-integration"
+  },
+  {
+    "name": "Drugbank Database",
+    "url": "https://www.aitmpl.com/component/skills/scientific/drugbank-database"
+  },
+  {
+    "name": "Ensembl Database",
+    "url": "https://www.aitmpl.com/component/skills/scientific/ensembl-database"
+  },
+  {
+    "name": "Gtars",
+    "url": "https://www.aitmpl.com/component/skills/scientific/gtars"
+  },
+  {
+    "name": "Omero Integration",
+    "url": "https://www.aitmpl.com/component/skills/scientific/omero-integration"
+  },
+  {
+    "name": "Pennylane",
+    "url": "https://www.aitmpl.com/component/skills/scientific/pennylane"
+  },
+  {
+    "name": "Pufferlib",
+    "url": "https://www.aitmpl.com/component/skills/scientific/pufferlib"
+  },
+  {
+    "name": "Pyopenms",
+    "url": "https://www.aitmpl.com/component/skills/scientific/pyopenms"
+  },
+  {
+    "name": "Rdkit",
+    "url": "https://www.aitmpl.com/component/skills/scientific/rdkit"
+  },
+  {
+    "name": "Uniprot Database",
+    "url": "https://www.aitmpl.com/component/skills/scientific/uniprot-database"
+  },
+  {
+    "name": "Vaex",
+    "url": "https://www.aitmpl.com/component/skills/scientific/vaex"
+  },
+  {
+    "name": "Pytdc",
+    "url": "https://www.aitmpl.com/component/skills/scientific/pytdc"
+  },
+  {
+    "name": "Scikit Bio",
+    "url": "https://www.aitmpl.com/component/skills/scientific/scikit-bio"
+  },
+  {
+    "name": "Cosmic Database",
+    "url": "https://www.aitmpl.com/component/skills/scientific/cosmic-database"
+  },
+  {
+    "name": "Zinc Database",
+    "url": "https://www.aitmpl.com/component/skills/scientific/zinc-database"
+  },
+  {
+    "name": "Lamindb",
+    "url": "https://www.aitmpl.com/component/skills/scientific/lamindb"
+  },
+  {
+    "name": "Latchbio Integration",
+    "url": "https://www.aitmpl.com/component/skills/scientific/latchbio-integration"
+  },
+  {
+    "name": "Etetoolkit",
+    "url": "https://www.aitmpl.com/component/skills/scientific/etetoolkit"
+  },
+  {
+    "name": "Cobrapy",
+    "url": "https://www.aitmpl.com/component/skills/scientific/cobrapy"
+  },
+  {
+    "name": "Flowio",
+    "url": "https://www.aitmpl.com/component/skills/scientific/flowio"
+  },
+  {
+    "name": "Geniml",
+    "url": "https://www.aitmpl.com/component/skills/scientific/geniml"
+  },
+  {
+    "name": "Neuropixels Analysis",
+    "url": "https://www.aitmpl.com/component/skills/scientific/neuropixels-analysis"
+  },
+  {
+    "name": "Pathml",
+    "url": "https://www.aitmpl.com/component/skills/scientific/pathml"
+  },
+  {
+    "name": "Pdb Database",
+    "url": "https://www.aitmpl.com/component/skills/scientific/pdb-database"
+  },
+  {
+    "name": "Pydeseq2",
+    "url": "https://www.aitmpl.com/component/skills/scientific/pydeseq2"
+  },
+  {
+    "name": "Pysam",
+    "url": "https://www.aitmpl.com/component/skills/scientific/pysam"
+  },
+  {
+    "name": "Reactome Database",
+    "url": "https://www.aitmpl.com/component/skills/scientific/reactome-database"
+  },
+  {
+    "name": "String Database",
+    "url": "https://www.aitmpl.com/component/skills/scientific/string-database"
+  },
+  {
+    "name": "Torchdrug",
+    "url": "https://www.aitmpl.com/component/skills/scientific/torchdrug"
+  },
+  {
+    "name": "Brenda Database",
+    "url": "https://www.aitmpl.com/component/skills/scientific/brenda-database"
+  },
+  {
+    "name": "Ena Database",
+    "url": "https://www.aitmpl.com/component/skills/scientific/ena-database"
+  },
+  {
+    "name": "Metabolomics Workbench Database",
+    "url": "https://www.aitmpl.com/component/skills/scientific/metabolomics-workbench-database"
+  },
+  {
+    "name": "Scvi Tools",
+    "url": "https://www.aitmpl.com/component/skills/scientific/scvi-tools"
+  },
+  {
+    "name": "Diffdock",
+    "url": "https://www.aitmpl.com/component/skills/scientific/diffdock"
+  },
+  {
+    "name": "Molfeat",
+    "url": "https://www.aitmpl.com/component/skills/scientific/molfeat"
+  },
+  {
+    "name": "Pylabrobot",
+    "url": "https://www.aitmpl.com/component/skills/scientific/pylabrobot"
+  },
+  {
+    "name": "Esm",
+    "url": "https://www.aitmpl.com/component/skills/scientific/esm"
+  },
+  {
+    "name": "Protocolsio Integration",
+    "url": "https://www.aitmpl.com/component/skills/scientific/protocolsio-integration"
+  },
+  {
+    "name": "Pubchem Database",
+    "url": "https://www.aitmpl.com/component/skills/scientific/pubchem-database"
+  },
+  {
+    "name": "Arboreto",
+    "url": "https://www.aitmpl.com/component/skills/scientific/arboreto"
+  },
+  {
+    "name": "Opentrons Integration",
+    "url": "https://www.aitmpl.com/component/skills/scientific/opentrons-integration"
+  }
+]

@@ -1,0 +1,5 @@
+Source: https://github.com/davila7/claude-code-templates/tree/cf8d128d8c9100d1491c435a5413fba67edc1791/cli-tool/components/skills/analytics/google-analytics
+Source skill tree SHA: 4cb3470003829c538c2131598fe9d3aaeac95ccf
+The google-analytics directory contains the seven unmodified source files.
+LICENSE is the upstream repository's MIT license, copied from the repository root.
+Catalog category: https://www.aitmpl.com/skills/ (analytics, one skill as checked on 2026-12-16).

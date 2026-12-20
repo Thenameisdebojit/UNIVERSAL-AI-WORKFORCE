@@ -1,0 +1,54 @@
+{
+  "commit": "1a5e039970db62f018b841bc62cfc0e377ac02a9",
+  "tree": "33d48a0301eac9627e95a4caa2b7bd8834af15ca",
+  "entries": [
+    {
+      "path": "agent-management/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e06e43ff039e555fd7f2498be8bbe8dab8ad11c",
+      "size": 3111,
+      "url": "https://api.github.com/repos/davila7/claude-code-templates/git/blobs/8e06e43ff039e555fd7f2498be8bbe8dab8ad11c"
+    },
+    {
+      "path": "agent-messaging/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "463e3da25e1b3a04ad2e3479065c99c6b0211616",
+      "size": 3227,
+      "url": "https://api.github.com/repos/davila7/claude-code-templates/git/blobs/463e3da25e1b3a04ad2e3479065c99c6b0211616"
+    },
+    {
+      "path": "docs-search/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7745e80d4ac9f860b683ff20145317f1d73ac2d3",
+      "size": 2600,
+      "url": "https://api.github.com/repos/davila7/claude-code-templates/git/blobs/7745e80d4ac9f860b683ff20145317f1d73ac2d3"
+    },
+    {
+      "path": "graph-query/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c331d720418c64e8a8db07d5d375a0aefa678397",
+      "size": 2817,
+      "url": "https://api.github.com/repos/davila7/claude-code-templates/git/blobs/c331d720418c64e8a8db07d5d375a0aefa678397"
+    },
+    {
+      "path": "memory-search/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b72920a9e73059c8b3083590eecba90dffcd4109",
+      "size": 2632,
+      "url": "https://api.github.com/repos/davila7/claude-code-templates/git/blobs/b72920a9e73059c8b3083590eecba90dffcd4109"
+    },
+    {
+      "path": "planning/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b1b26cbc1e4100b0ad200510c4329d98baf3e9f6",
+      "size": 2894,
+      "url": "https://api.github.com/repos/davila7/claude-code-templates/git/blobs/b1b26cbc1e4100b0ad200510c4329d98baf3e9f6"
+    }
+  ]
+}

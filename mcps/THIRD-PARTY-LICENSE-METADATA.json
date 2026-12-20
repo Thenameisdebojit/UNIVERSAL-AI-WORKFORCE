@@ -1,0 +1,1134 @@
+{
+  "retrieved_at": "2026-12-17T21:21:52.929Z",
+  "scope": "Registry-reported metadata for pinned npm and PyPI packages only. Not verified license texts. Other entries have unknown third-party licenses.",
+  "records": [
+    {
+      "path": "agriculture/agro-gps.json",
+      "registry": "npm",
+      "pkg": "agro-gps-mcp",
+      "version": "0.2.0",
+      "url": "https://registry.npmjs.org/agro-gps-mcp/0.2.0",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/TheHiddenPandaDev/agro_gps_mcp.git",
+        "type": "git"
+      },
+      "homepage": "https://agrogps.eu"
+    },
+    {
+      "path": "audio/elevenlabs.json",
+      "registry": "pypi",
+      "pkg": "elevenlabs-mcp",
+      "version": "0.12.2",
+      "url": "https://pypi.org/pypi/elevenlabs-mcp/0.12.2/json",
+      "status": 200,
+      "license": "MIT License\n        \n        Copyright (c) 2025 Eleven Labs Inc.\n        \n        Permission is hereby granted, free of charge, to any person obtaining a copy\n        of this software and associated documentation files (the \"Software\"), to deal\n        in the Software without restriction, including without limitation the rights\n        to use, copy, modify, merge, publish, distribute, sublicense, and/or sell\n        copies of the Software, and to permit persons to whom the Software is\n        furnished to do so, subject to the following conditions:\n        \n        The above copyright notice and this permission notice shall be included in all\n        copies or substantial portions of the Software.\n        \n        THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\n        IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\n        FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\n        AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\n        LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\n        OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\n        SOFTWARE.\n        ",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "project_urls": null
+    },
+    {
+      "path": "browser_automation/browsermcp.json",
+      "registry": "npm",
+      "pkg": "@browsermcp/mcp",
+      "version": "2.4.0",
+      "url": "https://registry.npmjs.org/%40browsermcp%2Fmcp/2.4.0",
+      "status": 200,
+      "license": "Apache-2.0",
+      "repository": {
+        "url": "git+https://github.com/BrowserMCP/mcp.git",
+        "type": "git",
+        "directory": "packages/mcp"
+      },
+      "homepage": "https://browsermcp.io"
+    },
+    {
+      "path": "browser_automation/mcp-server-browserbase.json",
+      "registry": "npm",
+      "pkg": "@browserbasehq/mcp-server-browserbase",
+      "version": "2.4.3",
+      "url": "https://registry.npmjs.org/%40browserbasehq%2Fmcp-server-browserbase/2.4.3",
+      "status": 200,
+      "license": "Apache-2.0",
+      "repository": null,
+      "homepage": "https://www.browserbase.com"
+    },
+    {
+      "path": "browser_automation/mcp-server-playwright.json",
+      "registry": "npm",
+      "pkg": "@automatalabs/mcp-server-playwright",
+      "version": "1.2.1",
+      "url": "https://registry.npmjs.org/%40automatalabs%2Fmcp-server-playwright/1.2.1",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/Automata-Labs-team/MCP-Server-Playwright.git",
+        "type": "git"
+      },
+      "homepage": "https://automatalabs.io"
+    },
+    {
+      "path": "browser_automation/playwright-mcp-server.json",
+      "registry": "npm",
+      "pkg": "@executeautomation/playwright-mcp-server",
+      "version": "1.0.12",
+      "url": "https://registry.npmjs.org/%40executeautomation%2Fplaywright-mcp-server/1.0.12",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/executeautomation/mcp-playwright.git",
+        "type": "git"
+      },
+      "homepage": "https://executeautomation.github.io/mcp-playwright/"
+    },
+    {
+      "path": "browser_automation/playwright-mcp.json",
+      "registry": "npm",
+      "pkg": "@playwright/mcp",
+      "version": "0.0.84",
+      "url": "https://registry.npmjs.org/%40playwright%2Fmcp/0.0.84",
+      "status": 200,
+      "license": "Apache-2.0",
+      "repository": {
+        "url": "git+https://github.com/microsoft/playwright-mcp.git",
+        "type": "git"
+      },
+      "homepage": "https://playwright.dev"
+    },
+    {
+      "path": "database/bytebase.json",
+      "registry": "npm",
+      "pkg": "@bytebase/bytebase-mcp",
+      "version": "0.1.0",
+      "url": "https://registry.npmjs.org/%40bytebase%2Fbytebase-mcp/0.1.0",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/bytebase/bytebase-mcp.git",
+        "type": "git"
+      },
+      "homepage": "https://docs.bytebase.com/integrations/mcp"
+    },
+    {
+      "path": "database/dbhub.json",
+      "registry": "npm",
+      "pkg": "@bytebase/dbhub",
+      "version": "1.6.0",
+      "url": "https://registry.npmjs.org/%40bytebase%2Fdbhub/1.6.0",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/bytebase/dbhub.git",
+        "type": "git"
+      },
+      "homepage": "https://github.com/bytebase/dbhub#readme"
+    },
+    {
+      "path": "database/mongodb-official.json",
+      "registry": "npm",
+      "pkg": "mongodb-mcp-server",
+      "version": "3.2.2",
+      "url": "https://registry.npmjs.org/mongodb-mcp-server/3.2.2",
+      "status": 200,
+      "license": "Apache-2.0",
+      "repository": {
+        "url": "https://github.com/mongodb-js/mongodb-mcp-server.git"
+      },
+      "homepage": "https://github.com/mongodb-js/mongodb-mcp-server"
+    },
+    {
+      "path": "database/mysql-integration.json",
+      "registry": "pypi",
+      "pkg": "mcp-server-mysql",
+      "version": "0.1.4",
+      "url": "https://pypi.org/pypi/mcp-server-mysql/0.1.4/json",
+      "status": 200,
+      "license": null,
+      "license_classifiers": [],
+      "project_urls": null
+    },
+    {
+      "path": "database/neon.json",
+      "registry": "npm",
+      "pkg": "mcp-remote",
+      "version": "0.16.5",
+      "url": "https://registry.npmjs.org/mcp-remote/0.16.5",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/punkpeye/mcp-remote.git",
+        "type": "git"
+      },
+      "homepage": "https://github.com/punkpeye/mcp-remote#readme"
+    },
+    {
+      "path": "database/postgresql-integration.json",
+      "registry": "npm",
+      "pkg": "@modelcontextprotocol/server-postgres",
+      "version": "0.6.2",
+      "url": "https://registry.npmjs.org/%40modelcontextprotocol%2Fserver-postgres/0.6.2",
+      "status": 200,
+      "license": "MIT",
+      "repository": null,
+      "homepage": "https://modelcontextprotocol.io"
+    },
+    {
+      "path": "database/redis.json",
+      "registry": "pypi",
+      "pkg": "redis-mcp-server",
+      "version": "0.5.1",
+      "url": "https://pypi.org/pypi/redis-mcp-server/0.5.1/json",
+      "status": 200,
+      "license": "MIT",
+      "license_classifiers": [],
+      "project_urls": {
+        "Homepage": "https://github.com/redis/mcp-redis",
+        "Issues": "https://github.com/redis/mcp-redis/issues",
+        "Repository": "https://github.com/redis/mcp-redis"
+      }
+    },
+    {
+      "path": "database/supabase.json",
+      "registry": "npm",
+      "pkg": "@supabase/mcp-server-supabase",
+      "version": "0.16.1",
+      "url": "https://registry.npmjs.org/%40supabase%2Fmcp-server-supabase/0.16.1",
+      "status": 200,
+      "license": "Apache-2.0",
+      "repository": {
+        "url": "git+https://github.com/supabase/mcp.git",
+        "type": "git"
+      },
+      "homepage": "https://github.com/supabase/mcp#readme"
+    },
+    {
+      "path": "deepgraph/deepgraph-nextjs.json",
+      "registry": "npm",
+      "pkg": "mcp-code-graph",
+      "version": "1.1.2",
+      "url": "https://registry.npmjs.org/mcp-code-graph/1.1.2",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/JudiniLabs/mcp-code-graph.git",
+        "type": "git"
+      },
+      "homepage": "https://github.com/JudiniLabs/mcp-code-graph#readme"
+    },
+    {
+      "path": "deepgraph/deepgraph-react.json",
+      "registry": "npm",
+      "pkg": "mcp-code-graph",
+      "version": "1.1.2",
+      "url": "https://registry.npmjs.org/mcp-code-graph/1.1.2",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/JudiniLabs/mcp-code-graph.git",
+        "type": "git"
+      },
+      "homepage": "https://github.com/JudiniLabs/mcp-code-graph#readme"
+    },
+    {
+      "path": "deepgraph/deepgraph-typescript.json",
+      "registry": "npm",
+      "pkg": "mcp-code-graph",
+      "version": "1.1.2",
+      "url": "https://registry.npmjs.org/mcp-code-graph/1.1.2",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/JudiniLabs/mcp-code-graph.git",
+        "type": "git"
+      },
+      "homepage": "https://github.com/JudiniLabs/mcp-code-graph#readme"
+    },
+    {
+      "path": "deepgraph/deepgraph-vue.json",
+      "registry": "npm",
+      "pkg": "mcp-code-graph",
+      "version": "1.1.2",
+      "url": "https://registry.npmjs.org/mcp-code-graph/1.1.2",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/JudiniLabs/mcp-code-graph.git",
+        "type": "git"
+      },
+      "homepage": "https://github.com/JudiniLabs/mcp-code-graph#readme"
+    },
+    {
+      "path": "deepresearch/mcp-server-nia.json",
+      "registry": "pypi",
+      "pkg": "nia-mcp-server",
+      "version": "1.1.2",
+      "url": "https://pypi.org/pypi/nia-mcp-server/1.1.2/json",
+      "status": 200,
+      "license": "AGPL-3.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: GNU Affero General Public License v3"
+      ],
+      "project_urls": {
+        "Documentation": "https://docs.trynia.ai",
+        "Homepage": "https://trynia.ai"
+      }
+    },
+    {
+      "path": "devtools/5dive-mcp.json",
+      "registry": "npm",
+      "pkg": "@5dive/mcp",
+      "version": "0.2.0",
+      "url": "https://registry.npmjs.org/%405dive%2Fmcp/0.2.0",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/5dive-ai/5dive-mcp.git",
+        "type": "git"
+      },
+      "homepage": "https://5dive.ai"
+    },
+    {
+      "path": "devtools/agentplat-docs.json",
+      "registry": "npm",
+      "pkg": "@agentplat/mcp-docs",
+      "version": "1.5.1",
+      "url": "https://registry.npmjs.org/%40agentplat%2Fmcp-docs/1.5.1",
+      "status": 200,
+      "license": "Apache-2.0",
+      "repository": {
+        "url": "git+https://github.com/Agentplat/agentplat.git",
+        "type": "git",
+        "directory": "packages/mcp-docs"
+      },
+      "homepage": "https://github.com/Agentplat/agentplat#readme"
+    },
+    {
+      "path": "devtools/android-mcp.json",
+      "registry": "pypi",
+      "pkg": "android-mcp",
+      "version": "0.2.0",
+      "url": "https://pypi.org/pypi/android-mcp/0.2.0/json",
+      "status": 200,
+      "license": "MIT License  Copyright (c) 2025 JEOMON GEORGE  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:  The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.  THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.",
+      "license_classifiers": [],
+      "project_urls": {
+        "Homepage": "https://github.com/CursorTouch/Android-MCP"
+      }
+    },
+    {
+      "path": "devtools/chile-kit-mcp.json",
+      "registry": "npm",
+      "pkg": "chile-kit-mcp",
+      "version": "1.1.0",
+      "url": "https://registry.npmjs.org/chile-kit-mcp/1.1.0",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/gvelasquez760/chile-kit.git",
+        "type": "git",
+        "directory": "mcp"
+      },
+      "homepage": "https://gvelasquez760.github.io/chile-kit/mcp/"
+    },
+    {
+      "path": "devtools/chrome-devtools.json",
+      "registry": "npm",
+      "pkg": "chrome-devtools-mcp",
+      "version": "1.12.0",
+      "url": "https://registry.npmjs.org/chrome-devtools-mcp/1.12.0",
+      "status": 200,
+      "license": "Apache-2.0",
+      "repository": {
+        "url": "git+https://github.com/ChromeDevTools/chrome-devtools-mcp.git",
+        "type": "git"
+      },
+      "homepage": "https://github.com/ChromeDevTools/chrome-devtools-mcp#readme"
+    },
+    {
+      "path": "devtools/circleci.json",
+      "registry": "npm",
+      "pkg": "@circleci/mcp-server-circleci",
+      "version": "0.20.0",
+      "url": "https://registry.npmjs.org/%40circleci%2Fmcp-server-circleci/0.20.0",
+      "status": 200,
+      "license": "Apache-2.0",
+      "repository": {
+        "url": "git+https://github.com/CircleCI-Public/mcp-server-circleci.git",
+        "type": "git"
+      },
+      "homepage": "https://github.com/CircleCI-Public/mcp-server-circleci/"
+    },
+    {
+      "path": "devtools/codacy.json",
+      "registry": "npm",
+      "pkg": "@codacy/codacy-mcp",
+      "version": "0.7.2",
+      "url": "https://registry.npmjs.org/%40codacy%2Fcodacy-mcp/0.7.2",
+      "status": 200,
+      "license": "MIT",
+      "repository": null,
+      "homepage": "https://www.codacy.com"
+    },
+    {
+      "path": "devtools/context7.json",
+      "registry": "npm",
+      "pkg": "@upstash/context7-mcp",
+      "version": "4.5.1",
+      "url": "https://registry.npmjs.org/%40upstash%2Fcontext7-mcp/4.5.1",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/upstash/context7.git",
+        "type": "git",
+        "directory": "packages/mcp"
+      },
+      "homepage": "https://github.com/upstash/context7#readme"
+    },
+    {
+      "path": "devtools/deja-vu.json",
+      "registry": "npm",
+      "pkg": "@vshulcz/deja-vu",
+      "version": "0.24.0",
+      "url": "https://registry.npmjs.org/%40vshulcz%2Fdeja-vu/0.24.0",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/vshulcz/deja-vu.git",
+        "type": "git"
+      },
+      "homepage": "https://vshulcz.github.io/deja-vu/"
+    },
+    {
+      "path": "devtools/dynatrace.json",
+      "registry": "npm",
+      "pkg": "@dynatrace-oss/dynatrace-mcp-server",
+      "version": "2.1.2",
+      "url": "https://registry.npmjs.org/%40dynatrace-oss%2Fdynatrace-mcp-server/2.1.2",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/dynatrace-oss/dynatrace-mcp.git",
+        "type": "git"
+      },
+      "homepage": "https://github.com/dynatrace-oss/dynatrace-mcp#readme"
+    },
+    {
+      "path": "devtools/engineering-corpus-mcp.json",
+      "registry": "pypi",
+      "pkg": "engineering-corpus",
+      "version": "0.1.0",
+      "url": "https://pypi.org/pypi/engineering-corpus/0.1.0/json",
+      "status": 200,
+      "license": "MIT",
+      "license_classifiers": [],
+      "project_urls": {
+        "Changelog": "https://github.com/ymcbzrgn/engineering-corpus/blob/main/CHANGELOG.md",
+        "Documentation": "https://engineeringcorpus.com/docs/",
+        "Homepage": "https://engineeringcorpus.com",
+        "Issues": "https://github.com/ymcbzrgn/engineering-corpus/issues",
+        "Security": "https://github.com/ymcbzrgn/engineering-corpus/security/policy",
+        "Source": "https://github.com/ymcbzrgn/engineering-corpus"
+      }
+    },
+    {
+      "path": "devtools/firecrawl.json",
+      "registry": "npm",
+      "pkg": "firecrawl-mcp",
+      "version": "3.38.0",
+      "url": "https://registry.npmjs.org/firecrawl-mcp/3.38.0",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/firecrawl/firecrawl-mcp-server.git",
+        "type": "git"
+      },
+      "homepage": "https://github.com/firecrawl/firecrawl-mcp-server#readme"
+    },
+    {
+      "path": "devtools/firefly-mcp.json",
+      "registry": "npm",
+      "pkg": "@fireflyai/firefly-mcp",
+      "version": "1.1.8",
+      "url": "https://registry.npmjs.org/%40fireflyai%2Ffirefly-mcp/1.1.8",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/gofireflyio/firefly-mcp.git",
+        "type": "git"
+      },
+      "homepage": "https://firefly.ai"
+    },
+    {
+      "path": "devtools/guardlink.json",
+      "registry": "npm",
+      "pkg": "guardlink",
+      "version": "2.7.1",
+      "url": "https://registry.npmjs.org/guardlink/2.7.1",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/Bugb-Technologies/guardlink.git",
+        "type": "git"
+      },
+      "homepage": "https://guardlink.bugb.io"
+    },
+    {
+      "path": "devtools/ios-simulator-mcp.json",
+      "registry": "npm",
+      "pkg": "ios-simulator-mcp",
+      "version": "2.2.0",
+      "url": "https://registry.npmjs.org/ios-simulator-mcp/2.2.0",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/joshuayoes/ios-simulator-mcp.git",
+        "type": "git"
+      },
+      "homepage": "https://github.com/joshuayoes/ios-simulator-mcp#readme"
+    },
+    {
+      "path": "devtools/jina-ai.json",
+      "registry": "npm",
+      "pkg": "mcp-remote",
+      "version": "0.16.5",
+      "url": "https://registry.npmjs.org/mcp-remote/0.16.5",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/punkpeye/mcp-remote.git",
+        "type": "git"
+      },
+      "homepage": "https://github.com/punkpeye/mcp-remote#readme"
+    },
+    {
+      "path": "devtools/jupyter.json",
+      "registry": "pypi",
+      "pkg": "jupyter-mcp-server",
+      "version": "2.2.5",
+      "url": "https://pypi.org/pypi/jupyter-mcp-server/2.2.5/json",
+      "status": 200,
+      "license": "BSD 3-Clause License\n        \n        Copyright (c) 2025, Datalayer\n        All rights reserved.\n        \n        Redistribution and use in source and binary forms, with or without\n        modification, are permitted provided that the following conditions are met:\n        \n        1. Redistributions of source code must retain the above copyright notice, this\n           list of conditions and the following disclaimer.\n        \n        2. Redistributions in binary form must reproduce the above copyright notice,\n           this list of conditions and the following disclaimer in the documentation\n           and/or other materials provided with the distribution.\n        \n        3. Neither the name of the copyright holder nor the names of its\n           contributors may be used to endorse or promote products derived from\n           this software without specific prior written permission.\n        \n        THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\n        AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\n        IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\n        DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE\n        FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL\n        DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR\n        SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER\n        CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,\n        OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE\n        OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "project_urls": {
+        "Home": "https://github.com/datalayer/jupyter-mcp-server"
+      }
+    },
+    {
+      "path": "devtools/launchdarkly.json",
+      "registry": "npm",
+      "pkg": "@launchdarkly/mcp-server",
+      "version": "0.7.2",
+      "url": "https://registry.npmjs.org/%40launchdarkly%2Fmcp-server/0.7.2",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/launchdarkly/mcp-server.git",
+        "type": "git"
+      },
+      "homepage": "https://github.com/launchdarkly/mcp-server#readme"
+    },
+    {
+      "path": "devtools/logfire.json",
+      "registry": "pypi",
+      "pkg": "logfire-mcp",
+      "version": "0.9.0",
+      "url": "https://pypi.org/pypi/logfire-mcp/0.9.0/json",
+      "status": 200,
+      "license": "MIT",
+      "license_classifiers": [],
+      "project_urls": {
+        "Homepage": "https://github.com/pydantic/logfire-mcp",
+        "Issues": "https://github.com/pydantic/logfire-mcp/issues",
+        "Repository": "https://github.com/pydantic/logfire-mcp"
+      }
+    },
+    {
+      "path": "devtools/mailgate.json",
+      "registry": "npm",
+      "pkg": "mailgate-sdk",
+      "version": "1.1.1",
+      "url": "https://registry.npmjs.org/mailgate-sdk/1.1.1",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/Dicka18/mailgate.git",
+        "type": "git",
+        "directory": "sdk"
+      },
+      "homepage": "https://github.com/Dicka18/mailgate/tree/main/sdk#readme"
+    },
+    {
+      "path": "devtools/mcp-server-atlassian-bitbucket.json",
+      "registry": "npm",
+      "pkg": "@aashari/mcp-server-atlassian-bitbucket",
+      "version": "3.1.0",
+      "url": "https://registry.npmjs.org/%40aashari%2Fmcp-server-atlassian-bitbucket/3.1.0",
+      "status": 200,
+      "license": "ISC",
+      "repository": {
+        "url": "git+https://github.com/aashari/mcp-server-atlassian-bitbucket.git",
+        "type": "git"
+      },
+      "homepage": "https://github.com/aashari/mcp-server-atlassian-bitbucket#readme"
+    },
+    {
+      "path": "devtools/mcp-server-trello.json",
+      "registry": "npm",
+      "pkg": "@delorenj/mcp-server-trello",
+      "version": "1.8.1",
+      "url": "https://registry.npmjs.org/%40delorenj%2Fmcp-server-trello/1.8.1",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/delorenj/mcp-server-trello.git",
+        "type": "git"
+      },
+      "homepage": "https://github.com/delorenj/mcp-server-trello#readme"
+    },
+    {
+      "path": "devtools/mermaid.json",
+      "registry": "npm",
+      "pkg": "mcp-mermaid",
+      "version": "0.4.1",
+      "url": "https://registry.npmjs.org/mcp-mermaid/0.4.1",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/hustcc/mcp-mermaid.git",
+        "type": "git"
+      },
+      "homepage": "https://github.com/hustcc/mcp-mermaid#readme"
+    },
+    {
+      "path": "devtools/microsoft-clarity.json",
+      "registry": "npm",
+      "pkg": "@microsoft/clarity-mcp-server",
+      "version": "2.0.1",
+      "url": "https://registry.npmjs.org/%40microsoft%2Fclarity-mcp-server/2.0.1",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/microsoft/clarity-mcp-server.git",
+        "type": "git"
+      },
+      "homepage": "https://clarity.microsoft.com/"
+    },
+    {
+      "path": "devtools/microsoft-dev-box.json",
+      "registry": "npm",
+      "pkg": "@microsoft/devbox-mcp",
+      "version": "0.0.3-alpha.4",
+      "url": "https://registry.npmjs.org/%40microsoft%2Fdevbox-mcp/0.0.3-alpha.4",
+      "status": 200,
+      "license": "MIT",
+      "repository": null,
+      "homepage": null
+    },
+    {
+      "path": "devtools/mongodb.json",
+      "registry": "npm",
+      "pkg": "mongodb-mcp-server",
+      "version": "3.2.2",
+      "url": "https://registry.npmjs.org/mongodb-mcp-server/3.2.2",
+      "status": 200,
+      "license": "Apache-2.0",
+      "repository": {
+        "url": "https://github.com/mongodb-js/mongodb-mcp-server.git"
+      },
+      "homepage": "https://github.com/mongodb-js/mongodb-mcp-server"
+    },
+    {
+      "path": "devtools/nable.json",
+      "registry": "pypi",
+      "pkg": "nable",
+      "version": "0.1.6",
+      "url": "https://pypi.org/pypi/nable/0.1.6/json",
+      "status": 200,
+      "license": "Apache-2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "project_urls": {
+        "Documentation": "https://getnable.com/docs",
+        "Homepage": "https://getnable.com",
+        "Repository": "https://github.com/getnable/finopsmcp"
+      }
+    },
+    {
+      "path": "devtools/orcareplay.json",
+      "registry": "npm",
+      "pkg": "orcareplay",
+      "version": "0.5.0",
+      "url": "https://registry.npmjs.org/orcareplay/0.5.0",
+      "status": 200,
+      "license": "Apache-2.0",
+      "repository": {
+        "url": "git+https://github.com/Continuum-AI-Corp/OrcaReplay.git",
+        "type": "git",
+        "directory": "packages/cli"
+      },
+      "homepage": "https://github.com/Continuum-AI-Corp/OrcaReplay#readme"
+    },
+    {
+      "path": "devtools/pulumi.json",
+      "registry": "npm",
+      "pkg": "@pulumi/mcp-server",
+      "version": "0.2.0",
+      "url": "https://registry.npmjs.org/%40pulumi%2Fmcp-server/0.2.0",
+      "status": 200,
+      "license": null,
+      "repository": null,
+      "homepage": "https://www.pulumi.com/docs/iac/using-pulumi/mcp-server/"
+    },
+    {
+      "path": "devtools/railway.json",
+      "registry": "npm",
+      "pkg": "@railway/mcp-server",
+      "version": "0.1.12",
+      "url": "https://registry.npmjs.org/%40railway%2Fmcp-server/0.1.12",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/railwayapp/railway-mcp-server.git",
+        "type": "git"
+      },
+      "homepage": "https://github.com/railwayapp/railway-mcp-server#readme"
+    },
+    {
+      "path": "devtools/sentry-local.json",
+      "registry": "npm",
+      "pkg": "@sentry/mcp-server",
+      "version": "0.49.0",
+      "url": "https://registry.npmjs.org/%40sentry%2Fmcp-server/0.49.0",
+      "status": 200,
+      "license": "FSL-1.1-ALv2",
+      "repository": {
+        "url": "git+https://github.com/getsentry/toolkit.git",
+        "type": "git"
+      },
+      "homepage": "https://github.com/getsentry/toolkit"
+    },
+    {
+      "path": "devtools/shipvet.json",
+      "registry": "npm",
+      "pkg": "shipvet",
+      "version": "1.3.1",
+      "url": "https://registry.npmjs.org/shipvet/1.3.1",
+      "status": 200,
+      "license": "SEE LICENSE IN LICENSE",
+      "repository": {
+        "url": "git+https://github.com/bradley0710/shipvet.git",
+        "type": "git"
+      },
+      "homepage": "https://github.com/bradley0710/shipvet#readme"
+    },
+    {
+      "path": "devtools/straitly.json",
+      "registry": "npm",
+      "pkg": "straitly-mcp",
+      "version": "0.2.0",
+      "url": "https://registry.npmjs.org/straitly-mcp/0.2.0",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/Straitly-ai/straitly-mcp.git",
+        "type": "git"
+      },
+      "homepage": "https://straitly.ai"
+    },
+    {
+      "path": "devtools/testingbot.json",
+      "registry": "npm",
+      "pkg": "@testingbot/mcp-server",
+      "version": "1.4.4",
+      "url": "https://registry.npmjs.org/%40testingbot%2Fmcp-server/1.4.4",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/testingbot/mcp-server.git",
+        "type": "git"
+      },
+      "homepage": "https://github.com/testingbot/mcp-server#readme"
+    },
+    {
+      "path": "devtools/testsprite.json",
+      "registry": "npm",
+      "pkg": "@testsprite/testsprite-mcp",
+      "version": "0.0.48",
+      "url": "https://registry.npmjs.org/%40testsprite%2Ftestsprite-mcp/0.0.48",
+      "status": 200,
+      "license": "BUSL-1.1",
+      "repository": null,
+      "homepage": null
+    },
+    {
+      "path": "devtools/trace-mcp.json",
+      "registry": "npm",
+      "pkg": "trace-mcp",
+      "version": "3.42.11",
+      "url": "https://registry.npmjs.org/trace-mcp/3.42.11",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/nikolai-vysotskyi/trace-mcp.git",
+        "type": "git"
+      },
+      "homepage": "https://trace-mcp.com"
+    },
+    {
+      "path": "devtools/zai-mcp-server.json",
+      "registry": "npm",
+      "pkg": "@z_ai/mcp-server",
+      "version": "0.1.6",
+      "url": "https://registry.npmjs.org/%40z_ai%2Fmcp-server/0.1.6",
+      "status": 200,
+      "license": "Apache-2.0",
+      "repository": null,
+      "homepage": "https://docs.z.ai/"
+    },
+    {
+      "path": "filesystem/filesystem-access.json",
+      "registry": "npm",
+      "pkg": "@modelcontextprotocol/server-filesystem",
+      "version": "2.2.0",
+      "url": "https://registry.npmjs.org/%40modelcontextprotocol%2Fserver-filesystem/2.2.0",
+      "status": 200,
+      "license": "SEE LICENSE IN LICENSE",
+      "repository": {
+        "url": "git+https://github.com/modelcontextprotocol/servers.git",
+        "type": "git"
+      },
+      "homepage": "https://modelcontextprotocol.io"
+    },
+    {
+      "path": "geospatial/catastro-gps.json",
+      "registry": "npm",
+      "pkg": "catastro-gps-mcp",
+      "version": "2.2.2",
+      "url": "https://registry.npmjs.org/catastro-gps-mcp/2.2.2",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/TheHiddenPandaDev/catastro_gps_mcp.git",
+        "type": "git"
+      },
+      "homepage": "https://www.catastrogps.es/developers"
+    },
+    {
+      "path": "integration/alpaca-trading.json",
+      "registry": "pypi",
+      "pkg": "alpaca-mcp-server",
+      "version": "2.4.1",
+      "url": "https://pypi.org/pypi/alpaca-mcp-server/2.4.1/json",
+      "status": 200,
+      "license": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "project_urls": {
+        "Bug Tracker": "https://github.com/alpacahq/alpaca-mcp-server/issues",
+        "Documentation": "https://github.com/alpacahq/alpaca-mcp-server#readme",
+        "Homepage": "https://alpaca.markets/",
+        "Repository": "https://github.com/alpacahq/alpaca-mcp-server"
+      }
+    },
+    {
+      "path": "integration/github-integration.json",
+      "registry": "npm",
+      "pkg": "@modelcontextprotocol/server-github",
+      "version": "2025.4.8",
+      "url": "https://registry.npmjs.org/%40modelcontextprotocol%2Fserver-github/2025.4.8",
+      "status": 200,
+      "license": "MIT",
+      "repository": null,
+      "homepage": "https://modelcontextprotocol.io"
+    },
+    {
+      "path": "integration/livetennisapi.json",
+      "registry": "npm",
+      "pkg": "livetennisapi-mcp",
+      "version": "1.6.5",
+      "url": "https://registry.npmjs.org/livetennisapi-mcp/1.6.5",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/livetennisapi/livetennisapi-mcp.git",
+        "type": "git"
+      },
+      "homepage": "https://livetennisapi.com"
+    },
+    {
+      "path": "integration/memex-mcp.json",
+      "registry": "npm",
+      "pkg": "stifler-memex-mcp",
+      "version": "1.0.3",
+      "url": "https://registry.npmjs.org/stifler-memex-mcp/1.0.3",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/STiFLeR7/memex.git",
+        "type": "git"
+      },
+      "homepage": "https://memex.stifler.in"
+    },
+    {
+      "path": "integration/memory-integration.json",
+      "registry": "npm",
+      "pkg": "@modelcontextprotocol/server-memory",
+      "version": "2.1.0",
+      "url": "https://registry.npmjs.org/%40modelcontextprotocol%2Fserver-memory/2.1.0",
+      "status": 200,
+      "license": "SEE LICENSE IN LICENSE",
+      "repository": {
+        "url": "git+https://github.com/modelcontextprotocol/servers.git",
+        "type": "git"
+      },
+      "homepage": "https://modelcontextprotocol.io"
+    },
+    {
+      "path": "integration/n8n-mcp.json",
+      "registry": "npm",
+      "pkg": "n8n-mcp",
+      "version": "2.101.4",
+      "url": "https://registry.npmjs.org/n8n-mcp/2.101.4",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/czlonkowski/n8n-mcp.git",
+        "type": "git"
+      },
+      "homepage": "https://github.com/czlonkowski/n8n-mcp#readme"
+    },
+    {
+      "path": "marketing/curviate.json",
+      "registry": "npm",
+      "pkg": "@curviate/mcp",
+      "version": "0.2.0",
+      "url": "https://registry.npmjs.org/%40curviate%2Fmcp/0.2.0",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/Curviate/curviate-mcp.git",
+        "type": "git"
+      },
+      "homepage": "https://docs.curviate.com"
+    },
+    {
+      "path": "productivity/google-workspace.json",
+      "registry": "pypi",
+      "pkg": "workspace-mcp",
+      "version": "2.3.0",
+      "url": "https://pypi.org/pypi/workspace-mcp/2.3.0/json",
+      "status": 200,
+      "license": "MIT",
+      "license_classifiers": [],
+      "project_urls": {
+        "Changelog": "https://github.com/taylorwilsdon/google_workspace_mcp/releases",
+        "Documentation": "https://github.com/taylorwilsdon/google_workspace_mcp#readme",
+        "Homepage": "https://workspacemcp.com",
+        "Issues": "https://github.com/taylorwilsdon/google_workspace_mcp/issues",
+        "Repository": "https://github.com/taylorwilsdon/google_workspace_mcp"
+      }
+    },
+    {
+      "path": "productivity/humanpen.json",
+      "registry": "npm",
+      "pkg": "humanpen-mcp",
+      "version": "1.4.4",
+      "url": "https://registry.npmjs.org/humanpen-mcp/1.4.4",
+      "status": 200,
+      "license": "Apache-2.0",
+      "repository": {
+        "url": "git+https://github.com/humanpen/humanpen-mcp.git",
+        "type": "git"
+      },
+      "homepage": "https://humanpen.net"
+    },
+    {
+      "path": "productivity/local-mcp.json",
+      "registry": "npm",
+      "pkg": "local-mcp",
+      "version": "3.0.440",
+      "url": "https://registry.npmjs.org/local-mcp/3.0.440",
+      "status": 200,
+      "license": "UNLICENSED",
+      "repository": {
+        "url": "git+https://github.com/colibird-ai/local-mcp-releases.git",
+        "type": "git"
+      },
+      "homepage": "https://local-mcp.com"
+    },
+    {
+      "path": "productivity/monday.json",
+      "registry": "npm",
+      "pkg": "@mondaydotcomorg/monday-api-mcp",
+      "version": "3.3.1",
+      "url": "https://registry.npmjs.org/%40mondaydotcomorg%2Fmonday-api-mcp/3.3.1",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/mondaycom/mcp.git#master",
+        "type": "git"
+      },
+      "homepage": "https://github.com/mondaycom/mcp/tree/master#readme"
+    },
+    {
+      "path": "productivity/notion.json",
+      "registry": "npm",
+      "pkg": "@notionhq/notion-mcp-server",
+      "version": "2.6.1",
+      "url": "https://registry.npmjs.org/%40notionhq%2Fnotion-mcp-server/2.6.1",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+ssh://git@github.com/makenotion/notion-mcp-server.git",
+        "type": "git"
+      },
+      "homepage": "https://github.com/makenotion/notion-mcp-server#readme"
+    },
+    {
+      "path": "productivity/reasonbook.json",
+      "registry": "npm",
+      "pkg": "@aquex/reasonbook",
+      "version": "4.12.0",
+      "url": "https://registry.npmjs.org/%40aquex%2Freasonbook/4.12.0",
+      "status": 200,
+      "license": "Apache-2.0",
+      "repository": {
+        "url": "git+https://github.com/kneelinghorse/reasonbook.git",
+        "type": "git"
+      },
+      "homepage": "https://github.com/kneelinghorse/reasonbook#readme"
+    },
+    {
+      "path": "productivity/smstunnel.json",
+      "registry": "npm",
+      "pkg": "@narcisbodea/smstunnel-mcp",
+      "version": "1.1.0",
+      "url": "https://registry.npmjs.org/%40narcisbodea%2Fsmstunnel-mcp/1.1.0",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/narcisbodea/smstunnel-mcp.git",
+        "type": "git"
+      },
+      "homepage": "https://github.com/narcisbodea/smstunnel-mcp#readme"
+    },
+    {
+      "path": "research/arxiv-mcp-server.json",
+      "registry": "pypi",
+      "pkg": "arxiv-mcp-server",
+      "version": "0.8.2",
+      "url": "https://pypi.org/pypi/arxiv-mcp-server/0.8.2/json",
+      "status": 200,
+      "license": "Apache-2.0",
+      "license_classifiers": [],
+      "project_urls": {
+        "Documentation": "https://github.com/blazickjp/arxiv-mcp-server#readme",
+        "Issues": "https://github.com/blazickjp/arxiv-mcp-server/issues",
+        "Repository": "https://github.com/blazickjp/arxiv-mcp-server"
+      }
+    },
+    {
+      "path": "web/searxng.json",
+      "registry": "npm",
+      "pkg": "mcp-searxng",
+      "version": "2.10.0",
+      "url": "https://registry.npmjs.org/mcp-searxng/2.10.0",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/ihor-sokoliuk/mcp-searxng.git",
+        "type": "git"
+      },
+      "homepage": "https://github.com/ihor-sokoliuk/mcp-searxng"
+    },
+    {
+      "path": "web/web-fetch.json",
+      "registry": "pypi",
+      "pkg": "mcp-server-fetch",
+      "version": "2026.11.4",
+      "url": "https://pypi.org/pypi/mcp-server-fetch/2026.11.4/json",
+      "status": 200,
+      "license": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "project_urls": {
+        "Issues": "https://github.com/modelcontextprotocol/servers/issues",
+        "Repository": "https://github.com/modelcontextprotocol/servers/tree/main/src/fetch"
+      }
+    },
+    {
+      "path": "web-data/apify.json",
+      "registry": "npm",
+      "pkg": "@apify/actors-mcp-server",
+      "version": "0.21.4",
+      "url": "https://registry.npmjs.org/%40apify%2Factors-mcp-server/0.21.4",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "https://github.com/apify/apify-mcp-server.git",
+        "type": "git"
+      },
+      "homepage": "https://mcp.apify.com"
+    },
+    {
+      "path": "web-data/browseract.json",
+      "registry": "npm",
+      "pkg": "browseract-mcp",
+      "version": "0.0.1",
+      "url": "https://registry.npmjs.org/browseract-mcp/0.0.1",
+      "status": 200,
+      "license": "MIT",
+      "repository": null,
+      "homepage": null
+    },
+    {
+      "path": "web-data/hikerapi.json",
+      "registry": "npm",
+      "pkg": "hikerapi-mcp",
+      "version": "1.1.2",
+      "url": "https://registry.npmjs.org/hikerapi-mcp/1.1.2",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/subzeroid/hikerapi-mcp.git",
+        "type": "git"
+      },
+      "homepage": "https://hikerapi.com"
+    },
+    {
+      "path": "web-data/lamatok.json",
+      "registry": "npm",
+      "pkg": "lamatok-mcp",
+      "version": "1.1.2",
+      "url": "https://registry.npmjs.org/lamatok-mcp/1.1.2",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/subzeroid/lamatok-mcp.git",
+        "type": "git"
+      },
+      "homepage": "https://lamatok.com"
+    },
+    {
+      "path": "web-data/scavio.json",
+      "registry": "npm",
+      "pkg": "@scavio/mcp-server",
+      "version": "0.36.0",
+      "url": "https://registry.npmjs.org/%40scavio%2Fmcp-server/0.36.0",
+      "status": 200,
+      "license": "MIT",
+      "repository": {
+        "url": "git+https://github.com/scavio-ai/scavio-mcp.git",
+        "type": "git"
+      },
+      "homepage": "https://scavio.dev"
+    }
+  ]
+}

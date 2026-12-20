@@ -1,0 +1,206 @@
+{
+  "files": [
+    {
+      "path": "flowctl.py",
+      "sha256": "1444f28092da5f7df6b523e055d515220f786faaec7c53156f0a0567e5b33ee5"
+    },
+    {
+      "path": "flowctl_tracker/__init__.py",
+      "sha256": "dc6edfae18b235d6d8573d0b1074a499c9d8bf5335352c1bbd3156efeda65149"
+    },
+    {
+      "path": "flowctl_tracker/attach/__init__.py",
+      "sha256": "3d056a08841e695a7412dc158f6bbcba87cf65eb500e0bbaf26d54bc13f881d4"
+    },
+    {
+      "path": "flowctl_tracker/attach/providers.py",
+      "sha256": "d8c6c7447b34e381e5b11c170e12e95df3029119c0956e3b9ec9a50057efd24e"
+    },
+    {
+      "path": "flowctl_tracker/classify.py",
+      "sha256": "0935f8c69e147f23ff6be72055132db283a5ae5b3cd22217c0da44a6191acdfd"
+    },
+    {
+      "path": "flowctl_tracker/config_io.py",
+      "sha256": "8c093867b4923fad07bebcb297c2aa3b9077679b15979a138533e804dc509089"
+    },
+    {
+      "path": "flowctl_tracker/config_lock.py",
+      "sha256": "72c96805c9a82f0718e056a58b01c138c4597d09e927feac35ebe885e4f95d5a"
+    },
+    {
+      "path": "flowctl_tracker/credentials.py",
+      "sha256": "1f05ea143e5c20dc2d3d865005b3692392c2455a23be1df9f414d6fe9e6e35e6"
+    },
+    {
+      "path": "flowctl_tracker/envelope.py",
+      "sha256": "e90f3632eb9d6c596e7f53fae21c2df92d124d4a25235668a44df0c53230df16"
+    },
+    {
+      "path": "flowctl_tracker/executor.py",
+      "sha256": "e06659f89b15f9b6fc0ee0f70e19c59b9fee2d59744397af7c2deaede69b080a"
+    },
+    {
+      "path": "flowctl_tracker/facade/__init__.py",
+      "sha256": "2cf37ac38eb5f82f304f249ea6b5d302642e8d3a1dade4a91bf40e41aed4f0af"
+    },
+    {
+      "path": "flowctl_tracker/facade/chart_projection.py",
+      "sha256": "68210f02dd4ef8d8e599eba6a50fce0d525b40bc01b115e09ccb4a06349946c7"
+    },
+    {
+      "path": "flowctl_tracker/facade/helpers.py",
+      "sha256": "e7b79f12b4bd1821532f2b302e022eec850e3955d2b8b3453a5f733e363c4861"
+    },
+    {
+      "path": "flowctl_tracker/facade/ops.py",
+      "sha256": "75dac8472fe6df6f95baaf2d9087d0ceb9633e4c56d72e6795de287db1b5ef31"
+    },
+    {
+      "path": "flowctl_tracker/facade/preparation.py",
+      "sha256": "15c4dbff7ba2327a6cb3a1c1e8f6ed6e9445e710a282d57cba06fc4b68c270ce"
+    },
+    {
+      "path": "flowctl_tracker/facade/projections.py",
+      "sha256": "8e45d7c8f397f7d4695c3c3712bfcf8ff2602c6be46d61b8d2cf66e83df442d2"
+    },
+    {
+      "path": "flowctl_tracker/facade/steps.py",
+      "sha256": "ae2df048ff3f73e1a5bb49e91556d070e2913cb5a222e4958296437d2943286b"
+    },
+    {
+      "path": "flowctl_tracker/idea.py",
+      "sha256": "ea6b873ba5d48bd835140d1b794fdd5daeba3df570063b8a7ba6a2e7affe7488"
+    },
+    {
+      "path": "flowctl_tracker/lifecycle/__init__.py",
+      "sha256": "d176ed5fdd8b8e072eef3dc9e5a4dff472a1c7e661ae7edd16daf6c443386166"
+    },
+    {
+      "path": "flowctl_tracker/lifecycle/helpers.py",
+      "sha256": "3877637aadaf20eb49bad0c344bfbfe26f9e12a45b07e61e24e9c3d2dcd8fa91"
+    },
+    {
+      "path": "flowctl_tracker/lifecycle/linkstate.py",
+      "sha256": "f0a1b970dfb6dc0960172b78b909f481aefe3f10b73a6d2c82d9c44ea198e318"
+    },
+    {
+      "path": "flowctl_tracker/lifecycle/providers.py",
+      "sha256": "8cb70a8d0ba6bc9a828be7a4bb9565cea50d672dc0ac45ce81df6a1443737a04"
+    },
+    {
+      "path": "flowctl_tracker/lifecycle/verbs.py",
+      "sha256": "cfa8ad47fda56a2b5324cfeb9a3efb3455602087e8ff5163f6abd9731528574c"
+    },
+    {
+      "path": "flowctl_tracker/providers/__init__.py",
+      "sha256": "21e547a2f0bee33048c7e89f9f5fb0e43a01d18c303ccd01d551fe86298ebadb"
+    },
+    {
+      "path": "flowctl_tracker/providers/github.py",
+      "sha256": "e4882c0625c59d89b216e25468c52897ec9ab38827dc29e6d84c293c406507f7"
+    },
+    {
+      "path": "flowctl_tracker/providers/gitlab.py",
+      "sha256": "f1f31643ed194ceac20aed7c477e5062f3282781e91299d86621b5e2f40cd5d7"
+    },
+    {
+      "path": "flowctl_tracker/providers/jira.py",
+      "sha256": "ae0adeca2c0817ca616d4cb1ceffcba2bc597c484d9c05c4c5502e2641747b95"
+    },
+    {
+      "path": "flowctl_tracker/providers/jira_markup.py",
+      "sha256": "bd5ec2b95216b5b4c7f6040a0306974af1f340f2ecaae46724d2b18f091ff1d3"
+    },
+    {
+      "path": "flowctl_tracker/providers/linear.py",
+      "sha256": "dc56557dcf68cdec48612e39d275445979891e4e2708fcfc9f2a13fa226a8cfc"
+    },
+    {
+      "path": "flowctl_tracker/question_claim.py",
+      "sha256": "a49115a4fff46b68f18f4da41ef642d28dd87c2dfefe7e414248acbcb4580d79"
+    },
+    {
+      "path": "flowctl_tracker/relate/__init__.py",
+      "sha256": "5bdab38e5e1ff623303b65d63672f4d8c78c02f292b43d51c577b0f0efdca677"
+    },
+    {
+      "path": "flowctl_tracker/relate/ledger.py",
+      "sha256": "0c29aa39e7655a6dd186c965eff2300c1fd79624a983a2e10d2b6667f3859072"
+    },
+    {
+      "path": "flowctl_tracker/relate/listing.py",
+      "sha256": "0e30261bcb2dd4b094b7dcfd5ad9a2b73df1e10a9527862a9b17f9f1b7cc9928"
+    },
+    {
+      "path": "flowctl_tracker/relate/many.py",
+      "sha256": "024614abf271c3f5d1ef0e9aced03d86bd4d657926a4fbd0306373b20e2d3319"
+    },
+    {
+      "path": "flowctl_tracker/relate/providers.py",
+      "sha256": "195ab3247d63893fd00436e91b9bc02ea5279e88805b0865718a22d3547d6484"
+    },
+    {
+      "path": "flowctl_tracker/resolve_verb.py",
+      "sha256": "f6d34a23e650bf864e2d8306ea1e495ce6dce143548dec0b4888972e75fdd522"
+    },
+    {
+      "path": "flowctl_tracker/resolved_cache.py",
+      "sha256": "26663ebfa062227f9d6ac22df520b3bd191aedd9b6ac09ba01e3f92762053bfe"
+    },
+    {
+      "path": "flowctl_tracker/states.py",
+      "sha256": "133ccf527af6918cadb392592c252c1db544354701668030e54ad4737cbe5515"
+    },
+    {
+      "path": "flowctl_tracker/status/__init__.py",
+      "sha256": "a074ed529e1e8d6c1990f0b85477189ff60afe423c1255982dd208f53c61801c"
+    },
+    {
+      "path": "flowctl_tracker/status/policy.py",
+      "sha256": "6b0eccda83bd90194eba2ce34979dc8e9b194e7c1ec19cebc0d3479947a2f612"
+    },
+    {
+      "path": "flowctl_tracker/status/providers.py",
+      "sha256": "25231693d43580e7bb436fe9bb66f0160c1329bfc0d11c6ac42fd82d4532ad5f"
+    },
+    {
+      "path": "flowctl_tracker/status/verb.py",
+      "sha256": "b5774047afcb8e3681630b27a0b8d909db5a90d23e05594a3373b73a8a872e7f"
+    },
+    {
+      "path": "flowctl_tracker/subjects.py",
+      "sha256": "3ea0accaa346d05e3a371078291195d5482c1dbe0e4f65f68e981f747906a84d"
+    },
+    {
+      "path": "flowctl_tracker/syncbody/__init__.py",
+      "sha256": "63865ddf245a38866e0e996a73389ebb756f8df22719e4232c60584401a2f430"
+    },
+    {
+      "path": "flowctl_tracker/types.py",
+      "sha256": "b9851521249bd87de59686f20c61e3f598e7d26bf72e622222ad7bc313a247c7"
+    },
+    {
+      "path": "flowctl_tracker/wire/__init__.py",
+      "sha256": "374f6b8cd5e1731a3dd505bea002b5fd9eeeaae921a6a2c469b7763e7feef51d"
+    },
+    {
+      "path": "flowctl_tracker/wire/github.py",
+      "sha256": "43d134e1a45006cc491644756ae410050592286f00748590af3fe8d29afe1d5e"
+    },
+    {
+      "path": "flowctl_tracker/wire/gitlab.py",
+      "sha256": "61412087d87e34f52ad46a9906ca4377281f08e42df56f84c1b31868df7bcb23"
+    },
+    {
+      "path": "flowctl_tracker/wire/jira.py",
+      "sha256": "9747c0483281b232f6e11fcdb491d38baf5aef3d89b331a9f01e9fb61f8cc034"
+    },
+    {
+      "path": "flowctl_tracker/wire/linear.py",
+      "sha256": "1b3b5de4a845dd1d40c7a5d73de9915b8a2689a45f12178c455a0307af3bd1bc"
+    }
+  ],
+  "generated_by": "scripts/gen_tracker_manifest.py",
+  "package": "flowctl_tracker"
+}

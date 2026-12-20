@@ -1,0 +1,232 @@
+# Manual Testing Guide
+
+Use this checklist to validate AgentSys commands in a real repo.
+
+---
+
+## Prerequisites
+
+- Claude Code CLI installed
+- Git installed and configured
+- Node.js 18+
+- GitHub CLI (`gh`) installed and authenticated (required for /foreman and GitHub-backed workflows)
+- A test project (or create one)
+
+---
+
+## Installation
+
+Follow [INSTALLATION.md](./INSTALLATION.md). For local testing:
+
+```bash
+# Clone this repository
+git clone https://github.com/agent-sh/agentsys.git
+cd agentsys
+
+# Install into Claude Code
+claude plugin add npm:@avifen/agentsys
+# or
+./scripts/install/claude.sh
+```
+
+---
+
+## Test 1: Infrastructure Verification
+
+### Platform Detection
+
+```bash
+npm run detect
+```
+
+**Expected fields**:
+- `ci`, `deployment`, `projectType`, `packageManager`
+- `branchStrategy`, `mainBranch`
+- `hasPlanFile`, `hasTechDebtFile`
+- `timestamp`
+
+**Validation**:
+- Detects your project type correctly
+- Detects CI platform if you have `.github/workflows`, `.gitlab-ci.yml`, etc.
+- Detects deployment if you have `vercel.json`, `railway.json`, etc.
+
+### Tool Verification
+
+```bash
+npm run verify
+```
+
+**Validation**:
+- Shows `available: true` for tools you have installed
+- Includes version strings
+- Shows `available: false` for missing tools
+
+---
+
+## Test 2: Pattern Libraries (Optional)
+
+### Slop Patterns
+
+```bash
+cat > test-slop.js << 'EOF'
+function test() {
+  console.log("Debug message");
+  // TODO: Fix this later
+  const API_KEY = "secret123";
+}
+EOF
+
+git add test-slop.js
+git grep -n "console\.log"
+git grep -n "TODO"
+```
+
+### Review Patterns
+
+```bash
+node -e "
+const patterns = require('./lib/patterns/review-patterns.js');
+console.log('Frameworks:', patterns.getAvailableFrameworks());
+console.log('React patterns:', Object.keys(patterns.getPatternsForFramework('react')));
+"
+```
+
+---
+
+## Test 3: Commands in Claude Code
+
+### Setup Test Project
+
+```bash
+mkdir ~/test-project
+cd ~/test-project
+git init
+git checkout -b feature/test-command
+
+cat > app.js << 'EOF'
+function app() {
+  console.log("Starting app");
+  // TODO: Add error handling
+  return true;
+}
+EOF
+
+git add app.js
+git commit -m "Add test file"
+```
+
+### Test `/deslop`
+
+```text
+/deslop
+```
+
+**Expected**:
+- Detects project type
+- Reports slop issues
+- Does not modify files in report mode
+
+```text
+/deslop apply .
+```
+
+**Expected**:
+- Removes console.log statements
+- Removes old TODOs
+- Runs the project tests and reverts the edited files if they fail
+
+### Test `/agnix`
+
+```text
+/agnix
+```
+
+**Expected**:
+- Finds the agent configs in the project
+- Reports issues with file:line references and severity
+
+### Test `/foreman`
+
+```text
+/foreman status
+```
+
+**Expected**:
+- Prints counts by label, claims and capacity from one `gh` call
+- Changes nothing on GitHub
+
+---
+
+## Troubleshooting
+
+### "GitHub CLI not found"
+
+```bash
+brew install gh  # macOS
+winget install GitHub.cli  # Windows
+
+gh auth login
+gh auth status
+```
+
+### "Module not found"
+
+```bash
+cd /path/to/agentsys
+npm run detect
+```
+
+### Commands not showing in Claude Code
+
+1. Reinstall the plugin
+2. Restart Claude Code
+3. Check Claude Code logs at `~/.claude/logs/`
+
+---
+
+## Validation Checklist
+
+- [ ] Platform detection works on your project
+- [ ] Tool verification shows correct tools
+- [ ] `/deslop` finds and fixes slop
+- [ ] `/agnix` reports agent config issues
+- [ ] `/foreman status` reads the queue without changing it
+
+---
+
+## Performance Notes
+
+Command runtime varies based on:
+- Repository size and complexity
+- Network conditions
+- Number of files to analyze
+
+**Expected behavior:**
+- `/deslop`: Fast codebase scan
+- `/agnix`: Fast config lint
+
+---
+
+## Reporting Issues
+
+If you find bugs during manual testing:
+
+1. Collect:
+   - Command used
+   - Expected behavior
+   - Actual behavior
+   - Error messages
+   - Project type
+   - OS and versions
+
+2. Report on GitHub:
+
+```bash
+gh issue create --repo agent-sh/agentsys \
+  --title "Bug: Command X failed" \
+  --body "Detailed description with steps to reproduce"
+```
+
+---
+
+Happy testing.

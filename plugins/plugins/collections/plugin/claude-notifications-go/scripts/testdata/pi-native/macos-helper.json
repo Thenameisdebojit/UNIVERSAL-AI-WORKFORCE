@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "source_sha": "99718b82706b3deb12fee259c066282731ecfcf1",
+  "source_tree": "fe6138ec1fb9249318e89d42e3369eb077c916d7",
+  "run_id": 47193950924,
+  "run_attempt": 1,
+  "artifact_id": 15778838080,
+  "archive_sha256": "157605982074ddd68223646dc4656588b8791ec4d44200e9ded55067d8bcacd8",
+  "executable_sha256": "3975ac4088af7f5ea55042a8d3e6a5b05be6a7db8800805c6e18832a34ea0f34",
+  "attestation_sha256": "410a0fed688c6d99ae1aef6532bb0acc3cdb935c7cef4e2803f08e497c2292b9",
+  "custody_sha256": "68fcd6bb64924dbaaf935093d5b19a37f00ddfe7f4c19429a22325de46ca7351",
+  "signing_run_sha256": "b96b4054ddebdf093831a49b36dfb119c419a25a6e57014bf481bbd8b08ab0b5",
+  "signing_artifacts_sha256": "f8cff3042d91c39487e21aa5e5a0966d3227d16a96a793227b531e90526ed5fa"
+}

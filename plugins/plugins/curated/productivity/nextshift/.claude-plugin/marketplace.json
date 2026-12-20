@@ -1,0 +1,17 @@
+{
+  "name": "unthinkable-labs",
+  "description": "Claude Code plugins from Unthinkable Labs, built while running an AI-operated company.",
+  "owner": {
+    "name": "Unthinkable (Florian Gresak)",
+    "url": "https://unthinkable-epq.pages.dev"
+  },
+  "plugins": [
+    {
+      "name": "nextshift",
+      "source": "./",
+      "description": "Resume exactly where the last session stopped: state file, resume briefing at session start, checkpoints before limits, compaction and exit.",
+      "category": "productivity",
+      "tags": ["handoff", "resume", "session-state", "long-running"]
+    }
+  ]
+}

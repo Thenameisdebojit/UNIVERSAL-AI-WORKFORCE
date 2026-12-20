@@ -1,0 +1,230 @@
+{
+  "commit": "8ffbc163eeb083e6121ca3eb9c296c9cef905b0a",
+  "tree": "4bf7d87103b90be6b206973ae73bbb0006d7aa11",
+  "files": [
+    {
+      "path": "academic-cv-builder/SKILL.md",
+      "sha": "6fcabded57806299cf43292ccb2a358b1b951487",
+      "size": 9796,
+      "mode": "100644"
+    },
+    {
+      "path": "career-changer-translator/SKILL.md",
+      "sha": "4c050ca5cf44892e7075c33a010934799ea37ff3",
+      "size": 10638,
+      "mode": "100644"
+    },
+    {
+      "path": "cover-letter-generator/SKILL.md",
+      "sha": "c9041b7520d4e60fbf0e48ccd7681d09da82039d",
+      "size": 9291,
+      "mode": "100644"
+    },
+    {
+      "path": "creative-portfolio-resume/SKILL.md",
+      "sha": "7b95cc5f627acc345116b412ff474dad90480720",
+      "size": 8063,
+      "mode": "100644"
+    },
+    {
+      "path": "executive-resume-writer/SKILL.md",
+      "sha": "a256ae2902ae697611ad761b6c6fa50bc8c300dc",
+      "size": 9359,
+      "mode": "100644"
+    },
+    {
+      "path": "healthcare-job-search/SKILL.md",
+      "sha": "901f0e723027f3f117f5f64131706d10f4b341a8",
+      "size": 2805,
+      "mode": "100644"
+    },
+    {
+      "path": "interview-prep-generator/SKILL.md",
+      "sha": "60cc446ad6debbd91123f085840f68d3d7470668",
+      "size": 12192,
+      "mode": "100644"
+    },
+    {
+      "path": "job-application-assistant/source.json",
+      "sha": "c08c9dc97030433c127b1ad35fb945058f72bd73",
+      "size": 190,
+      "mode": "100644"
+    },
+    {
+      "path": "job-description-analyzer/SKILL.md",
+      "sha": "76e1a51d299f53d9a4a29494d1bd6399124e31ae",
+      "size": 14538,
+      "mode": "100644"
+    },
+    {
+      "path": "linkedin-profile-optimizer/SKILL.md",
+      "sha": "709f87cc965d8d72a7b65b87879653bb43504ab4",
+      "size": 10284,
+      "mode": "100644"
+    },
+    {
+      "path": "offer-comparison-analyzer/SKILL.md",
+      "sha": "76201cda2510296d3ea8583f2ca95722ef0091b9",
+      "size": 9687,
+      "mode": "100644"
+    },
+    {
+      "path": "portfolio-case-study-writer/SKILL.md",
+      "sha": "dcd114905269cd2c61aee24f0b5894f1ab82c497",
+      "size": 9146,
+      "mode": "100644"
+    },
+    {
+      "path": "reference-list-builder/SKILL.md",
+      "sha": "9ec730d058d28d23cd214094e3d2a75586485023",
+      "size": 8494,
+      "mode": "100644"
+    },
+    {
+      "path": "resume-ats-optimizer/SKILL.md",
+      "sha": "7f6fe9379801eef72ebad1c9955128a0ccb30e2c",
+      "size": 9301,
+      "mode": "100644"
+    },
+    {
+      "path": "resume-bullet-writer/SKILL.md",
+      "sha": "d99cf7a7857a2e12e51434f71724cd8c057d7379",
+      "size": 14494,
+      "mode": "100644"
+    },
+    {
+      "path": "resume-formatter/SKILL.md",
+      "sha": "fb859ae1d1c239a7a1e0f44c564c1d30a13e059f",
+      "size": 8636,
+      "mode": "100644"
+    },
+    {
+      "path": "resume-quantifier/SKILL.md",
+      "sha": "c74be6491712b648fd64594e25336a6667d3cfc7",
+      "size": 8587,
+      "mode": "100644"
+    },
+    {
+      "path": "resume-section-builder/SKILL.md",
+      "sha": "db3da8a28d1f7cabc810b443e96a3c6a5baf908f",
+      "size": 9661,
+      "mode": "100644"
+    },
+    {
+      "path": "resume-tailor/SKILL.md",
+      "sha": "8143642d07e4f5bb42e745aca6f422137db769ef",
+      "size": 9479,
+      "mode": "100644"
+    },
+    {
+      "path": "resume-version-manager/SKILL.md",
+      "sha": "edde128d35d26e522cbdefef3680947965c4fec8",
+      "size": 8576,
+      "mode": "100644"
+    },
+    {
+      "path": "salary-negotiation-prep/SKILL.md",
+      "sha": "8f852d9182af90b0ac2b9106426eafcce4d388b3",
+      "size": 10867,
+      "mode": "100644"
+    },
+    {
+      "path": "tech-resume-optimizer/SKILL.md",
+      "sha": "2bfdb8a853ac241e53b15562b656d19088ed9192",
+      "size": 10695,
+      "mode": "100644"
+    },
+    {
+      "path": "workorai/LICENSE.txt",
+      "sha": "634708a2ef8873032ca8293d68377c59f8b670ee",
+      "size": 1039,
+      "mode": "100644"
+    },
+    {
+      "path": "workorai/SKILL.md",
+      "sha": "e9b73258fe443d54b2ae05192015696651902a47",
+      "size": 9736,
+      "mode": "100644"
+    },
+    {
+      "path": "workorai/references/auth-flow.md",
+      "sha": "6da44cc738e7f9afe0f544fd8ec7949e15770252",
+      "size": 10490,
+      "mode": "100644"
+    },
+    {
+      "path": "workorai/references/candidate-catalog.md",
+      "sha": "0224ab58ecb80f0e92f46829bd18ed39ad9a6521",
+      "size": 12697,
+      "mode": "100644"
+    },
+    {
+      "path": "workorai/references/candidate-recipes.md",
+      "sha": "58c4e8b4dacf0f97bd823bcf6e50fb8d301cf9f2",
+      "size": 6779,
+      "mode": "100644"
+    },
+    {
+      "path": "workorai/references/candidate-troubleshooting.md",
+      "sha": "5bde0ed53fd42e5cbf3975db4c7d712f6fb8a9dd",
+      "size": 6521,
+      "mode": "100644"
+    },
+    {
+      "path": "workorai/references/employer-catalog.md",
+      "sha": "c27ffe6c17437303ec1609c63318ac4df21a66df",
+      "size": 20045,
+      "mode": "100644"
+    },
+    {
+      "path": "workorai/references/employer-recipes.md",
+      "sha": "12873ab56ec7ba999e795ae871a59edc888969b9",
+      "size": 6249,
+      "mode": "100644"
+    },
+    {
+      "path": "workorai/references/employer-troubleshooting.md",
+      "sha": "0caacd167e2c665c9c99a447439ec48a1f323ec3",
+      "size": 6167,
+      "mode": "100644"
+    },
+    {
+      "path": "workorai/references/troubleshooting.md",
+      "sha": "c98af79bbc624e6e139ef27013a8f973ac619804",
+      "size": 5203,
+      "mode": "100644"
+    },
+    {
+      "path": "workorai/scripts/credential-store.mjs",
+      "sha": "ddaf8f791ab51b5238868ebc5dcfbed8f104b242",
+      "size": 22996,
+      "mode": "100755"
+    }
+  ],
+  "external": [
+    {
+      "repo": "mrahmadt/job-application-assistant",
+      "commit": "d137846ac01d2c3279c25a9a77cf2f4648c076b5",
+      "sourcePath": "LICENSE",
+      "path": "job-application-assistant/LICENSE",
+      "sha": "38c91cd7c2bbe767c01ee3521dc7eaf9dae66cd5",
+      "size": 1065,
+      "mode": "100644"
+    },
+    {
+      "repo": "mrahmadt/job-application-assistant",
+      "commit": "d137846ac01d2c3279c25a9a77cf2f4648c076b5",
+      "sourcePath": "job-application-assistant/SKILL.md",
+      "path": "job-application-assistant/SKILL.md",
+      "sha": "bcd052f2dd2d8ba98cdeb9c9a303d13ddaefcbaa",
+      "size": 7779,
+      "mode": "100644"
+    }
+  ],
+  "rootLicense": {
+    "path": "LICENSE",
+    "sha": "b92d7062bc207a15cf2fee3d04280fec730c8440",
+    "size": 1075,
+    "mode": "100644"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "catalogRepository": "https://github.com/davila7/claude-code-templates",
+  "commit": "130dba87f5223d117aff09704622a86429bb1f38",
+  "tree": "626241eb0fd47604fdde1d755271acbb710e6488",
+  "files": [
+    {
+      "path": "curviate-engage/SKILL.md",
+      "sha": "f7c49c2577456ca4ec3ff67955e58417d1dcaf37",
+      "size": 15244,
+      "mode": "100644"
+    },
+    {
+      "path": "curviate-inbox/SKILL.md",
+      "sha": "13ed3ec5ccd6661e7c48f92580a1668cb41ae2b1",
+      "size": 18135,
+      "mode": "100644"
+    },
+    {
+      "path": "curviate-jobs/SKILL.md",
+      "sha": "4582f5eb36e1a2a0baf511e8e0b84406800ffc3d",
+      "size": 10952,
+      "mode": "100644"
+    },
+    {
+      "path": "curviate-network/SKILL.md",
+      "sha": "38099dd12452825963e592818728decdf8ce8349",
+      "size": 10560,
+      "mode": "100644"
+    },
+    {
+      "path": "curviate-premium/SKILL.md",
+      "sha": "957a0e981196e451818f2ff3c8a4ff9e99c5cc99",
+      "size": 18640,
+      "mode": "100644"
+    },
+    {
+      "path": "curviate-profile/SKILL.md",
+      "sha": "3c280b6944f3a24e7f2117f2e330d9cb5b8d713b",
+      "size": 30509,
+      "mode": "100644"
+    },
+    {
+      "path": "curviate-quickstart/SKILL.md",
+      "sha": "aef2f0c7a6dd7ac97f7538ce5562fc11ad048932",
+      "size": 11450,
+      "mode": "100644"
+    },
+    {
+      "path": "curviate-search/SKILL.md",
+      "sha": "3457a07bd29aa81d2415c0942ff961882971ad68",
+      "size": 13454,
+      "mode": "100644"
+    },
+    {
+      "path": "curviate/SKILL.md",
+      "sha": "d509c26ab520673d3edb94707fe693b75ad5f24d",
+      "size": 5704,
+      "mode": "100644"
+    }
+  ],
+  "licenses": [
+    {
+      "path": "LICENSE",
+      "repo": "davila7/claude-code-templates",
+      "sha": "b92d7062bc207a15cf2fee3d04280fec730c8440",
+      "size": 1075
+    },
+    {
+      "path": "LICENSE-CURVIATE",
+      "repo": "Curviate/curviate-plugin",
+      "commit": "d95b1f80e8f1f2ab2402c3ae7f80dcf69efbdc3c",
+      "sourcePath": "LICENSE",
+      "sha": "b66af89e8ba07973a4c8f8e6245a1b45334dc80b",
+      "size": 1076
+    }
+  ]
+}

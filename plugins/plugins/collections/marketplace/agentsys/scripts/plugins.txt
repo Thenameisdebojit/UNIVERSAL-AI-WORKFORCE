@@ -1,0 +1,11 @@
+ada-spark
+agnix
+banthis
+deslop
+foreman
+learn
+mojo
+skill-curator
+skillers
+system-prompt-curator
+zig-lsp

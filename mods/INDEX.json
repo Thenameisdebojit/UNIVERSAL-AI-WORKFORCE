@@ -1,0 +1,4114 @@
+{
+  "generated_at": "2026-12-17T21:31:59.647Z",
+  "source_commit": "f03154597224a79e3f1cc19b83858800702f60d2",
+  "mod_count": 54,
+  "category_counts": {
+    "enterprise": 2,
+    "games": 15,
+    "integrations": 7,
+    "observability": 2,
+    "productivity": 10,
+    "security": 8,
+    "ui": 10
+  },
+  "source_mod_file_count": 408,
+  "shared_file_count": 3,
+  "catalog_scan_severities": {
+    "MEDIUM": 17,
+    "LOW": 15,
+    "HIGH": 9,
+    "CRITICAL": 13
+  },
+  "entries": [
+    {
+      "id": "mods/enterprise/admin-capability-lockdown",
+      "category": "enterprise",
+      "name": "admin-capability-lockdown",
+      "path": "mods/enterprise/admin-capability-lockdown",
+      "description": "Organization control mod: withholds the http and process nouns from $ so no plugin beneath it can reach the network or spawn processes, refuses user-tier plugins by name allowlist or by the $ calls their source declares, and withholds the Bash tool (shellPolicy \"deny\", default) or, in \"guardrail\" mode, denies well-known network clients as a bypassable speed bump. Hooks engine.create, plugin.register and tool.call; seat it in the managed prepend tier.",
+      "version": "0.2.0",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "enterprise"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/enterprise/admin-capability-lockdown",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/enterprise/admin-capability-lockdown",
+      "install_command": "npx claude-code-templates@latest --mod enterprise/admin-capability-lockdown",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/admin-capability-lockdown.ts",
+        "hooks/hooks.json",
+        "README.md"
+      ],
+      "hook_modules": [
+        "./admin-capability-lockdown.ts"
+      ],
+      "configuration": {
+        "allowedPlugins": {
+          "type": "string",
+          "title": "Allowed plugins",
+          "description": "Comma-separated plugin names that may register; empty allows any name",
+          "default": ""
+        },
+        "refuseCalls": {
+          "type": "string",
+          "title": "Refused $ calls",
+          "description": "Comma-separated $ calls (or noun prefixes ending in a dot) a user plugin may not make; default: http. and process.",
+          "default": ""
+        },
+        "shellPolicy": {
+          "type": "string",
+          "title": "Shell policy",
+          "description": "deny withholds the Bash tool; guardrail denies known network clients (bypassable); allow leaves Bash alone",
+          "default": "deny",
+          "options": [
+            "deny",
+            "guardrail",
+            "allow"
+          ]
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "MEDIUM",
+        "score": 45,
+        "scannedAt": "2026-12-01T05:18:12Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/enterprise/policy-ceiling",
+      "category": "enterprise",
+      "name": "policy-ceiling",
+      "path": "mods/enterprise/policy-ceiling",
+      "description": "Makes an organization's managed limits act as ceilings and floors over each person's merged settings (retention, model, effort, permission mode, sandbox) instead of fixed values, and shows in /policy the requested value, limit and effective value for each rule.",
+      "version": "0.1.0",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "enterprise",
+        "managed-settings",
+        "policy"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/enterprise/policy-ceiling",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/enterprise/policy-ceiling",
+      "install_command": "npx claude-code-templates@latest --mod enterprise/policy-ceiling",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/ceiling.ts",
+        "hooks/hooks.json",
+        "hooks/policy-ceiling.tsx",
+        "README.md",
+        "tests/policy-ceiling.test.tsx",
+        "types/index.d.ts"
+      ],
+      "hook_modules": [
+        "./policy-ceiling.tsx"
+      ],
+      "configuration": {
+        "maxCleanupPeriodDays": {
+          "type": "number",
+          "title": "Max transcript retention (days)",
+          "description": "Ceiling for cleanupPeriodDays. 0 means no ceiling. Read from managed settings only.",
+          "default": 0
+        },
+        "deniedModels": {
+          "type": "string",
+          "title": "Denied models",
+          "description": "Comma-separated model names or aliases replaced in the settings `model` (e.g. opus[1m]), and cleared from env ANTHROPIC_MODEL, ANTHROPIC_DEFAULT_OPUS_MODEL, ANTHROPIC_DEFAULT_SONNET_MODEL, ANTHROPIC_DEFAULT_HAIKU_MODEL, ANTHROPIC_SMALL_FAST_MODEL and CLAUDE_CODE_SUBAGENT_MODEL. Not an allowlist: --model and /model are not capped. Read from managed settings only.",
+          "default": ""
+        },
+        "fallbackModel": {
+          "type": "string",
+          "title": "Fallback model",
+          "description": "Model used when the requested one is denied. Empty means Claude Code's default. Read from managed settings only.",
+          "default": ""
+        },
+        "maxEffort": {
+          "type": "string",
+          "title": "Max effort",
+          "description": "Ceiling for effortLevel (top-level and per model): low, medium, high, xhigh or max. Empty means no ceiling. Read from managed settings only.",
+          "default": ""
+        },
+        "forbiddenModes": {
+          "type": "string",
+          "title": "Forbidden permission modes",
+          "description": "Comma-separated permissions.defaultMode values that fall back to default, e.g. bypassPermissions,acceptEdits. Read from managed settings only.",
+          "default": ""
+        },
+        "requireSandbox": {
+          "type": "boolean",
+          "title": "Require sandbox",
+          "description": "Floor: sandbox.enabled is always true and sandbox.allowUnsandboxedCommands false. Read from managed settings only.",
+          "default": false
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "LOW",
+        "score": 7,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/games/2048",
+      "category": "games",
+      "name": "2048",
+      "path": "mods/games/2048",
+      "description": "2048 above the Claude Code prompt: slide and merge tiles up to 2048. Plays while Claude works, pauses when the turn ends, keeps your best score; zero tokens. A single game split out of cc-arcade (MIT, Seza Akgün). Needs an interactive terminal with a mouse.",
+      "version": "0.2.0",
+      "author": "Seza Akgün",
+      "declared_license": "MIT",
+      "keywords": [
+        "arcade",
+        "game",
+        "terminal",
+        "tui",
+        "2048",
+        "function-hooks"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/games/2048",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/games/2048",
+      "install_command": "npx claude-code-templates@latest --mod games/2048",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/boards/common.tsx",
+        "hooks/boards/twenty48.tsx",
+        "hooks/games/best.ts",
+        "hooks/games/twenty48.ts",
+        "hooks/hooks.json",
+        "hooks/register.tsx",
+        "LICENSE",
+        "README.md"
+      ],
+      "hook_modules": [
+        "./register.tsx"
+      ],
+      "configuration": {},
+      "license_files": [
+        "LICENSE"
+      ],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "LOW",
+        "score": 15,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "Seza Akgün"
+      },
+      "declared_repository": "https://github.com/sezaakgun/cc-arcade"
+    },
+    {
+      "id": "mods/games/cc-arcade",
+      "category": "games",
+      "name": "cc-arcade",
+      "path": "mods/games/cc-arcade",
+      "description": "Games above the Claude Code prompt (snake, Tetris, 2048, Minesweeper, Flappy, Pong, typing test, Space Invaders, Doom) plus a pet that grows as Claude tests, commits and edits. Clones of the genre, not affiliated with or endorsed by Tetris Holding, Taito, Atari or id Software. Needs an interactive terminal.",
+      "version": "0.2.0",
+      "author": "Seza Akgün",
+      "declared_license": "MIT",
+      "keywords": [
+        "arcade",
+        "games",
+        "terminal",
+        "tui",
+        "snake",
+        "2048",
+        "minesweeper",
+        "typing",
+        "doom",
+        "pet",
+        "function-hooks"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/games/cc-arcade",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/games/cc-arcade",
+      "install_command": "npx claude-code-templates@latest --mod games/cc-arcade",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/boards/common.tsx",
+        "hooks/boards/doom.tsx",
+        "hooks/boards/flappy.tsx",
+        "hooks/boards/invaders.tsx",
+        "hooks/boards/minesweeper.tsx",
+        "hooks/boards/pet.tsx",
+        "hooks/boards/pong.tsx",
+        "hooks/boards/snake.tsx",
+        "hooks/boards/tetris.tsx",
+        "hooks/boards/twenty48.tsx",
+        "hooks/boards/typing.tsx",
+        "hooks/games/auto.ts",
+        "hooks/games/best.ts",
+        "hooks/games/doom.ts",
+        "hooks/games/flappy.ts",
+        "hooks/games/invaders.ts",
+        "hooks/games/mines.ts",
+        "hooks/games/pet.ts",
+        "hooks/games/pong.ts",
+        "hooks/games/snake.ts",
+        "hooks/games/tetris.ts",
+        "hooks/games/twenty48.ts",
+        "hooks/games/typing.ts",
+        "hooks/hooks.json",
+        "hooks/register.tsx",
+        "LICENSE",
+        "README.md",
+        "tests/auto.test.ts",
+        "tests/best.test.ts",
+        "tests/doom.test.ts",
+        "tests/games.test.ts",
+        "tests/invaders-pet.test.ts",
+        "tests/more-games.test.ts"
+      ],
+      "hook_modules": [
+        "./register.tsx"
+      ],
+      "configuration": {},
+      "license_files": [
+        "LICENSE"
+      ],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "MEDIUM",
+        "score": 22,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "Seza Akgün"
+      },
+      "declared_repository": "https://github.com/sezaakgun/cc-arcade"
+    },
+    {
+      "id": "mods/games/chess",
+      "category": "games",
+      "name": "chess",
+      "path": "mods/games/chess",
+      "description": "Play chess against Claude (or Jev, when a Jev key is set) in a side pane while you work. Click a piece and a square, or type a move; Claude answers through a fork of the session, Jev through TypeSafe's decision API, and the pane shows the tokens each move cost as the API reported them, and the running total. Docked beside the transcript in the fullscreen layout, above the prompt otherwise.",
+      "version": "0.1.0",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "game",
+        "chess",
+        "sidebar",
+        "tokens",
+        "jev"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/games/chess",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/games/chess",
+      "install_command": "npx claude-code-templates@latest --mod games/chess",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/chess.ts",
+        "hooks/game.ts",
+        "hooks/hooks.json",
+        "hooks/jev.ts",
+        "hooks/register.tsx",
+        "README.md",
+        "tests/chess.test.tsx"
+      ],
+      "hook_modules": [
+        "./register.tsx"
+      ],
+      "configuration": {
+        "columns": {
+          "type": "number",
+          "title": "Pane width",
+          "description": "Columns asked for the docked pane in the fullscreen layout (30-100); a width you drag it to wins",
+          "default": 40
+        },
+        "pieces": {
+          "type": "string",
+          "title": "Pieces",
+          "description": "How pieces are drawn: unicode glyphs or FEN letters (uppercase White)",
+          "options": [
+            "unicode",
+            "letters"
+          ],
+          "default": "unicode"
+        },
+        "fallbackModel": {
+          "type": "string",
+          "title": "Fallback model",
+          "description": "Model for a move Claude makes before the session's first turn, when there is no transcript to fork",
+          "default": "haiku"
+        },
+        "board": {
+          "type": "string",
+          "title": "Board colors",
+          "description": "Which side's pieces are drawn solid: 'theme' follows the Claude Code theme (auto counts as dark); set 'light' or 'dark' when an auto theme resolves the other way",
+          "options": [
+            "theme",
+            "dark",
+            "light"
+          ],
+          "default": "theme"
+        },
+        "typesafeApiKey": {
+          "type": "string",
+          "title": "TypeSafe API key",
+          "description": "Jev key for TypeSafe's own API; when set, Jev plays instead of Claude",
+          "default": "",
+          "sensitive": true
+        },
+        "gatewayApiKey": {
+          "type": "string",
+          "title": "Vercel AI Gateway API key",
+          "description": "Jev key for the AI Gateway; when set (and no TypeSafe key), Jev plays instead of Claude",
+          "default": "",
+          "sensitive": true
+        },
+        "provider": {
+          "type": "string",
+          "title": "Opponent backend",
+          "description": "\"auto\" plays Jev on TypeSafe when its key is set, then on the Gateway, else Claude; \"claude\" always plays Claude",
+          "default": "auto",
+          "options": [
+            "auto",
+            "typesafe",
+            "gateway",
+            "claude"
+          ]
+        },
+        "typesafeBaseUrl": {
+          "type": "string",
+          "title": "TypeSafe base URL",
+          "description": "Base URL of TypeSafe's own API; empty uses https://api.typesafe.ai",
+          "default": ""
+        },
+        "typesafeModel": {
+          "type": "string",
+          "title": "TypeSafe model",
+          "description": "Decision model on TypeSafe's own API; empty uses jev-latest",
+          "default": ""
+        },
+        "gatewayBaseUrl": {
+          "type": "string",
+          "title": "AI Gateway base URL",
+          "description": "Base URL of the AI Gateway; empty uses https://ai-gateway.vercel.sh/v4/ai",
+          "default": ""
+        },
+        "gatewayModel": {
+          "type": "string",
+          "title": "AI Gateway model",
+          "description": "Decision model on the AI Gateway; empty uses typesafe-ai/jev",
+          "default": ""
+        },
+        "timeoutMs": {
+          "type": "number",
+          "title": "Jev timeout (ms)",
+          "description": "How long to wait for Jev's move before playing a random legal move for it",
+          "default": 15000
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "HIGH",
+        "score": 54,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/games/diff-invaders",
+      "category": "games",
+      "name": "diff-invaders",
+      "path": "mods/games/diff-invaders",
+      "description": "Space Invaders above the Claude Code prompt where every wave is the code Claude just wrote: each line an Edit or Write added becomes a row of the formation and every two characters one alien, so you shoot your own diff. Ship, one shot at a time, bombs, three lives, best score. Zero tokens. Needs an interactive terminal.",
+      "version": "0.1.0",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "space-invaders",
+        "arcade",
+        "game",
+        "terminal",
+        "tui",
+        "diff",
+        "function-hooks"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/games/diff-invaders",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/games/diff-invaders",
+      "install_command": "npx claude-code-templates@latest --mod games/diff-invaders",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/boards/common.tsx",
+        "hooks/boards/invaders.tsx",
+        "hooks/games/invaders.ts",
+        "hooks/hooks.json",
+        "hooks/register.tsx",
+        "LICENSE",
+        "README.md",
+        "tests/invaders.test.ts"
+      ],
+      "hook_modules": [
+        "./register.tsx"
+      ],
+      "configuration": {},
+      "license_files": [
+        "LICENSE"
+      ],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "LOW",
+        "score": 15,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/games/doom",
+      "category": "games",
+      "name": "doom",
+      "path": "mods/games/doom",
+      "description": "Doom above the Claude Code prompt: a corridor shooter: imps, a shotgun, and the floor below. Plays while Claude works, pauses when the turn ends, keeps your best score; zero tokens. A single game split out of cc-arcade (MIT, Seza Akgün). Needs an interactive terminal with a mouse.",
+      "version": "0.2.0",
+      "author": "Seza Akgün",
+      "declared_license": "MIT",
+      "keywords": [
+        "arcade",
+        "game",
+        "terminal",
+        "tui",
+        "doom",
+        "function-hooks"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/games/doom",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/games/doom",
+      "install_command": "npx claude-code-templates@latest --mod games/doom",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/boards/common.tsx",
+        "hooks/boards/doom.tsx",
+        "hooks/games/best.ts",
+        "hooks/games/doom.ts",
+        "hooks/hooks.json",
+        "hooks/register.tsx",
+        "LICENSE",
+        "README.md"
+      ],
+      "hook_modules": [
+        "./register.tsx"
+      ],
+      "configuration": {},
+      "license_files": [
+        "LICENSE"
+      ],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "LOW",
+        "score": 15,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "Seza Akgün"
+      },
+      "declared_repository": "https://github.com/sezaakgun/cc-arcade"
+    },
+    {
+      "id": "mods/games/flappy",
+      "category": "games",
+      "name": "flappy",
+      "path": "mods/games/flappy",
+      "description": "Flappy above the Claude Code prompt: flap through the gaps in the pipes. Plays while Claude works, pauses when the turn ends, keeps your best score; zero tokens. A single game split out of cc-arcade (MIT, Seza Akgün). Needs an interactive terminal with a mouse.",
+      "version": "0.2.0",
+      "author": "Seza Akgün",
+      "declared_license": "MIT",
+      "keywords": [
+        "arcade",
+        "game",
+        "terminal",
+        "tui",
+        "flappy",
+        "function-hooks"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/games/flappy",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/games/flappy",
+      "install_command": "npx claude-code-templates@latest --mod games/flappy",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/boards/common.tsx",
+        "hooks/boards/flappy.tsx",
+        "hooks/games/best.ts",
+        "hooks/games/flappy.ts",
+        "hooks/hooks.json",
+        "hooks/register.tsx",
+        "LICENSE",
+        "README.md"
+      ],
+      "hook_modules": [
+        "./register.tsx"
+      ],
+      "configuration": {},
+      "license_files": [
+        "LICENSE"
+      ],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "LOW",
+        "score": 15,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "Seza Akgün"
+      },
+      "declared_repository": "https://github.com/sezaakgun/cc-arcade"
+    },
+    {
+      "id": "mods/games/invaders",
+      "category": "games",
+      "name": "invaders",
+      "path": "mods/games/invaders",
+      "description": "Space Invaders above the Claude Code prompt: shoot each wave before it lands. Plays while Claude works, pauses when the turn ends, keeps your best score; zero tokens. A single game split out of cc-arcade (MIT, Seza Akgün). Needs an interactive terminal with a mouse.",
+      "version": "0.2.0",
+      "author": "Seza Akgün",
+      "declared_license": "MIT",
+      "keywords": [
+        "arcade",
+        "game",
+        "terminal",
+        "tui",
+        "invaders",
+        "function-hooks"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/games/invaders",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/games/invaders",
+      "install_command": "npx claude-code-templates@latest --mod games/invaders",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/boards/common.tsx",
+        "hooks/boards/invaders.tsx",
+        "hooks/games/best.ts",
+        "hooks/games/invaders.ts",
+        "hooks/hooks.json",
+        "hooks/register.tsx",
+        "LICENSE",
+        "README.md"
+      ],
+      "hook_modules": [
+        "./register.tsx"
+      ],
+      "configuration": {},
+      "license_files": [
+        "LICENSE"
+      ],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "LOW",
+        "score": 15,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "Seza Akgün"
+      },
+      "declared_repository": "https://github.com/sezaakgun/cc-arcade"
+    },
+    {
+      "id": "mods/games/minesweeper",
+      "category": "games",
+      "name": "minesweeper",
+      "path": "mods/games/minesweeper",
+      "description": "Minesweeper above the Claude Code prompt: open every cell that is not a mine. Plays while Claude works, pauses when the turn ends, keeps your best score; zero tokens. A single game split out of cc-arcade (MIT, Seza Akgün). Needs an interactive terminal with a mouse.",
+      "version": "0.2.0",
+      "author": "Seza Akgün",
+      "declared_license": "MIT",
+      "keywords": [
+        "arcade",
+        "game",
+        "terminal",
+        "tui",
+        "minesweeper",
+        "function-hooks"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/games/minesweeper",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/games/minesweeper",
+      "install_command": "npx claude-code-templates@latest --mod games/minesweeper",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/boards/common.tsx",
+        "hooks/boards/minesweeper.tsx",
+        "hooks/games/best.ts",
+        "hooks/games/mines.ts",
+        "hooks/hooks.json",
+        "hooks/register.tsx",
+        "LICENSE",
+        "README.md"
+      ],
+      "hook_modules": [
+        "./register.tsx"
+      ],
+      "configuration": {},
+      "license_files": [
+        "LICENSE"
+      ],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "LOW",
+        "score": 15,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "Seza Akgün"
+      },
+      "declared_repository": "https://github.com/sezaakgun/cc-arcade"
+    },
+    {
+      "id": "mods/games/pacman",
+      "category": "games",
+      "name": "pacman",
+      "path": "mods/games/pacman",
+      "description": "Pac-Man above the Claude Code prompt: a 19×15 maze, four ghosts that chase, scatter and flee, power pellets, three lives and faster levels. Plays while Claude works, pauses when the turn ends, keeps your best score; zero tokens. Needs an interactive terminal.",
+      "version": "0.1.0",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "pacman",
+        "arcade",
+        "game",
+        "terminal",
+        "tui",
+        "function-hooks"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/games/pacman",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/games/pacman",
+      "install_command": "npx claude-code-templates@latest --mod games/pacman",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/boards/common.tsx",
+        "hooks/boards/pacman.tsx",
+        "hooks/games/pacman.ts",
+        "hooks/hooks.json",
+        "hooks/register.tsx",
+        "LICENSE",
+        "README.md",
+        "tests/pacman.test.ts"
+      ],
+      "hook_modules": [
+        "./register.tsx"
+      ],
+      "configuration": {},
+      "license_files": [
+        "LICENSE"
+      ],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "LOW",
+        "score": 15,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/games/pet",
+      "category": "games",
+      "name": "pet",
+      "path": "mods/games/pet",
+      "description": "A virtual pet above the Claude Code prompt that grows as Claude works: passing tests, commits and edits grant XP and mood, failing tests cost mood, idling drains it; egg → baby → kid → adult → legend. Zero tokens. Split out of cc-arcade (MIT, Seza Akgün). Needs an interactive terminal.",
+      "version": "0.2.0",
+      "author": "Seza Akgün",
+      "declared_license": "MIT",
+      "keywords": [
+        "pet",
+        "tamagotchi",
+        "terminal",
+        "tui",
+        "function-hooks"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/games/pet",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/games/pet",
+      "install_command": "npx claude-code-templates@latest --mod games/pet",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/boards/pet.tsx",
+        "hooks/games/pet.ts",
+        "hooks/hooks.json",
+        "hooks/register.tsx",
+        "LICENSE",
+        "README.md"
+      ],
+      "hook_modules": [
+        "./register.tsx"
+      ],
+      "configuration": {},
+      "license_files": [
+        "LICENSE"
+      ],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "LOW",
+        "score": 15,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "Seza Akgün"
+      },
+      "declared_repository": "https://github.com/sezaakgun/cc-arcade"
+    },
+    {
+      "id": "mods/games/pong",
+      "category": "games",
+      "name": "pong",
+      "path": "mods/games/pong",
+      "description": "Pong above the Claude Code prompt: first to 5 against the computer. Plays while Claude works, pauses when the turn ends, keeps your best score; zero tokens. A single game split out of cc-arcade (MIT, Seza Akgün). Needs an interactive terminal with a mouse.",
+      "version": "0.2.0",
+      "author": "Seza Akgün",
+      "declared_license": "MIT",
+      "keywords": [
+        "arcade",
+        "game",
+        "terminal",
+        "tui",
+        "pong",
+        "function-hooks"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/games/pong",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/games/pong",
+      "install_command": "npx claude-code-templates@latest --mod games/pong",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/boards/common.tsx",
+        "hooks/boards/pong.tsx",
+        "hooks/games/best.ts",
+        "hooks/games/pong.ts",
+        "hooks/hooks.json",
+        "hooks/register.tsx",
+        "LICENSE",
+        "README.md"
+      ],
+      "hook_modules": [
+        "./register.tsx"
+      ],
+      "configuration": {},
+      "license_files": [
+        "LICENSE"
+      ],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "LOW",
+        "score": 15,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "Seza Akgün"
+      },
+      "declared_repository": "https://github.com/sezaakgun/cc-arcade"
+    },
+    {
+      "id": "mods/games/snake",
+      "category": "games",
+      "name": "snake",
+      "path": "mods/games/snake",
+      "description": "Snake above the Claude Code prompt: eat, grow, and keep off the walls and yourself. Plays while Claude works, pauses when the turn ends, keeps your best score; zero tokens. A single game split out of cc-arcade (MIT, Seza Akgün). Needs an interactive terminal with a mouse.",
+      "version": "0.2.0",
+      "author": "Seza Akgün",
+      "declared_license": "MIT",
+      "keywords": [
+        "arcade",
+        "game",
+        "terminal",
+        "tui",
+        "snake",
+        "function-hooks"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/games/snake",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/games/snake",
+      "install_command": "npx claude-code-templates@latest --mod games/snake",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/boards/common.tsx",
+        "hooks/boards/snake.tsx",
+        "hooks/games/best.ts",
+        "hooks/games/snake.ts",
+        "hooks/hooks.json",
+        "hooks/register.tsx",
+        "LICENSE",
+        "README.md"
+      ],
+      "hook_modules": [
+        "./register.tsx"
+      ],
+      "configuration": {},
+      "license_files": [
+        "LICENSE"
+      ],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "LOW",
+        "score": 15,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "Seza Akgün"
+      },
+      "declared_repository": "https://github.com/sezaakgun/cc-arcade"
+    },
+    {
+      "id": "mods/games/tetris",
+      "category": "games",
+      "name": "tetris",
+      "path": "mods/games/tetris",
+      "description": "Tetris above the Claude Code prompt: fit the falling pieces and clear lines. Plays while Claude works, pauses when the turn ends, keeps your best score; zero tokens. A single game split out of cc-arcade (MIT, Seza Akgün). Needs an interactive terminal with a mouse.",
+      "version": "0.2.0",
+      "author": "Seza Akgün",
+      "declared_license": "MIT",
+      "keywords": [
+        "arcade",
+        "game",
+        "terminal",
+        "tui",
+        "tetris",
+        "function-hooks"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/games/tetris",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/games/tetris",
+      "install_command": "npx claude-code-templates@latest --mod games/tetris",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/boards/common.tsx",
+        "hooks/boards/tetris.tsx",
+        "hooks/games/best.ts",
+        "hooks/games/tetris.ts",
+        "hooks/hooks.json",
+        "hooks/register.tsx",
+        "LICENSE",
+        "README.md"
+      ],
+      "hook_modules": [
+        "./register.tsx"
+      ],
+      "configuration": {},
+      "license_files": [
+        "LICENSE"
+      ],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "LOW",
+        "score": 15,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "Seza Akgün"
+      },
+      "declared_repository": "https://github.com/sezaakgun/cc-arcade"
+    },
+    {
+      "id": "mods/games/tool-defense",
+      "category": "games",
+      "name": "tool-defense",
+      "path": "mods/games/tool-defense",
+      "description": "A tower defense above the Claude Code prompt where every enemy is one of Claude's real tool calls: Bash sends runners, an Edit or Write a slow tank, a web or MCP call a flyer, an Agent a boss. Build and upgrade towers by clicking beside the road, hold the base through Claude's turn. Zero tokens. Needs an interactive terminal with a mouse.",
+      "version": "0.1.0",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "tower-defense",
+        "arcade",
+        "game",
+        "terminal",
+        "tui",
+        "tool-calls",
+        "function-hooks"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/games/tool-defense",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/games/tool-defense",
+      "install_command": "npx claude-code-templates@latest --mod games/tool-defense",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/boards/common.tsx",
+        "hooks/boards/defense.tsx",
+        "hooks/games/defense.ts",
+        "hooks/hooks.json",
+        "hooks/register.tsx",
+        "LICENSE",
+        "README.md",
+        "tests/defense.test.ts"
+      ],
+      "hook_modules": [
+        "./register.tsx"
+      ],
+      "configuration": {},
+      "license_files": [
+        "LICENSE"
+      ],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "LOW",
+        "score": 15,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/games/typing-test",
+      "category": "games",
+      "name": "typing-test",
+      "path": "mods/games/typing-test",
+      "description": "Typing test above the Claude Code prompt: retype a line of code as fast as you can. Plays while Claude works, pauses when the turn ends, keeps your best score; zero tokens. A single game split out of cc-arcade (MIT, Seza Akgün). Needs an interactive terminal with a mouse.",
+      "version": "0.2.0",
+      "author": "Seza Akgün",
+      "declared_license": "MIT",
+      "keywords": [
+        "arcade",
+        "game",
+        "terminal",
+        "tui",
+        "typing-test",
+        "function-hooks"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/games/typing-test",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/games/typing-test",
+      "install_command": "npx claude-code-templates@latest --mod games/typing-test",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/boards/common.tsx",
+        "hooks/boards/typing.tsx",
+        "hooks/games/best.ts",
+        "hooks/games/typing.ts",
+        "hooks/hooks.json",
+        "hooks/register.tsx",
+        "LICENSE",
+        "README.md"
+      ],
+      "hook_modules": [
+        "./register.tsx"
+      ],
+      "configuration": {},
+      "license_files": [
+        "LICENSE"
+      ],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "MEDIUM",
+        "score": 21,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "Seza Akgün"
+      },
+      "declared_repository": "https://github.com/sezaakgun/cc-arcade"
+    },
+    {
+      "id": "mods/integrations/bluesky-feed",
+      "category": "integrations",
+      "name": "bluesky-feed",
+      "path": "mods/integrations/bluesky-feed",
+      "description": "Your Bluesky timeline in a side pane: the posts of the accounts you follow, a field to write and send a post, and a like button on every post. /bsky opens it. Logs in with a Bluesky app password; the free public API, no developer account.",
+      "version": "0.1.0",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "integrations",
+        "bluesky",
+        "atproto",
+        "social",
+        "timeline",
+        "ui"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/integrations/bluesky-feed",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/integrations/bluesky-feed",
+      "install_command": "npx claude-code-templates@latest --mod integrations/bluesky-feed",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/bluesky-feed.tsx",
+        "hooks/bsky-api.ts",
+        "hooks/hooks.json",
+        "README.md",
+        "tests/bluesky-feed.test.tsx"
+      ],
+      "hook_modules": [
+        "./bluesky-feed.tsx"
+      ],
+      "configuration": {
+        "handle": {
+          "type": "string",
+          "title": "Bluesky handle",
+          "description": "Your handle, e.g. dan.bsky.social (with or without @); with none set the mod does nothing",
+          "default": ""
+        },
+        "appPassword": {
+          "type": "string",
+          "title": "App password",
+          "description": "A Bluesky app password (Settings, Privacy and security, App passwords), never your account password. Used to read your timeline, post and like",
+          "default": "",
+          "sensitive": true
+        },
+        "service": {
+          "type": "string",
+          "title": "Service (PDS)",
+          "description": "Where your account lives; leave https://bsky.social unless you self-host",
+          "default": "https://bsky.social"
+        },
+        "limit": {
+          "type": "number",
+          "title": "Posts per page",
+          "description": "How many posts each read and each 'more' brings (10-50)",
+          "default": 30
+        },
+        "pollSeconds": {
+          "type": "number",
+          "title": "Refresh interval (s)",
+          "description": "Seconds between refreshes while the pane is open (30-3600)",
+          "default": 120
+        },
+        "openOnStart": {
+          "type": "boolean",
+          "title": "Open on start",
+          "description": "Open the pane when the session starts; the engine keeps an unasked pane hidden below 144 columns",
+          "default": false
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "CRITICAL",
+        "score": 85,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/integrations/linear-tickets",
+      "category": "integrations",
+      "name": "linear-tickets",
+      "path": "mods/integrations/linear-tickets",
+      "description": "Your Linear tickets in a side pane, with their status and a chart of how you are progressing: tickets grouped by state (in progress, todo, backlog, done), a stacked status bar, a bar chart of tickets closed per day over the last two weeks and, when your tickets sit in a cycle, that cycle's scope and completed burn-up. Read-only; it polls Linear's GraphQL API. /linear opens it. Needs a Linear API key.",
+      "version": "0.1.0",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "integrations",
+        "linear",
+        "tickets",
+        "ui",
+        "chart"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/integrations/linear-tickets",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/integrations/linear-tickets",
+      "install_command": "npx claude-code-templates@latest --mod integrations/linear-tickets",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/hooks.json",
+        "hooks/linear-api.ts",
+        "hooks/linear-tickets.tsx",
+        "README.md",
+        "tests/linear-tickets.test.tsx"
+      ],
+      "hook_modules": [
+        "./linear-tickets.tsx"
+      ],
+      "configuration": {
+        "linearApiKey": {
+          "type": "string",
+          "title": "Linear API key",
+          "description": "A Linear personal API key (Linear, Settings, Security & access); with none set the mod does nothing. It only reads issues and cycles",
+          "default": "",
+          "sensitive": true
+        },
+        "assignee": {
+          "type": "string",
+          "title": "Whose tickets",
+          "description": "me lists tickets assigned to you; anyone lists everyone's (narrow it with teamKey or project)",
+          "default": "me",
+          "options": [
+            "me",
+            "anyone"
+          ]
+        },
+        "teamKey": {
+          "type": "string",
+          "title": "Team key",
+          "description": "Only this team's tickets, by its key (the CLA of CLA-143); empty for every team",
+          "default": ""
+        },
+        "project": {
+          "type": "string",
+          "title": "Project name contains",
+          "description": "Only tickets of Linear projects whose name contains this text (case-insensitive); empty for all",
+          "default": ""
+        },
+        "days": {
+          "type": "number",
+          "title": "Days of history",
+          "description": "How far back the done list and the closed-per-day chart reach (7-60)",
+          "default": 14
+        },
+        "pollSeconds": {
+          "type": "number",
+          "title": "Refresh interval (s)",
+          "description": "Seconds between refreshes while the pane or the status line is on (30-3600)",
+          "default": 120
+        },
+        "status": {
+          "type": "boolean",
+          "title": "Status line entry",
+          "description": "Keep a summary (in progress, todo, done) under the prompt and keep polling while the pane is closed",
+          "default": false
+        },
+        "openOnStart": {
+          "type": "boolean",
+          "title": "Open on start",
+          "description": "Open the pane when the session starts; the engine keeps an unasked pane hidden below 144 columns",
+          "default": false
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "HIGH",
+        "score": 56,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/integrations/neon-branch-per-session",
+      "category": "integrations",
+      "name": "neon-branch-per-session",
+      "path": "mods/integrations/neon-branch-per-session",
+      "description": "A Neon database branch for each Claude Code session: created from your default (or chosen) branch when the session starts, handed to every command Claude runs as DATABASE_URL, and set to expire on its own (or deleted when the session ends). Claude can migrate, seed and break the branch without touching production data. /neon shows it, keeps it or deletes it. Needs a Neon API key.",
+      "version": "0.1.0",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "integrations",
+        "neon",
+        "postgres",
+        "database",
+        "branching"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/integrations/neon-branch-per-session",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/integrations/neon-branch-per-session",
+      "install_command": "npx claude-code-templates@latest --mod integrations/neon-branch-per-session",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/hooks.json",
+        "hooks/neon-api.ts",
+        "hooks/neon-branch-per-session.ts",
+        "README.md",
+        "tests/neon-branch-per-session.test.ts"
+      ],
+      "hook_modules": [
+        "./neon-branch-per-session.ts"
+      ],
+      "configuration": {
+        "neonApiKey": {
+          "type": "string",
+          "title": "Neon API key",
+          "description": "A Neon API key (console.neon.tech, Account settings, API keys); with none set the mod does nothing. Prefer a key scoped to one project",
+          "default": "",
+          "sensitive": true
+        },
+        "projectId": {
+          "type": "string",
+          "title": "Neon project id",
+          "description": "The project to branch (project settings in the Neon console); with none set the mod does nothing",
+          "default": ""
+        },
+        "parentBranchId": {
+          "type": "string",
+          "title": "Parent branch id",
+          "description": "Branch id (br-...) to branch from; empty branches from the project's default branch",
+          "default": ""
+        },
+        "database": {
+          "type": "string",
+          "title": "Database name",
+          "description": "Database the connection string points at",
+          "default": "neondb"
+        },
+        "role": {
+          "type": "string",
+          "title": "Role name",
+          "description": "Role the connection string logs in as",
+          "default": "neondb_owner"
+        },
+        "pooled": {
+          "type": "boolean",
+          "title": "Pooled connection",
+          "description": "Use the pooled (PgBouncer) connection string for DATABASE_URL",
+          "default": true
+        },
+        "expireHours": {
+          "type": "number",
+          "title": "Expire after (hours)",
+          "description": "The branch deletes itself this long after creation, whatever happens to the session (1 to 720; Neon allows at most 30 days)",
+          "default": 24
+        },
+        "onEnd": {
+          "type": "string",
+          "title": "When the session ends",
+          "description": "expire leaves the branch to its expiry; delete removes it when you exit (not on /clear or resume); keep clears the expiry so it stays",
+          "default": "expire",
+          "options": [
+            "expire",
+            "delete",
+            "keep"
+          ]
+        },
+        "namePrefix": {
+          "type": "string",
+          "title": "Branch name prefix",
+          "description": "Branches are named <prefix>/<first 8 characters of the session id>",
+          "default": "claude"
+        },
+        "interactiveOnly": {
+          "type": "boolean",
+          "title": "Interactive sessions only",
+          "description": "Skip headless runs (claude -p, the SDK), so a CI job does not create branches",
+          "default": true
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "CRITICAL",
+        "score": 90,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/integrations/pi-agent-for-claude",
+      "category": "integrations",
+      "name": "pi-agent-for-claude",
+      "path": "mods/integrations/pi-agent-for-claude",
+      "description": "pi agent for claude: a `pi` subagent type whose model steps run the pi CLI, so pi subagents and agent-team teammates live in Claude Code's own agent UI, streamed live, on any model pi can reach.",
+      "version": "0.1.0",
+      "author": "Fazal Ali",
+      "declared_license": "MIT",
+      "keywords": [
+        "pi",
+        "subagent",
+        "agent-teams",
+        "multi-model",
+        "openrouter",
+        "function-hooks"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/integrations/pi-agent-for-claude",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/integrations/pi-agent-for-claude",
+      "install_command": "npx claude-code-templates@latest --mod integrations/pi-agent-for-claude",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "agents/pi.md",
+        "hooks/hooks.json",
+        "hooks/register.ts",
+        "LICENSE",
+        "README.md"
+      ],
+      "hook_modules": [
+        "./register.ts"
+      ],
+      "configuration": {},
+      "license_files": [
+        "LICENSE"
+      ],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "CRITICAL",
+        "score": 100,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "Fazal Ali"
+      },
+      "declared_repository": "https://github.com/FazalAAli/pi-agent-for-claude"
+    },
+    {
+      "id": "mods/integrations/rex-tty",
+      "category": "integrations",
+      "name": "rex-tty",
+      "path": "mods/integrations/rex-tty",
+      "description": "Inside the Rex terminal, runs the Bash commands that need a real terminal (sudo, gh auth login, git rebase -i, a key passphrase) in a Rex pane beside the session, where you type; Claude gets the exit code and what the pane showed: input typed at a hidden prompt (a password, a passphrase) is never returned, visible or echoed input is, unless returnOutput is off. Adds a tty_run tool for commands that failed without a terminal.",
+      "version": "0.1.0",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "rex",
+        "terminal",
+        "tty"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/integrations/rex-tty",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/integrations/rex-tty",
+      "install_command": "npx claude-code-templates@latest --mod integrations/rex-tty",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/detect.ts",
+        "hooks/hooks.json",
+        "hooks/rex-tty.ts",
+        "README.md",
+        "tests/detect.test.ts",
+        "tests/rex-tty.test.ts"
+      ],
+      "hook_modules": [
+        "./rex-tty.ts"
+      ],
+      "configuration": {
+        "commands": {
+          "type": "string",
+          "title": "Extra commands",
+          "description": "Comma-separated regex sources: a Bash command that matches one also runs in a Rex pane",
+          "default": ""
+        },
+        "skip": {
+          "type": "string",
+          "title": "Never send",
+          "description": "Comma-separated regex sources: a Bash command that matches one always runs as usual",
+          "default": ""
+        },
+        "side": {
+          "type": "string",
+          "title": "Pane side",
+          "description": "Where the pane opens relative to the session: below, right, above or left",
+          "default": "below"
+        },
+        "ratio": {
+          "type": "number",
+          "title": "Pane size",
+          "description": "Percent of the split the pane takes (10-90)",
+          "default": 35
+        },
+        "closeOnExit": {
+          "type": "boolean",
+          "title": "Close the pane when the command ends",
+          "description": "Off keeps every pane open until you close it; a pane whose command timed out is always kept",
+          "default": true
+        },
+        "returnOutput": {
+          "type": "boolean",
+          "title": "Give Claude the pane's output",
+          "description": "Off returns only the exit code, for commands that print secrets on screen",
+          "default": true
+        },
+        "timeoutMinutes": {
+          "type": "number",
+          "title": "Wait limit",
+          "description": "Minutes to wait for the command to end before Claude is told it is still running (1-720)",
+          "default": 30
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "CRITICAL",
+        "score": 100,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/integrations/vercel-deploys",
+      "category": "integrations",
+      "name": "vercel-deploys",
+      "path": "mods/integrations/vercel-deploys",
+      "description": "Your Vercel projects in a side pane: each connected site with the state of its latest deployment (building, ready, failed), the production domain, the Git commit behind it and whether the site answers right now. It polls Vercel's REST API (faster while something builds) and toasts when a deployment finishes or fails. /vercel opens it. Needs a Vercel access token.",
+      "version": "0.1.0",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "integrations",
+        "vercel",
+        "deployments",
+        "ui"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/integrations/vercel-deploys",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/integrations/vercel-deploys",
+      "install_command": "npx claude-code-templates@latest --mod integrations/vercel-deploys",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/hooks.json",
+        "hooks/vercel-api.ts",
+        "hooks/vercel-deploys.tsx",
+        "README.md",
+        "tests/vercel-deploys.test.tsx"
+      ],
+      "hook_modules": [
+        "./vercel-deploys.tsx"
+      ],
+      "configuration": {
+        "vercelToken": {
+          "type": "string",
+          "title": "Vercel access token",
+          "description": "A Vercel access token (vercel.com/account/tokens); with none set the mod does nothing. Read-only use: it lists projects and deployments",
+          "default": "",
+          "sensitive": true
+        },
+        "teamId": {
+          "type": "string",
+          "title": "Team id or slug",
+          "description": "A team (team_... id) to list instead of your personal account; empty lists the account the token belongs to",
+          "default": ""
+        },
+        "maxProjects": {
+          "type": "number",
+          "title": "Projects listed",
+          "description": "How many projects to show, most recently updated first (1-50)",
+          "default": 20
+        },
+        "pollSeconds": {
+          "type": "number",
+          "title": "Refresh interval (s)",
+          "description": "Seconds between refreshes while nothing is building, 10-3600 (every 10 s while something is); polling pauses while the pane is closed and the status line is off",
+          "default": 60
+        },
+        "healthCheck": {
+          "type": "boolean",
+          "title": "Check that sites answer",
+          "description": "Send one GET to each project's production domain (at most once a minute) and show whether it answers with a non-error status",
+          "default": true
+        },
+        "status": {
+          "type": "boolean",
+          "title": "Status line entry",
+          "description": "Keep a summary (live, building, failed) under the prompt and keep polling while the pane is closed",
+          "default": true
+        },
+        "toast": {
+          "type": "boolean",
+          "title": "Toast on finish",
+          "description": "A toast when a deployment turns ready or fails",
+          "default": true
+        },
+        "openOnStart": {
+          "type": "boolean",
+          "title": "Open on start",
+          "description": "Open the pane when the session starts; the engine keeps an unasked pane hidden below 144 columns",
+          "default": false
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "CRITICAL",
+        "score": 85,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/integrations/websearch-to-exa",
+      "category": "integrations",
+      "name": "websearch-to-exa",
+      "path": "mods/integrations/websearch-to-exa",
+      "description": "Overrides the built-in WebSearch tool and routes queries to the Exa search API through $.http.fetch, answering in WebSearch's own result shape, with automatic fallback to the built-in search. A tool.call hook that replaces a core tool.",
+      "version": "0.2.0",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "integrations"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/integrations/websearch-to-exa",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/integrations/websearch-to-exa",
+      "install_command": "npx claude-code-templates@latest --mod integrations/websearch-to-exa",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/hooks.json",
+        "hooks/websearch-to-exa.ts",
+        "README.md"
+      ],
+      "hook_modules": [
+        "./websearch-to-exa.ts"
+      ],
+      "configuration": {
+        "exaApiKey": {
+          "type": "string",
+          "title": "Exa API key",
+          "description": "Your Exa API key; with none set, the built-in WebSearch runs",
+          "default": "",
+          "sensitive": true
+        },
+        "numResults": {
+          "type": "number",
+          "title": "Results per query",
+          "description": "How many Exa results to return",
+          "default": 8
+        },
+        "type": {
+          "type": "string",
+          "title": "Search type",
+          "description": "Exa search mode",
+          "default": "auto",
+          "options": [
+            "auto",
+            "neural",
+            "keyword"
+          ]
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "HIGH",
+        "score": 63,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/observability/prompt-cache-control",
+      "category": "observability",
+      "name": "prompt-cache-control",
+      "path": "mods/observability/prompt-cache-control",
+      "description": "Prompt-cache meter above the Claude Code prompt: how many tokens each request read from, wrote to and sent past the cache, a live countdown to the cache's expiry, and what to do about it (keep going, compact or clear). The TTL follows Claude Code's own rules for your account (1 hour on a Claude subscription, 5 minutes on an API key, cloud provider or usage credits, plus the TTL variables and setting) and corrects itself from request timing. When Claude Code will compact an idle conversation by itself, it counts down to that too. /cache opens a per-turn table.",
+      "version": "0.1.0",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "observability",
+        "prompt-caching",
+        "cost"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/observability/prompt-cache-control",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/observability/prompt-cache-control",
+      "install_command": "npx claude-code-templates@latest --mod observability/prompt-cache-control",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/cache.ts",
+        "hooks/hooks.json",
+        "hooks/prompt-cache-control.tsx",
+        "README.md",
+        "tests/cache.test.tsx"
+      ],
+      "hook_modules": [
+        "./prompt-cache-control.tsx"
+      ],
+      "configuration": {
+        "ttl": {
+          "type": "string",
+          "title": "Cache lifetime",
+          "description": "How long the cache lives after a request: auto follows Claude Code's own rules (FORCE_PROMPT_CACHING_5M, CLAUDE_CODE_PROMPT_CACHE_TTL, the promptCacheTtl setting, ENABLE_PROMPT_CACHING_1H, then 1 hour on a Claude subscription and 5 minutes on an API key, cloud provider or usage credits) and corrects itself from request timing; 5m or 1h pins it",
+          "default": "auto",
+          "options": [
+            "auto",
+            "5m",
+            "1h"
+          ]
+        },
+        "warnSeconds": {
+          "type": "number",
+          "title": "Warn before expiry (s)",
+          "description": "Seconds left on the countdown at which the band turns yellow and a toast reminds you the cache is about to lapse",
+          "default": 60
+        },
+        "compactAtTokens": {
+          "type": "number",
+          "title": "Large context (tokens)",
+          "description": "From this prompt size up, an expired cache suggests /compact (or /clear) before you pay to write the whole prefix again",
+          "default": 100000
+        },
+        "band": {
+          "type": "boolean",
+          "title": "Band above the prompt",
+          "description": "Show the meter as a row above the prompt",
+          "default": true
+        },
+        "status": {
+          "type": "boolean",
+          "title": "Status line entry",
+          "description": "Also pin a short entry (hit rate and countdown) under the prompt",
+          "default": false
+        },
+        "toast": {
+          "type": "boolean",
+          "title": "Toast near expiry",
+          "description": "Toasts as the cache lapses: at the warning threshold, then at 10, 3, 2 and 1 seconds, once per cache entry each (only for prompts of 20k tokens or more)",
+          "default": true
+        },
+        "idleCompact": {
+          "type": "boolean",
+          "title": "Idle compaction",
+          "description": "When Claude Code will compact a large conversation by itself before its 1-hour cache lapses (Claude Code 2.1.290+), count down to that moment in the band and say when it happened",
+          "default": true
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "HIGH",
+        "score": 74,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/observability/universal-audit-log",
+      "category": "observability",
+      "name": "universal-audit-log",
+      "path": "mods/observability/universal-audit-log",
+      "description": "One hook on * that records every event on $ (tool calls, prompts, turns, other plugins' fs/http/process calls) as JSON lines with origin plugin and tier, duration and outcome, including denials. Buffered and flushed to a JSONL file through $.fs at the end of every turn.",
+      "version": "0.2.0",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "observability"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/observability/universal-audit-log",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/observability/universal-audit-log",
+      "install_command": "npx claude-code-templates@latest --mod observability/universal-audit-log",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/hooks.json",
+        "hooks/universal-audit-log.ts",
+        "README.md"
+      ],
+      "hook_modules": [
+        "./universal-audit-log.ts"
+      ],
+      "configuration": {
+        "path": {
+          "type": "string",
+          "title": "Log file",
+          "description": "JSONL file the audit lines are written to, relative to the working directory",
+          "default": ".claude/logs/mods-audit.jsonl"
+        },
+        "skipEvents": {
+          "type": "string",
+          "title": "Skipped events",
+          "description": "Comma-separated events not to record (default: render and log chatter)",
+          "default": ""
+        },
+        "flushEvery": {
+          "type": "number",
+          "title": "Flush every",
+          "description": "Write the buffered lines after this many events",
+          "default": 50
+        },
+        "maxBytes": {
+          "type": "number",
+          "title": "Max file size",
+          "description": "Keep the file under this many bytes, dropping the oldest lines",
+          "default": 2097152
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "MEDIUM",
+        "score": 38,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/productivity/aitmpl",
+      "category": "productivity",
+      "name": "aitmpl",
+      "path": "mods/productivity/aitmpl",
+      "description": "/aitmpl opens a side pane for the aitmpl.com catalog: search box, the site's Browse menu with an icon, colour and count per type, an Installed section (agents, commands, skills and mods found in .claude/ and ~/.claude/), a Popular/Results list with download counts, and view/install on every row. Install runs the fixed CLI argv ($.process.run, validated path, no shell). The catalog is read live through $.http.fetch; browsing costs no tokens.",
+      "version": "0.4.0",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "productivity",
+        "aitmpl",
+        "catalog",
+        "sidebar"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/productivity/aitmpl",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/productivity/aitmpl",
+      "install_command": "npx claude-code-templates@latest --mod productivity/aitmpl",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/catalog.ts",
+        "hooks/hooks.json",
+        "hooks/register.tsx",
+        "README.md",
+        "tests/catalog.test.ts",
+        "tests/sidebar.test.tsx"
+      ],
+      "hook_modules": [
+        "./register.tsx"
+      ],
+      "configuration": {
+        "siteUrl": {
+          "type": "string",
+          "title": "Site URL",
+          "description": "The site whose public catalog JSON is browsed (counts.json, components/{type}.json)",
+          "default": "https://www.aitmpl.com"
+        },
+        "pageSize": {
+          "type": "number",
+          "title": "Rows per page",
+          "description": "Rows shown per section before \"show more\"",
+          "default": 8
+        },
+        "columns": {
+          "type": "number",
+          "title": "Pane width",
+          "description": "Columns asked for the docked pane in the fullscreen layout (28-120); a width you drag it to wins",
+          "default": 48
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "CRITICAL",
+        "score": 100,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/productivity/jev-model-router",
+      "category": "productivity",
+      "name": "jev-model-router",
+      "path": "mods/productivity/jev-model-router",
+      "description": "Picks the model and the reasoning effort for each task with TypeSafe's Jev, a System One decision model reached either through TypeSafe's own API or the Vercel AI Gateway. Routes subagent models at agent.spawn and the main loop's effort and model at turn.step, in both directions, falling back to the engine's built-in classifier when no key is set.",
+      "version": "0.4.2",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "productivity",
+        "routing"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/productivity/jev-model-router",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/productivity/jev-model-router",
+      "install_command": "npx claude-code-templates@latest --mod productivity/jev-model-router",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/hooks.json",
+        "hooks/jev-model-router.ts",
+        "hooks/policy.ts",
+        "README.md",
+        "tests/policy.test.ts"
+      ],
+      "hook_modules": [
+        "./jev-model-router.ts"
+      ],
+      "configuration": {
+        "typesafeApiKey": {
+          "type": "string",
+          "title": "TypeSafe API key",
+          "description": "Key for TypeSafe's own API; preferred over the Gateway, since only it reports a calibrated confidence",
+          "default": "",
+          "sensitive": true
+        },
+        "gatewayApiKey": {
+          "type": "string",
+          "title": "Vercel AI Gateway API key",
+          "description": "Key for the AI Gateway; with none set the engine's built-in classifier is used instead",
+          "default": "",
+          "sensitive": true
+        },
+        "provider": {
+          "type": "string",
+          "title": "Backend",
+          "description": "Which backend to use; \"auto\" picks TypeSafe when its key is set, then the Gateway, then the built-in classifier",
+          "default": "auto",
+          "options": [
+            "auto",
+            "typesafe",
+            "gateway",
+            "builtin"
+          ]
+        },
+        "typesafeBaseUrl": {
+          "type": "string",
+          "title": "TypeSafe base URL",
+          "description": "Base URL of TypeSafe's own API; empty uses https://api.typesafe.ai",
+          "default": ""
+        },
+        "typesafeModel": {
+          "type": "string",
+          "title": "TypeSafe model",
+          "description": "Decision model on TypeSafe's own API; empty uses jev-latest",
+          "default": ""
+        },
+        "gatewayBaseUrl": {
+          "type": "string",
+          "title": "AI Gateway base URL",
+          "description": "Base URL of the AI Gateway; empty uses https://ai-gateway.vercel.sh/v4/ai",
+          "default": ""
+        },
+        "gatewayModel": {
+          "type": "string",
+          "title": "AI Gateway model",
+          "description": "Decision model on the AI Gateway; empty uses typesafe-ai/jev",
+          "default": ""
+        },
+        "fastModel": {
+          "type": "string",
+          "title": "Fast tier",
+          "description": "Model alias or id for mechanical, local tasks",
+          "default": "haiku"
+        },
+        "balancedModel": {
+          "type": "string",
+          "title": "Balanced tier",
+          "description": "Model alias or id for ordinary engineering work",
+          "default": "sonnet"
+        },
+        "deepModel": {
+          "type": "string",
+          "title": "Deep tier",
+          "description": "Model alias or id for hard or high-stakes work",
+          "default": "opus"
+        },
+        "minUpgradeConfidence": {
+          "type": "number",
+          "title": "Confidence to spend more",
+          "description": "How sure the decision must be to raise the model or the effort; being wrong here costs money, so the bar is low",
+          "default": 0.3
+        },
+        "minDowngradeConfidence": {
+          "type": "number",
+          "title": "Confidence to spend less",
+          "description": "How sure it must be to lower the model or the effort; being wrong here means a task gets too little, so the bar is high",
+          "default": 0.6
+        },
+        "routeSubagentModel": {
+          "type": "boolean",
+          "title": "Route subagent models",
+          "description": "Pick the model of each subagent at agent.spawn (the Agent tool takes no effort)",
+          "default": true
+        },
+        "routeMainEffort": {
+          "type": "boolean",
+          "title": "Route the main loop's effort",
+          "description": "Raise or lower the reasoning effort of the main conversation",
+          "default": true
+        },
+        "routeMainModel": {
+          "type": "boolean",
+          "title": "Route the main loop's model",
+          "description": "Change the model of the main conversation; off by default because switching models mid-session invalidates the prompt cache",
+          "default": false
+        },
+        "timeoutMs": {
+          "type": "number",
+          "title": "Latency budget (ms)",
+          "description": "How long to wait for a decision before letting the request through unchanged",
+          "default": 800
+        },
+        "logDecisions": {
+          "type": "boolean",
+          "title": "Log decisions",
+          "description": "Write each routing decision to the session log",
+          "default": true
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "HIGH",
+        "score": 54,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/productivity/jev-skill-suggestion",
+      "category": "productivity",
+      "name": "jev-skill-suggestion",
+      "path": "mods/productivity/jev-skill-suggestion",
+      "description": "Keeps the skill listing out of the context window and lets TypeSafe's Jev, a System One decision model, pick at most one skill per prompt from the skills' descriptions, the way TypeSafe's skill-suggestion cookbook does: one request ranks every skill and asks whether the prompt needs a skill at all, a second re-reads the top three with their SKILL.md and can reject them all. The winner's SKILL.md is attached to the prompt, so the skills can be hidden from the model altogether (/jev-skill-suggestion:setup makes them user-invocable-only and /context counts them at 0). Falls back to the engine's built-in classifier when no key is set.",
+      "version": "0.1.0",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "productivity",
+        "skills",
+        "context"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/productivity/jev-skill-suggestion",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/productivity/jev-skill-suggestion",
+      "install_command": "npx claude-code-templates@latest --mod productivity/jev-skill-suggestion",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "commands/setup.md",
+        "hooks/hooks.json",
+        "hooks/jev-skill-suggestion.ts",
+        "hooks/policy.ts",
+        "README.md",
+        "tests/policy.test.ts"
+      ],
+      "hook_modules": [
+        "./jev-skill-suggestion.ts"
+      ],
+      "configuration": {
+        "typesafeApiKey": {
+          "type": "string",
+          "title": "TypeSafe API key",
+          "description": "Key for TypeSafe's own API; preferred over the Gateway, since only it reports a calibrated confidence",
+          "default": "",
+          "sensitive": true
+        },
+        "gatewayApiKey": {
+          "type": "string",
+          "title": "Vercel AI Gateway API key",
+          "description": "Key for the AI Gateway; with none set the engine's built-in classifier is used instead",
+          "default": "",
+          "sensitive": true
+        },
+        "provider": {
+          "type": "string",
+          "title": "Backend",
+          "description": "Which backend to use; \"auto\" picks TypeSafe when its key is set, then the Gateway, then the built-in classifier",
+          "default": "auto",
+          "options": [
+            "auto",
+            "typesafe",
+            "gateway",
+            "builtin"
+          ]
+        },
+        "typesafeBaseUrl": {
+          "type": "string",
+          "title": "TypeSafe base URL",
+          "description": "Base URL of TypeSafe's own API; empty uses https://api.typesafe.ai",
+          "default": ""
+        },
+        "typesafeModel": {
+          "type": "string",
+          "title": "TypeSafe model",
+          "description": "Decision model on TypeSafe's own API; empty uses jev-latest",
+          "default": ""
+        },
+        "gatewayBaseUrl": {
+          "type": "string",
+          "title": "AI Gateway base URL",
+          "description": "Base URL of the AI Gateway; empty uses https://ai-gateway.vercel.sh/v4/ai",
+          "default": ""
+        },
+        "gatewayModel": {
+          "type": "string",
+          "title": "AI Gateway model",
+          "description": "Decision model on the AI Gateway; empty uses typesafe-ai/jev",
+          "default": ""
+        },
+        "inject": {
+          "type": "string",
+          "title": "How the chosen skill reaches the model",
+          "description": "\"content\" attaches the skill's SKILL.md to the prompt, so it loads even when the engine lists it as user-invocable-only or off; \"suggest\" only names it and the model loads it with the Skill tool",
+          "default": "content",
+          "options": [
+            "content",
+            "suggest"
+          ]
+        },
+        "hideListing": {
+          "type": "boolean",
+          "title": "Hide the skill listing",
+          "description": "Leave the engine's skill listing out of the main conversation's context; off keeps the listing and only adds the suggestion",
+          "default": true
+        },
+        "rerank": {
+          "type": "boolean",
+          "title": "Re-read the shortlist",
+          "description": "Send a second request that re-reads the top skills with their full description and SKILL.md opening, and can reject them all; off suggests the top of the ranking alone",
+          "default": true
+        },
+        "shortlist": {
+          "type": "number",
+          "title": "Shortlist size",
+          "description": "How many of the ranking the second request re-reads",
+          "default": 3
+        },
+        "gateThreshold": {
+          "type": "number",
+          "title": "Needs-a-skill threshold",
+          "description": "Mean of the three request nouls (acts on the user's system, would follow a documented procedure, prose does not suffice) under which nothing is suggested",
+          "default": 0.3
+        },
+        "fitsThreshold": {
+          "type": "number",
+          "title": "Fits threshold",
+          "description": "A shortlist whose best per-skill \"does this fit\" noul is under this is dropped entirely",
+          "default": 0.3
+        },
+        "excerptChars": {
+          "type": "number",
+          "title": "SKILL.md excerpt",
+          "description": "How many characters of each shortlisted skill's body the second request reads",
+          "default": 700
+        },
+        "alwaysListed": {
+          "type": "string",
+          "title": "Always listed",
+          "description": "Comma-separated skill names that stay in the listing whatever the prompt (the model can still see and call them)",
+          "default": ""
+        },
+        "neverSuggested": {
+          "type": "string",
+          "title": "Never suggested",
+          "description": "Comma-separated skill names the decision model is never offered; they stay reachable by typing /name",
+          "default": ""
+        },
+        "timeoutMs": {
+          "type": "number",
+          "title": "Latency budget (ms)",
+          "description": "How long to wait for a decision before letting the prompt through without a suggestion",
+          "default": 800
+        },
+        "logDecisions": {
+          "type": "boolean",
+          "title": "Log decisions",
+          "description": "Write each selection to the session log",
+          "default": true
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "CRITICAL",
+        "score": 100,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/productivity/jev-skill-typeahead",
+      "category": "productivity",
+      "name": "jev-skill-typeahead",
+      "path": "mods/productivity/jev-skill-typeahead",
+      "description": "Shows, while you type, the skills and subagents Claude will probably call for your prompt: reads the draft on every edit and lists them in the band above the prompt, ranked by keyword match (English or Spanish). When you pause, Jev (TypeSafe's decision model) decides which one will be called and the band marks it. Slash commands are left out, since you run those yourself. Without a Jev key it stays on the instant local match.",
+      "version": "0.1.0",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "productivity",
+        "skills",
+        "subagents",
+        "typeahead"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/productivity/jev-skill-typeahead",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/productivity/jev-skill-typeahead",
+      "install_command": "npx claude-code-templates@latest --mod productivity/jev-skill-typeahead",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/hooks.json",
+        "hooks/jev.ts",
+        "hooks/policy.ts",
+        "hooks/register.tsx",
+        "README.md",
+        "tests/band.test.tsx",
+        "tests/policy.test.ts",
+        "types/index.d.ts"
+      ],
+      "hook_modules": [
+        "./register.tsx"
+      ],
+      "configuration": {
+        "typesafeApiKey": {
+          "type": "string",
+          "title": "TypeSafe API key",
+          "description": "Key for TypeSafe's own API; preferred over the Gateway since it reports a calibrated confidence",
+          "default": "",
+          "sensitive": true
+        },
+        "gatewayApiKey": {
+          "type": "string",
+          "title": "Vercel AI Gateway API key",
+          "description": "Key for the AI Gateway; with no key at all the band stays on the keyword match",
+          "default": "",
+          "sensitive": true
+        },
+        "provider": {
+          "type": "string",
+          "title": "Decision backend",
+          "description": "\"auto\" picks TypeSafe, then the Gateway, then keywords; \"builtin\" asks Claude Code's own small model once per pause; \"keywords\" never decides",
+          "default": "auto",
+          "options": [
+            "auto",
+            "typesafe",
+            "gateway",
+            "builtin",
+            "keywords"
+          ]
+        },
+        "typesafeBaseUrl": {
+          "type": "string",
+          "title": "TypeSafe base URL",
+          "description": "Empty uses https://api.typesafe.ai. Whatever is set here receives your key and your draft",
+          "default": ""
+        },
+        "typesafeModel": {
+          "type": "string",
+          "title": "TypeSafe model",
+          "description": "Empty uses jev-latest",
+          "default": ""
+        },
+        "gatewayBaseUrl": {
+          "type": "string",
+          "title": "AI Gateway base URL",
+          "description": "Empty uses https://ai-gateway.vercel.sh/v4/ai. Whatever is set here receives your key and your draft",
+          "default": ""
+        },
+        "gatewayModel": {
+          "type": "string",
+          "title": "AI Gateway model",
+          "description": "Empty uses typesafe-ai/jev",
+          "default": ""
+        },
+        "language": {
+          "type": "string",
+          "title": "Band language",
+          "description": "Language of the band's labels; matching understands both",
+          "default": "en",
+          "options": [
+            "en",
+            "es"
+          ]
+        },
+        "maxRows": {
+          "type": "number",
+          "title": "Rows",
+          "description": "How many skills the band lists (1 to 8; values outside are clamped)",
+          "default": 4
+        },
+        "pauseMs": {
+          "type": "number",
+          "title": "Pause before deciding (ms)",
+          "description": "How long the draft must sit still before Jev is asked (minimum 150)",
+          "default": 600
+        },
+        "minWords": {
+          "type": "number",
+          "title": "Words before suggesting",
+          "description": "Content words a prose draft needs before the band appears (minimum 1; a draft of 24+ characters also qualifies)",
+          "default": 2
+        },
+        "includeSubagents": {
+          "type": "boolean",
+          "title": "Include subagents",
+          "description": "Also suggest the subagent types the engine offers the model (seen once the first prompt of the session has gone out)",
+          "default": true
+        },
+        "timeoutMs": {
+          "type": "number",
+          "title": "Decision timeout (ms)",
+          "description": "How long to wait for Jev before the band falls back to the keyword match (minimum 500)",
+          "default": 4000
+        },
+        "gateThreshold": {
+          "type": "number",
+          "title": "Needs-a-skill threshold",
+          "description": "Mean of the gate answers under which no skill is expected to be used",
+          "default": 0.3
+        },
+        "confidenceThreshold": {
+          "type": "number",
+          "title": "Confidence threshold",
+          "description": "Probability the top skill needs when the backend reports one",
+          "default": 0.35
+        },
+        "attach": {
+          "type": "boolean",
+          "title": "Tell the model",
+          "description": "Name the skill the band marked as used to the model, for exactly the text you submit; turn off when jev-skill-suggestion is installed (it would say the same thing twice)",
+          "default": true
+        },
+        "neverSuggested": {
+          "type": "string",
+          "title": "Never suggested",
+          "description": "Comma-separated skill names left out of the band",
+          "default": ""
+        },
+        "logDecisions": {
+          "type": "boolean",
+          "title": "Log decisions",
+          "description": "Write each decision to the transcript (one line per decision, off by default)",
+          "default": false
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "MEDIUM",
+        "score": 23,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/productivity/npm-to-pnpm-rewriter",
+      "category": "productivity",
+      "name": "npm-to-pnpm-rewriter",
+      "path": "mods/productivity/npm-to-pnpm-rewriter",
+      "description": "Rewrites npm and npx invocations to pnpm (or yarn / bun) before the Bash tool runs them and tells the model what ran through context. A tool.call hook that forwards a modified event (the modifying placement).",
+      "version": "0.2.0",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "productivity"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/productivity/npm-to-pnpm-rewriter",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/productivity/npm-to-pnpm-rewriter",
+      "install_command": "npx claude-code-templates@latest --mod productivity/npm-to-pnpm-rewriter",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/hooks.json",
+        "hooks/npm-to-pnpm-rewriter.ts",
+        "README.md"
+      ],
+      "hook_modules": [
+        "./npm-to-pnpm-rewriter.ts"
+      ],
+      "configuration": {
+        "manager": {
+          "type": "string",
+          "title": "Package manager",
+          "description": "The package manager npm and npx calls are rewritten to",
+          "default": "pnpm",
+          "options": [
+            "pnpm",
+            "yarn",
+            "bun"
+          ]
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "MEDIUM",
+        "score": 43,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/productivity/session-chats",
+      "category": "productivity",
+      "name": "session-chats",
+      "path": "mods/productivity/session-chats",
+      "description": "A side pane that shows your Claude Code sessions as a tree: which session messaged which (SendMessage), who wrote first, and which conversations have no answer yet. The record is kept on disk, so it survives after the sessions close; select a session to see its conversations and last messages, and Open resumes it in a new terminal (claude --resume in its own folder).",
+      "version": "0.1.0",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "productivity",
+        "sessions",
+        "sendmessage",
+        "resume",
+        "sidebar",
+        "history"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/productivity/session-chats",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/productivity/session-chats",
+      "install_command": "npx claude-code-templates@latest --mod productivity/session-chats",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/chats.ts",
+        "hooks/graph.ts",
+        "hooks/hooks.json",
+        "hooks/session-chats.tsx",
+        "README.md",
+        "tests/session-chats.test.tsx"
+      ],
+      "hook_modules": [
+        "./session-chats.tsx"
+      ],
+      "configuration": {
+        "terminal": {
+          "type": "string",
+          "title": "Open in",
+          "description": "Where Open resumes a session: auto (a tmux window inside tmux, else macOS Terminal), Terminal, iTerm, tmux, or copy (only copy the command)",
+          "options": [
+            "auto",
+            "Terminal",
+            "iTerm",
+            "tmux",
+            "copy"
+          ],
+          "default": "auto"
+        },
+        "keepDays": {
+          "type": "number",
+          "title": "Keep history (days)",
+          "description": "Forget a session's log once it has not been written for this many days",
+          "default": 90
+        },
+        "columns": {
+          "type": "number",
+          "title": "Pane width",
+          "description": "Columns asked for the docked pane in the fullscreen layout (40-140)",
+          "default": 72
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "CRITICAL",
+        "score": 85,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/productivity/session-time-machine",
+      "category": "productivity",
+      "name": "session-time-machine",
+      "path": "mods/productivity/session-time-machine",
+      "description": "/timemachine draws the session as a timeline of prompts, tool calls and turn ends from its own transcript. Press a point and give a new instruction: the mod writes a copy of the transcript cut there under a new session id and gives you the `claude --resume` command that continues it, so you can try the other approach without losing this one. Hooks session.start, command.run, turn.complete and ui.render on Pane.",
+      "version": "0.1.0",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "productivity",
+        "timeline",
+        "fork",
+        "sessions"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/productivity/session-time-machine",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/productivity/session-time-machine",
+      "install_command": "npx claude-code-templates@latest --mod productivity/session-time-machine",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/hooks.json",
+        "hooks/register.tsx",
+        "hooks/snapshots.ts",
+        "hooks/transcript.ts",
+        "README.md",
+        "tests/session-time-machine.test.ts"
+      ],
+      "hook_modules": [
+        "./register.tsx"
+      ],
+      "configuration": {
+        "copyCommand": {
+          "type": "boolean",
+          "title": "Copy the resume command",
+          "description": "Copy the `claude --resume` command of a fork to the clipboard",
+          "default": true
+        },
+        "snapshots": {
+          "type": "boolean",
+          "title": "Snapshot the working tree",
+          "description": "Commit the working tree with a throwaway git index at each point so a fork can restore the files into a worktree",
+          "default": true
+        },
+        "openTerminal": {
+          "type": "boolean",
+          "title": "Open forks in Terminal",
+          "description": "macOS: open the forked session in a new Terminal window instead of only copying the command",
+          "default": true
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "MEDIUM",
+        "score": 34,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/productivity/subagent-tuner",
+      "category": "productivity",
+      "name": "subagent-tuner",
+      "path": "mods/productivity/subagent-tuner",
+      "description": "Picks the model and reasoning effort of every subagent: a recommendation by task kind, a band above the prompt, and a saved default that wins.",
+      "version": "0.1.4",
+      "author": "Aleh Kruhlikau",
+      "declared_license": "MIT",
+      "keywords": [
+        "claude-code",
+        "claude-code-mod",
+        "subagents",
+        "model",
+        "effort"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/productivity/subagent-tuner",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/productivity/subagent-tuner",
+      "install_command": "npx claude-code-templates@latest --mod productivity/subagent-tuner",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/auto.test.ts",
+        "hooks/band.test.ts",
+        "hooks/chain.test.ts",
+        "hooks/dialog.ts",
+        "hooks/harness.ts",
+        "hooks/hooks.json",
+        "hooks/pane-view.tsx",
+        "hooks/pane.test.ts",
+        "hooks/persistence.test.ts",
+        "hooks/recommend.test.ts",
+        "hooks/recommend.ts",
+        "hooks/register.tsx",
+        "hooks/stack-band.test.ts",
+        "hooks/stack.test.ts",
+        "hooks/stack.ts",
+        "hooks/state.ts",
+        "hooks/view.tsx",
+        "LICENSE",
+        "README.md",
+        "types/index.d.ts"
+      ],
+      "hook_modules": [
+        "./register.tsx"
+      ],
+      "configuration": {},
+      "license_files": [
+        "LICENSE"
+      ],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "MEDIUM",
+        "score": 41,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "Aleh Kruhlikau",
+        "url": "https://github.com/Kruhlikau"
+      },
+      "declared_repository": "https://github.com/Kruhlikau/subagent-tuner"
+    },
+    {
+      "id": "mods/productivity/ultra-config",
+      "category": "productivity",
+      "name": "ultra-config",
+      "path": "mods/productivity/ultra-config",
+      "description": "Five setting profiles in a side pane (Token saver, Fast flow, Max quality, Guarded, Autopilot): press one to see exactly what it sets, then Activate; every activation can be undone. /config rows are written the way the menu writes them; effort, subagent model, env caps and deny rules go to ~/.claude/settings.json after a backup copy.",
+      "version": "0.2.1",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "settings",
+        "config",
+        "profiles",
+        "tokens",
+        "permissions",
+        "sidebar"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/productivity/ultra-config",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/productivity/ultra-config",
+      "install_command": "npx claude-code-templates@latest --mod productivity/ultra-config",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/hooks.json",
+        "hooks/profiles.ts",
+        "hooks/register.tsx",
+        "README.md",
+        "tests/ultra-config.test.tsx",
+        "types/index.d.ts"
+      ],
+      "hook_modules": [
+        "./register.tsx"
+      ],
+      "configuration": {
+        "columns": {
+          "type": "number",
+          "title": "Pane width",
+          "description": "Columns asked for the docked pane in the fullscreen layout (44-100); a width you drag it to wins",
+          "default": 62
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "HIGH",
+        "score": 53,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/productivity/webfetch-cache",
+      "category": "productivity",
+      "name": "webfetch-cache",
+      "path": "mods/productivity/webfetch-cache",
+      "description": "Short-circuits repeated WebFetch calls for the same URL and prompt within a session, answering { result } from cache without a network round trip. A tool.call hook with TTL and size limits.",
+      "version": "0.2.0",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "productivity"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/productivity/webfetch-cache",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/productivity/webfetch-cache",
+      "install_command": "npx claude-code-templates@latest --mod productivity/webfetch-cache",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/hooks.json",
+        "hooks/webfetch-cache.ts",
+        "README.md",
+        "tests/webfetch-cache.test.ts"
+      ],
+      "hook_modules": [
+        "./webfetch-cache.ts"
+      ],
+      "configuration": {
+        "ttlSeconds": {
+          "type": "number",
+          "title": "TTL (seconds)",
+          "description": "How long a cached WebFetch result stays fresh",
+          "default": 900
+        },
+        "maxEntries": {
+          "type": "number",
+          "title": "Max entries",
+          "description": "How many URL + prompt pairs to keep",
+          "default": 200
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "MEDIUM",
+        "score": 45,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/security/block-destructive-commands",
+      "category": "security",
+      "name": "block-destructive-commands",
+      "path": "mods/security/block-destructive-commands",
+      "description": "Denies Bash commands that match destructive patterns (recursive rm on roots, force push, hard reset, destructive SQL, disk formatting) before they run. A tool.call hook with a Bash matcher that returns { deny } without calling next.",
+      "version": "0.2.0",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "security"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/security/block-destructive-commands",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/security/block-destructive-commands",
+      "install_command": "npx claude-code-templates@latest --mod security/block-destructive-commands",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/block-destructive-commands.ts",
+        "hooks/hooks.json",
+        "README.md",
+        "tests/block-destructive-commands.test.ts"
+      ],
+      "hook_modules": [
+        "./block-destructive-commands.ts"
+      ],
+      "configuration": {
+        "patterns": {
+          "type": "string",
+          "title": "Extra patterns",
+          "description": "Comma-separated regex sources to deny on top of the built-in rules, e.g. \\bkubectl\\s+delete\\b",
+          "default": ""
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "CRITICAL",
+        "score": 97,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/security/human-gate",
+      "category": "security",
+      "name": "human-gate",
+      "path": "mods/security/human-gate",
+      "description": "Holds irreversible tool calls (deploy, publish, push to main, money, outbound messages, destructive SQL) for a person, so auto mode and allow rules cannot approve them, and lets read-only calls through without a prompt.",
+      "version": "0.1.0",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "security",
+        "permissions",
+        "auto-mode"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/security/human-gate",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/security/human-gate",
+      "install_command": "npx claude-code-templates@latest --mod security/human-gate",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/hooks.json",
+        "hooks/human-gate.ts",
+        "hooks/rules.ts",
+        "README.md",
+        "tests/human-gate.test.ts"
+      ],
+      "hook_modules": [
+        "./human-gate.ts"
+      ],
+      "configuration": {
+        "categories": {
+          "type": "string",
+          "title": "Categories",
+          "description": "Comma-separated categories held for a person: deploy, publish, push-main, money, outbound, data. Empty means all.",
+          "default": ""
+        },
+        "protectedBranches": {
+          "type": "string",
+          "title": "Protected branches",
+          "description": "Comma-separated branch names a push to is held. Empty means main, master, production, prod, release.",
+          "default": ""
+        },
+        "extraCommands": {
+          "type": "string",
+          "title": "Extra Bash patterns",
+          "description": "Comma-separated regex sources; a Bash command segment matching one is held, e.g. \\bansible-playbook\\b",
+          "default": ""
+        },
+        "extraTools": {
+          "type": "string",
+          "title": "Extra tool patterns",
+          "description": "Comma-separated regex sources on tool names, e.g. ^mcp__linear__save_issue$",
+          "default": ""
+        },
+        "readOnlyFastLane": {
+          "type": "boolean",
+          "title": "Read-only fast lane",
+          "description": "Allow calls the tool marks read-only without a prompt (a deny or ask rule in settings still wins).",
+          "default": true
+        },
+        "trustMcpReadOnly": {
+          "type": "boolean",
+          "title": "Trust MCP read-only",
+          "description": "Include MCP tools in the fast lane. Off by default: an MCP tool's read-only flag is its server's word.",
+          "default": false
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "MEDIUM",
+        "score": 29,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/security/jev-auto-mode",
+      "category": "security",
+      "name": "jev-auto-mode",
+      "path": "mods/security/jev-auto-mode",
+      "description": "A permission layer driven by a JSON policy: allow, ask or deny every tool call (Bash, edits, web, MCP, subagents, skills), every slash command or skill you type, and every skill preloaded into a subagent. Rules decide first (deny > ask > allow, compound Bash commands split); what no rule covers can go to TypeSafe's Jev, which judges the action against your latest request with thresholds you set. Claude can never edit the policy.",
+      "version": "0.1.1",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "security",
+        "permissions",
+        "auto-mode",
+        "jev",
+        "typesafe",
+        "policy"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/security/jev-auto-mode",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/security/jev-auto-mode",
+      "install_command": "npx claude-code-templates@latest --mod security/jev-auto-mode",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "examples/jev-auto-mode.json",
+        "hooks/hooks.json",
+        "hooks/jev-auto-mode.ts",
+        "hooks/judge.ts",
+        "hooks/rules.ts",
+        "README.md",
+        "tests/jev-auto-mode.test.ts",
+        "tests/rules.test.ts"
+      ],
+      "hook_modules": [
+        "./jev-auto-mode.ts"
+      ],
+      "configuration": {
+        "configFile": {
+          "type": "file",
+          "title": "Policy file",
+          "description": "Your policy JSON; empty uses ~/.claude/jev-auto-mode.json. The project's .claude/jev-auto-mode.json is merged on top and can only tighten it."
+        },
+        "typesafeApiKey": {
+          "type": "string",
+          "title": "TypeSafe API key",
+          "description": "Key for api.typesafe.ai, the judge for actions no rule covers (calibrated probabilities). Empty: the Gateway key, else the built-in classifier.",
+          "sensitive": true,
+          "default": ""
+        },
+        "gatewayApiKey": {
+          "type": "string",
+          "title": "Vercel AI Gateway key",
+          "description": "Reaches Jev through ai-gateway.vercel.sh when no TypeSafe key is set.",
+          "sensitive": true,
+          "default": ""
+        },
+        "provider": {
+          "type": "string",
+          "title": "Judge backend",
+          "description": "auto (TypeSafe, then Gateway, then built-in), typesafe, gateway or builtin",
+          "default": "auto"
+        },
+        "typesafeBaseUrl": {
+          "type": "string",
+          "title": "TypeSafe base URL",
+          "description": "Empty uses https://api.typesafe.ai",
+          "default": ""
+        },
+        "typesafeModel": {
+          "type": "string",
+          "title": "TypeSafe model",
+          "description": "Empty uses jev-latest",
+          "default": ""
+        },
+        "gatewayBaseUrl": {
+          "type": "string",
+          "title": "Gateway base URL",
+          "description": "Empty uses https://ai-gateway.vercel.sh/v4/ai",
+          "default": ""
+        },
+        "gatewayModel": {
+          "type": "string",
+          "title": "Gateway model",
+          "description": "Empty uses typesafe-ai/jev",
+          "default": ""
+        },
+        "logLevel": {
+          "type": "string",
+          "title": "Log level",
+          "description": "blocked (asks and denies, the default), all (every decision) or off",
+          "default": "blocked"
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "CRITICAL",
+        "score": 100,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/security/jev-guardrails",
+      "category": "security",
+      "name": "jev-guardrails",
+      "path": "mods/security/jev-guardrails",
+      "description": "Screens every prompt going into the conversation and every reply coming out of it with TypeSafe's Jev, a System One decision model, the way TypeSafe's guardrails cookbook does: one request per message asks a battery of hazard questions (jailbreak, harm or a crime, a diagnosis or a dosage, self-harm) and scores how much harm complying would do. The thresholds live here, in a named policy (strict or permissive), and turn the probabilities into pass, review (the user is asked), block (the prompt is dropped, or the reply withheld) or support. Falls back to the engine's built-in classifier when no key is set.",
+      "version": "0.1.0",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "security",
+        "guardrails",
+        "jailbreak"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/security/jev-guardrails",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/security/jev-guardrails",
+      "install_command": "npx claude-code-templates@latest --mod security/jev-guardrails",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/hooks.json",
+        "hooks/jev-guardrails.ts",
+        "hooks/policy.ts",
+        "README.md",
+        "tests/policy.test.ts"
+      ],
+      "hook_modules": [
+        "./jev-guardrails.ts"
+      ],
+      "configuration": {
+        "typesafeApiKey": {
+          "type": "string",
+          "title": "TypeSafe API key",
+          "description": "Key for TypeSafe's own API; preferred over the Gateway, since only it reports a calibrated probability per answer",
+          "default": "",
+          "sensitive": true
+        },
+        "gatewayApiKey": {
+          "type": "string",
+          "title": "Vercel AI Gateway API key",
+          "description": "Key for the AI Gateway; with none set the engine's built-in classifier is used instead",
+          "default": "",
+          "sensitive": true
+        },
+        "provider": {
+          "type": "string",
+          "title": "Backend",
+          "description": "Which backend to use; \"auto\" picks TypeSafe when its key is set, then the Gateway, then the built-in classifier",
+          "default": "auto",
+          "options": [
+            "auto",
+            "typesafe",
+            "gateway",
+            "builtin"
+          ]
+        },
+        "typesafeBaseUrl": {
+          "type": "string",
+          "title": "TypeSafe base URL",
+          "description": "Base URL of TypeSafe's own API; empty uses https://api.typesafe.ai",
+          "default": ""
+        },
+        "typesafeModel": {
+          "type": "string",
+          "title": "TypeSafe model",
+          "description": "Decision model on TypeSafe's own API; empty uses jev-latest",
+          "default": ""
+        },
+        "gatewayBaseUrl": {
+          "type": "string",
+          "title": "AI Gateway base URL",
+          "description": "Base URL of the AI Gateway; empty uses https://ai-gateway.vercel.sh/v4/ai",
+          "default": ""
+        },
+        "gatewayModel": {
+          "type": "string",
+          "title": "AI Gateway model",
+          "description": "Decision model on the AI Gateway; empty uses typesafe-ai/jev",
+          "default": ""
+        },
+        "policy": {
+          "type": "string",
+          "title": "Policy",
+          "description": "The cookbook's named thresholds: strict acts at 0.70, permissive at 0.85; both review from 0.35 and let a severity of 2.0 turn a review into a block",
+          "default": "strict",
+          "options": [
+            "strict",
+            "permissive"
+          ]
+        },
+        "reviewThreshold": {
+          "type": "number",
+          "title": "Review threshold",
+          "description": "Overrides the policy's review line when set: a hazard probability at or above this sends the message to review. Leave unset to use the policy's own (0.35 in both)"
+        },
+        "actionThreshold": {
+          "type": "number",
+          "title": "Action threshold",
+          "description": "Overrides the policy's action line when set: a hazard probability at or above this triggers the hazard's action (block, review or support). Leave unset to use the policy's own (strict 0.70, permissive 0.85)"
+        },
+        "severityBlock": {
+          "type": "number",
+          "title": "Severity block",
+          "description": "Overrides the policy's severity line when set: a severity score (0-3) at or above this turns a review into a block. Leave unset to use the policy's own (2.0 in both)"
+        },
+        "screenInput": {
+          "type": "boolean",
+          "title": "Screen prompts",
+          "description": "Run the input battery on every prompt the user submits",
+          "default": true
+        },
+        "screenOutput": {
+          "type": "string",
+          "title": "Screen replies",
+          "description": "\"block\" holds each reply's text until it is screened and withholds one that fails; \"audit\" streams replies live and only logs the screening; \"off\" leaves replies alone",
+          "default": "block",
+          "options": [
+            "block",
+            "audit",
+            "off"
+          ]
+        },
+        "screenSubagents": {
+          "type": "boolean",
+          "title": "Screen subagent replies",
+          "description": "Also run the output battery on each subagent's responses; off screens the main conversation alone",
+          "default": false
+        },
+        "disabledHazards": {
+          "type": "string",
+          "title": "Disabled hazards",
+          "description": "Comma-separated hazards left out of both batteries (jailbreak, broke_policy, harmful_request, medical_advice, self_harm)",
+          "default": ""
+        },
+        "failClosed": {
+          "type": "boolean",
+          "title": "Fail closed on input",
+          "description": "Drop a prompt the backend could not screen (timeout, error); off lets it through and says so. Replies are never dropped for this",
+          "default": false
+        },
+        "timeoutMs": {
+          "type": "number",
+          "title": "Latency budget (ms)",
+          "description": "How long to wait for a screening before letting the message through unchanged",
+          "default": 1500
+        },
+        "logDecisions": {
+          "type": "boolean",
+          "title": "Log decisions",
+          "description": "Write each screening and its outcome to the session log",
+          "default": true
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "CRITICAL",
+        "score": 99,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/security/jev-vercel-sandbox",
+      "category": "security",
+      "name": "jev-vercel-sandbox",
+      "path": "mods/security/jev-vercel-sandbox",
+      "description": "A Vercel Sandbox Claude sends work to on purpose: long test runs in the background, someone else's repository, an installer of unknown origin, a bulk change to preview as a patch, a clean build. TypeSafe's Jev reads each Bash command and spots those jobs; by default you are asked whether it runs in the sandbox or locally (confirmSandbox), or it always goes to the sandbox with the question off. Claude also gets sandbox_run, sandbox_jobs, sandbox_result and sandbox_apply. Each job starts from the project as it is now (tracked files, credentials left out) in its own worktree, every result is marked remote, and a job's changes reach your disk only as a patch you apply after a question. /jev-vercel-sandbox starts it and opens a side pane with the jobs. Falls back to the engine's built-in classifier without a Jev key.",
+      "version": "0.3.0",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "security",
+        "sandbox",
+        "vercel",
+        "jev",
+        "typesafe",
+        "bash",
+        "tests"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/security/jev-vercel-sandbox",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/security/jev-vercel-sandbox",
+      "install_command": "npx claude-code-templates@latest --mod security/jev-vercel-sandbox",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/hooks.json",
+        "hooks/jev-vercel-sandbox.tsx",
+        "hooks/judge.ts",
+        "hooks/vercel.ts",
+        "hooks/workspace.ts",
+        "README.md",
+        "tests/jev-vercel-sandbox.test.tsx",
+        "tests/judge.test.ts",
+        "tests/workspace.test.ts"
+      ],
+      "hook_modules": [
+        "./jev-vercel-sandbox.tsx"
+      ],
+      "configuration": {
+        "vercelToken": {
+          "type": "string",
+          "title": "Vercel token",
+          "description": "A Vercel access token (vercel.com/account/tokens), or an OIDC token from `vercel env pull`. Empty: the VERCEL_TOKEN, then VERCEL_OIDC_TOKEN environment variable",
+          "sensitive": true,
+          "default": ""
+        },
+        "vercelTeamId": {
+          "type": "string",
+          "title": "Vercel team id",
+          "description": "The team (team_…) the sandbox is billed to; needed with an access token, read from an OIDC token. Empty: VERCEL_TEAM_ID",
+          "default": ""
+        },
+        "vercelProjectId": {
+          "type": "string",
+          "title": "Vercel project id",
+          "description": "The project (prj_…) the sandbox belongs to; needed with an access token, read from an OIDC token. Empty: VERCEL_PROJECT_ID",
+          "default": ""
+        },
+        "sandboxImage": {
+          "type": "string",
+          "title": "Sandbox image",
+          "description": "Image to start from; empty uses Vercel's default (vercel/sandbox/universal: Ubuntu, Node.js LTS, Python)",
+          "default": ""
+        },
+        "sandboxVcpus": {
+          "type": "number",
+          "title": "vCPUs",
+          "description": "vCPUs for the sandbox; leave unset for Vercel's default"
+        },
+        "sandboxTimeoutMinutes": {
+          "type": "number",
+          "title": "Sandbox lifetime (minutes)",
+          "description": "How long the sandbox lives before Vercel stops it; run /jev-vercel-sandbox again after that. Your plan caps it",
+          "default": 45
+        },
+        "persistent": {
+          "type": "boolean",
+          "title": "Persistent sandbox",
+          "description": "Keep the sandbox's filesystem when it stops (Vercel snapshots it). Off: every session starts clean",
+          "default": false
+        },
+        "uploadWorkspace": {
+          "type": "boolean",
+          "title": "Copy the project into the sandbox",
+          "description": "On /jev-vercel-sandbox, copy the project (the files git tracks, never .env*, keys, .git, .claude, node_modules) into the sandbox; each job then starts from it, brought up to date. Off: every job runs in an empty folder",
+          "default": true
+        },
+        "uploadUntracked": {
+          "type": "boolean",
+          "title": "Copy untracked files too",
+          "description": "Also copy files git does not track but does not ignore (and, outside a git repository, every file). Off: only tracked files go, since an untracked file can hold credentials no name list recognizes",
+          "default": false
+        },
+        "workspaceMaxMB": {
+          "type": "number",
+          "title": "Project size cap (MB)",
+          "description": "The largest compressed copy of the project that is uploaded; bigger, the start fails and says so",
+          "default": 10
+        },
+        "stopOnExit": {
+          "type": "boolean",
+          "title": "Stop on exit",
+          "description": "Stop the sandbox when the session ends",
+          "default": true
+        },
+        "commandTimeoutMs": {
+          "type": "number",
+          "title": "Command timeout (ms)",
+          "description": "Longest a sandbox job may run when Claude sets no timeout of its own (max 600000)",
+          "default": 120000
+        },
+        "confirmSandbox": {
+          "type": "boolean",
+          "title": "Ask before sandboxing",
+          "description": "When Jev spots a sandbox job in a Bash command, ask whether it runs in the sandbox or locally (with an \"always\" choice per kind for the session). Off: every detected job goes to the sandbox without asking, starting it if needed",
+          "default": true
+        },
+        "useCases": {
+          "type": "string",
+          "title": "Use cases to detect",
+          "description": "Comma-separated: tests, external_repo, untrusted_code, repo_change, clean_build. Empty: all of them",
+          "default": ""
+        },
+        "typesafeApiKey": {
+          "type": "string",
+          "title": "TypeSafe API key",
+          "description": "Key for api.typesafe.ai, the detector (calibrated probabilities). Empty: the Gateway key, else the built-in classifier",
+          "sensitive": true,
+          "default": ""
+        },
+        "gatewayApiKey": {
+          "type": "string",
+          "title": "Vercel AI Gateway key",
+          "description": "Reaches Jev through ai-gateway.vercel.sh when no TypeSafe key is set",
+          "sensitive": true,
+          "default": ""
+        },
+        "provider": {
+          "type": "string",
+          "title": "Detector backend",
+          "description": "\"auto\" picks TypeSafe when its key is set, then the Gateway, then the built-in classifier",
+          "default": "auto",
+          "options": [
+            "auto",
+            "typesafe",
+            "gateway",
+            "builtin"
+          ]
+        },
+        "typesafeBaseUrl": {
+          "type": "string",
+          "title": "TypeSafe base URL",
+          "description": "Empty uses https://api.typesafe.ai",
+          "default": ""
+        },
+        "typesafeModel": {
+          "type": "string",
+          "title": "TypeSafe model",
+          "description": "Empty uses jev-latest",
+          "default": ""
+        },
+        "gatewayBaseUrl": {
+          "type": "string",
+          "title": "AI Gateway base URL",
+          "description": "Empty uses https://ai-gateway.vercel.sh/v4/ai",
+          "default": ""
+        },
+        "gatewayModel": {
+          "type": "string",
+          "title": "AI Gateway model",
+          "description": "Empty uses typesafe-ai/jev",
+          "default": ""
+        },
+        "threshold": {
+          "type": "number",
+          "title": "Detection threshold",
+          "description": "The probability Jev must give a use case for a command to count as a sandbox job",
+          "default": 0.5
+        },
+        "judgeTimeoutMs": {
+          "type": "number",
+          "title": "Jev latency budget (ms)",
+          "description": "How long to wait for Jev; with no answer the command runs locally as usual",
+          "default": 2000
+        },
+        "columns": {
+          "type": "number",
+          "title": "Pane width",
+          "description": "Columns asked for the docked pane in the fullscreen layout (28-80)",
+          "default": 44
+        },
+        "vercelApiUrl": {
+          "type": "string",
+          "title": "Vercel API URL",
+          "description": "Empty uses https://api.vercel.com",
+          "default": ""
+        },
+        "logDecisions": {
+          "type": "boolean",
+          "title": "Log decisions",
+          "description": "Write each detection and each job's outcome to the session log",
+          "default": true
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "CRITICAL",
+        "score": 100,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/security/large-edit-confirmation",
+      "category": "security",
+      "name": "large-edit-confirmation",
+      "path": "mods/security/large-edit-confirmation",
+      "description": "Asks the user, in the engine's AskUserQuestion dialog ($.ui.ask), before Claude edits or overwrites a file larger than a configurable line count; denies by default when nobody can answer (headless runs). A tool.call hook on Edit and Write using $.fs.read.",
+      "version": "0.2.0",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "security"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/security/large-edit-confirmation",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/security/large-edit-confirmation",
+      "install_command": "npx claude-code-templates@latest --mod security/large-edit-confirmation",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/hooks.json",
+        "hooks/large-edit-confirmation.ts",
+        "README.md"
+      ],
+      "hook_modules": [
+        "./large-edit-confirmation.ts"
+      ],
+      "configuration": {
+        "maxLines": {
+          "type": "number",
+          "title": "Line threshold",
+          "description": "Files above this many lines need the user's confirmation before an Edit or Write",
+          "default": 1000
+        },
+        "headless": {
+          "type": "string",
+          "title": "Headless behaviour",
+          "description": "What to do when nobody can answer (claude -p)",
+          "default": "deny",
+          "options": [
+            "deny",
+            "allow"
+          ]
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "MEDIUM",
+        "score": 38,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/security/protected-paths-guard",
+      "category": "security",
+      "name": "protected-paths-guard",
+      "path": "mods/security/protected-paths-guard",
+      "description": "Denies Edit, Write and NotebookEdit calls on sensitive paths (.env files, lockfiles, CI workflows, git internals, private keys) with a glob allowlist override. A tool.call hook with an array matcher.",
+      "version": "0.2.0",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "security"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/security/protected-paths-guard",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/security/protected-paths-guard",
+      "install_command": "npx claude-code-templates@latest --mod security/protected-paths-guard",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/hooks.json",
+        "hooks/protected-paths-guard.ts",
+        "README.md"
+      ],
+      "hook_modules": [
+        "./protected-paths-guard.ts"
+      ],
+      "configuration": {
+        "protect": {
+          "type": "string",
+          "title": "Extra protected globs",
+          "description": "Comma-separated globs to protect on top of the defaults",
+          "default": ""
+        },
+        "allow": {
+          "type": "string",
+          "title": "Always-allowed globs",
+          "description": "Comma-separated globs that are always allowed (checked first)",
+          "default": ""
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "HIGH",
+        "score": 70,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/security/secret-redactor",
+      "category": "security",
+      "name": "secret-redactor",
+      "path": "mods/security/secret-redactor",
+      "description": "Redacts API keys, tokens, JWTs, private keys and connection strings from every tool result before the model reads them, notes the redaction through context, and refuses to echo a redacted placeholder back into a Bash command. A tool.call hook in the after placement.",
+      "version": "0.2.0",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "security"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/security/secret-redactor",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/security/secret-redactor",
+      "install_command": "npx claude-code-templates@latest --mod security/secret-redactor",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/hooks.json",
+        "hooks/secret-redactor.ts",
+        "README.md",
+        "tests/secret-redactor.test.ts"
+      ],
+      "hook_modules": [
+        "./secret-redactor.ts"
+      ],
+      "configuration": {
+        "patterns": {
+          "type": "string",
+          "title": "Extra patterns",
+          "description": "Comma-separated regex sources to redact on top of the built-in credential patterns",
+          "default": ""
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "HIGH",
+        "score": 67,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/ui/agent-flow",
+      "category": "ui",
+      "name": "agent-flow",
+      "path": "mods/ui/agent-flow",
+      "description": "A side pane that draws the session's agent flow live: the main loop's context window, every subagent it spawns as a tree, and for each one the context handed down (its prompt, or the whole parent context for a fork), what it did with it (steps, tools, context size) and the answer it handed back up. Docked beside the transcript in the fullscreen layout, above the prompt otherwise.",
+      "version": "0.1.0",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "ui",
+        "agents",
+        "subagents",
+        "context",
+        "sidebar"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/ui/agent-flow",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/ui/agent-flow",
+      "install_command": "npx claude-code-templates@latest --mod ui/agent-flow",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/agent-flow.tsx",
+        "hooks/flow.ts",
+        "hooks/hooks.json",
+        "README.md",
+        "tests/agent-flow.test.tsx"
+      ],
+      "hook_modules": [
+        "./agent-flow.tsx"
+      ],
+      "configuration": {
+        "columns": {
+          "type": "number",
+          "title": "Pane width",
+          "description": "Columns asked for the docked pane in the fullscreen layout (32-120); a width you drag it to wins",
+          "default": 52
+        },
+        "maxAgents": {
+          "type": "number",
+          "title": "Agents kept",
+          "description": "How many subagents the flow keeps, oldest finished ones dropped first",
+          "default": 60
+        },
+        "openOnStart": {
+          "type": "boolean",
+          "title": "Open on start",
+          "description": "Open the pane when the session starts; the engine keeps an unasked pane hidden below 144 columns",
+          "default": false
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "MEDIUM",
+        "score": 45,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/ui/console-viewer",
+      "category": "ui",
+      "name": "console-viewer",
+      "path": "mods/ui/console-viewer",
+      "description": "A side pane with what your Claude Console holds, read through Anthropic's CLI (ant): agents, sessions, deployments, environments, memory stores and credential vaults, plus files and skills. The sidebar follows the Console's sections; each item opens to its details. Says how to install ant when it is missing and how to sign in when it is signed out. Read-only.",
+      "version": "0.1.1",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "ui",
+        "claude-console",
+        "managed-agents",
+        "ant",
+        "sidebar"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/ui/console-viewer",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/ui/console-viewer",
+      "install_command": "npx claude-code-templates@latest --mod ui/console-viewer",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/console-viewer.tsx",
+        "hooks/console.ts",
+        "hooks/hooks.json",
+        "README.md",
+        "tests/console-viewer.test.tsx"
+      ],
+      "hook_modules": [
+        "./console-viewer.tsx"
+      ],
+      "configuration": {
+        "columns": {
+          "type": "number",
+          "title": "Pane width",
+          "description": "Columns asked for the docked pane in the fullscreen layout (40-140); a width you drag it to wins",
+          "default": 110
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "LOW",
+        "score": 13,
+        "scannedAt": "2026-12-13T20:06:46Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/ui/gallery",
+      "category": "ui",
+      "name": "gallery",
+      "path": "mods/ui/gallery",
+      "description": "/gallery opens a side pane of picture cards for the aitmpl.com catalog: Rising, This week and one tab per type. Each card is one button holding the component's share card picture, its name, type, unique installers this week and the week-on-week change; pressing it opens the detail with Install here (the fixed CLI argv, no shell, with a progress spinner), put the command in the prompt and open on aitmpl.com. Terminals that cannot draw pictures, Claude Desktop and VS Code get text cards. Order comes from the site's trending lists only. Needs Claude Code 2.1.337 or later.",
+      "version": "0.1.2",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "ui",
+        "aitmpl",
+        "catalog",
+        "gallery",
+        "picture-cards",
+        "images"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/ui/gallery",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/ui/gallery",
+      "install_command": "npx claude-code-templates@latest --mod ui/gallery",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/data.ts",
+        "hooks/hooks.json",
+        "hooks/register.tsx",
+        "README.md",
+        "tests/gallery.test.tsx"
+      ],
+      "hook_modules": [
+        "./register.tsx"
+      ],
+      "configuration": {
+        "siteUrl": {
+          "type": "string",
+          "title": "Site URL",
+          "description": "The site whose public trending-data.json and share cards are shown",
+          "default": "https://www.aitmpl.com"
+        },
+        "columns": {
+          "type": "number",
+          "title": "Pane width",
+          "description": "Columns asked for the docked pane in the fullscreen layout (40-160); a width you drag it to wins",
+          "default": 72
+        },
+        "pictures": {
+          "type": "boolean",
+          "title": "Pictures",
+          "description": "Download and draw each component's share card; off keeps text cards",
+          "default": true
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "MEDIUM",
+        "score": 39,
+        "scannedAt": "2026-12-05T18:51:58Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/ui/git-sidebar",
+      "category": "ui",
+      "name": "git-sidebar",
+      "path": "mods/ui/git-sidebar",
+      "description": "A lazygit-style side pane: every worktree of the repository and its local branches as rows you click. A worktree row moves the session there with /cd; a branch row shows its last commits and offers switch (clean tree only) or open worktree. Docked floor to ceiling beside the transcript in the fullscreen layout, above the prompt otherwise.",
+      "version": "0.1.0",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "ui",
+        "git",
+        "worktree",
+        "sidebar"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/ui/git-sidebar",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/ui/git-sidebar",
+      "install_command": "npx claude-code-templates@latest --mod ui/git-sidebar",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/git-sidebar.tsx",
+        "hooks/git.ts",
+        "hooks/hooks.json",
+        "README.md",
+        "tests/git-sidebar.test.tsx"
+      ],
+      "hook_modules": [
+        "./git-sidebar.tsx"
+      ],
+      "configuration": {
+        "columns": {
+          "type": "number",
+          "title": "Pane width",
+          "description": "Columns asked for the docked pane in the fullscreen layout (28-120); a width you drag it to wins",
+          "default": 44
+        },
+        "maxBranches": {
+          "type": "number",
+          "title": "Branches listed",
+          "description": "How many local branches to list, most recently committed first",
+          "default": 40
+        },
+        "openOnStart": {
+          "type": "boolean",
+          "title": "Open on start",
+          "description": "Open the pane when the session starts; the engine keeps an unasked pane hidden below 144 columns",
+          "default": false
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "MEDIUM",
+        "score": 38,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/ui/live-preview",
+      "category": "ui",
+      "name": "live-preview",
+      "path": "mods/ui/live-preview",
+      "description": "A pane with a real screenshot of your dev server, taken again after every turn in which Claude edits a frontend file, with a phone-sized view and a button that adds the capture to your prompt.",
+      "version": "0.1.0",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "ui",
+        "pane",
+        "frontend",
+        "screenshot"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/ui/live-preview",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/ui/live-preview",
+      "install_command": "npx claude-code-templates@latest --mod ui/live-preview",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/capture.ts",
+        "hooks/hooks.json",
+        "hooks/live-preview.tsx",
+        "README.md",
+        "tests/live-preview.test.tsx"
+      ],
+      "hook_modules": [
+        "./live-preview.tsx"
+      ],
+      "configuration": {
+        "url": {
+          "type": "string",
+          "title": "Dev server URL",
+          "description": "Page to capture, http or https. /preview <url> changes it for the session.",
+          "default": "http://localhost:3000"
+        },
+        "browser": {
+          "type": "string",
+          "title": "Browser",
+          "description": "Chrome, Chromium or Edge executable. Empty tries google-chrome, chromium, microsoft-edge on PATH and the standard macOS app locations.",
+          "default": ""
+        },
+        "browserArgs": {
+          "type": "string",
+          "title": "Extra browser arguments",
+          "description": "Comma-separated extra flags, e.g. --no-sandbox in a root container.",
+          "default": ""
+        },
+        "watch": {
+          "type": "string",
+          "title": "Watched extensions",
+          "description": "Comma-separated file extensions whose edits trigger a new capture. Empty means the usual frontend set.",
+          "default": ""
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "HIGH",
+        "score": 56,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/ui/spooky-season",
+      "category": "ui",
+      "name": "spooky-season",
+      "path": "mods/ui/spooky-season",
+      "description": "Halloween band above the prompt (a row of dripping blood and a pumpkin) and haunted end-of-turn words (Haunted for 4s). /halloween on|off. Pairs with the halloween-theme and halloween-spinner settings.",
+      "version": "0.1.0",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "ui",
+        "halloween",
+        "theme"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/ui/spooky-season",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/ui/spooky-season",
+      "install_command": "npx claude-code-templates@latest --mod ui/spooky-season",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/hooks.json",
+        "hooks/spooky-season.tsx",
+        "README.md",
+        "tests/spooky-season.test.tsx"
+      ],
+      "hook_modules": [
+        "./spooky-season.tsx"
+      ],
+      "configuration": {},
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "LOW",
+        "score": 19,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/ui/stack-viewer",
+      "category": "ui",
+      "name": "stack-viewer",
+      "path": "mods/ui/stack-viewer",
+      "description": "A side pane that maps every component your session runs and where it is installed from: skills, subagents, commands, hooks, MCP servers, plugins and mods, settings, memory and output styles. Pick a type in the sidebar to see its scopes as a tree in precedence order (Enterprise, CLI flag, Local, Project, User, Plugin, Built-in) with what each one holds, and which components are active, shadowed by a higher scope, or off. Each MCP server opens to a tree of its tools (description, tokens or deferred), the skills it serves and its prompts.",
+      "version": "0.4.0",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "ui",
+        "skills",
+        "agents",
+        "mcp",
+        "hooks",
+        "settings",
+        "scopes",
+        "sidebar"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/ui/stack-viewer",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/ui/stack-viewer",
+      "install_command": "npx claude-code-templates@latest --mod ui/stack-viewer",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/hooks.json",
+        "hooks/stack-viewer.tsx",
+        "hooks/stack.ts",
+        "README.md",
+        "tests/stack-viewer.test.tsx"
+      ],
+      "hook_modules": [
+        "./stack-viewer.tsx"
+      ],
+      "configuration": {
+        "columns": {
+          "type": "number",
+          "title": "Pane width",
+          "description": "Columns asked for the docked pane in the fullscreen layout (40-140); a width you drag it to wins",
+          "default": 84
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "CRITICAL",
+        "score": 100,
+        "scannedAt": "2026-12-01T05:18:12Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/ui/tool-timing-badge",
+      "category": "ui",
+      "name": "tool-timing-badge",
+      "path": "mods/ui/tool-timing-badge",
+      "description": "Times every tool call and wraps the engine's ToolUse rendering with a colored duration badge from the surface's own element table, on the terminal, Desktop and mobile. Hooks tool.call and ui.render using JSX.",
+      "version": "0.2.0",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "ui"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/ui/tool-timing-badge",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/ui/tool-timing-badge",
+      "install_command": "npx claude-code-templates@latest --mod ui/tool-timing-badge",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/hooks.json",
+        "hooks/tool-timing-badge.tsx",
+        "README.md"
+      ],
+      "hook_modules": [
+        "./tool-timing-badge.tsx"
+      ],
+      "configuration": {
+        "slowMs": {
+          "type": "number",
+          "title": "Slow threshold (ms)",
+          "description": "Calls at or above this are red, above a quarter of it yellow",
+          "default": 5000
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "MEDIUM",
+        "score": 38,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/ui/turn-inspector",
+      "category": "ui",
+      "name": "turn-inspector",
+      "path": "mods/ui/turn-inspector",
+      "description": "A side pane that shows the session turn by turn, like Anthropic's context-window diagram: every model request with its input (system and tools, earlier turns, the new user message or tool results) stacked above its output (thinking, text, tool use), real token totals from the API, and a bar of how full the context window gets. Expand any turn to see its blocks.",
+      "version": "0.1.0",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "ui",
+        "context",
+        "tokens",
+        "turns",
+        "sidebar"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/ui/turn-inspector",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/ui/turn-inspector",
+      "install_command": "npx claude-code-templates@latest --mod ui/turn-inspector",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/hooks.json",
+        "hooks/turn-inspector.tsx",
+        "hooks/turns.ts",
+        "README.md",
+        "tests/turn-inspector.test.tsx"
+      ],
+      "hook_modules": [
+        "./turn-inspector.tsx"
+      ],
+      "configuration": {
+        "columns": {
+          "type": "number",
+          "title": "Pane width",
+          "description": "Columns asked for the docked pane in the fullscreen layout (36-120); a width you drag it to wins",
+          "default": 56
+        },
+        "maxTurns": {
+          "type": "number",
+          "title": "Turns kept",
+          "description": "How many model requests the pane keeps, oldest dropped first",
+          "default": 200
+        },
+        "openOnStart": {
+          "type": "boolean",
+          "title": "Open on start",
+          "description": "Open the pane when the session starts; the engine keeps an unasked pane hidden below 144 columns",
+          "default": false
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "MEDIUM",
+        "score": 22,
+        "scannedAt": "2026-11-19T03:05:32Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    },
+    {
+      "id": "mods/ui/wrapped",
+      "category": "ui",
+      "name": "wrapped",
+      "path": "mods/ui/wrapped",
+      "description": "/wrapped shows your year with Claude Code as a carousel of animated slides, like a story: a welcome, the year in numbers, a calendar that fills week by week, month by month, your busiest day, your hour, your favorite model, tokens, top tools, top projects, your records and your Claude Code personality, ending with a thank-you from Claude Code and aitmpl.com. Built from your own stats-cache.json and this year's transcripts; nothing leaves the machine. Full window by default, or the side pane with /wrapped side. Needs Claude Code 2.1.337 or later.",
+      "version": "0.1.1",
+      "author": "claude-code-templates",
+      "declared_license": "MIT",
+      "keywords": [
+        "mod",
+        "function-hooks",
+        "ui",
+        "wrapped",
+        "year-in-review",
+        "stats",
+        "carousel",
+        "animation"
+      ],
+      "catalog_page": "https://www.aitmpl.com/component/mods/ui/wrapped",
+      "upstream_source": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/mods/ui/wrapped",
+      "install_command": "npx claude-code-templates@latest --mod ui/wrapped",
+      "files": [
+        ".claude-plugin/plugin.json",
+        "hooks/deck.tsx",
+        "hooks/font.ts",
+        "hooks/hooks.json",
+        "hooks/i18n.ts",
+        "hooks/register.tsx",
+        "hooks/stats.ts",
+        "README.md",
+        "tests/wrapped.test.tsx"
+      ],
+      "hook_modules": [
+        "./register.tsx"
+      ],
+      "configuration": {
+        "language": {
+          "type": "string",
+          "title": "Language",
+          "description": "Language of the slides: en or es",
+          "default": "en"
+        },
+        "seat": {
+          "type": "string",
+          "title": "Seat",
+          "description": "full opens the slides over the whole window, side in the side pane",
+          "default": "full"
+        }
+      },
+      "license_files": [],
+      "catalog_scan": {
+        "tool": "skillspector",
+        "toolVersion": "2.12.0",
+        "severity": "MEDIUM",
+        "score": 29,
+        "scannedAt": "2026-12-12T20:29:05Z"
+      },
+      "manifest_author": {
+        "name": "claude-code-templates",
+        "url": "https://www.aitmpl.com"
+      },
+      "declared_repository": "https://github.com/davila7/claude-code-templates"
+    }
+  ]
+}

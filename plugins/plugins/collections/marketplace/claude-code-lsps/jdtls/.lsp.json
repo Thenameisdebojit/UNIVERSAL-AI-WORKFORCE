@@ -1,0 +1,24 @@
+{
+    "java": {
+        "command": "jdtls",
+        "args": [],
+        "extensionToLanguage": {
+            ".java": "java"
+        },
+        "transport": "stdio",
+        "initializationOptions": {
+            "settings": {
+                "java": {
+                    "maven": {
+                        "downloadSources": true,
+                        "downloadJavadoc": true
+                    }
+                }
+            }
+        },
+        "settings": {},
+        "startupTimeout": 300000,
+        "shutdownTimeout": 15000,
+        "maxRestarts": 100
+    }
+}

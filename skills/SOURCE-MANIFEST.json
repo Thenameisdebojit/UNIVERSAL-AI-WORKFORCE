@@ -1,0 +1,890 @@
+{
+  "repository": "https://github.com/davila7/claude-code-templates",
+  "revision": "744d10fc89807f522da9a49f6f4c7a61f5f96afd",
+  "category_tree": "3f56cb8e6cc5e2b24cd0ee0a34b7dd8caae523ca",
+  "source_file_count": 126,
+  "files": [
+    {
+      "path": "skills/enterprise-communication/backend-to-frontend-handoff-docs/README.md",
+      "source": "cli-tool/components/skills/enterprise-communication/backend-to-frontend-handoff-docs/README.md",
+      "git_blob_sha": "5147aa2e60c014796011e036fb1c752bf07a33e0",
+      "size": 8861,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/backend-to-frontend-handoff-docs/SKILL.md",
+      "source": "cli-tool/components/skills/enterprise-communication/backend-to-frontend-handoff-docs/SKILL.md",
+      "git_blob_sha": "faac6deae23181932ac60da2d94e30a1e7f735fa",
+      "size": 5252,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/brand-guidelines/LICENSE.txt",
+      "source": "cli-tool/components/skills/enterprise-communication/brand-guidelines/LICENSE.txt",
+      "git_blob_sha": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+      "size": 11345,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/brand-guidelines/SKILL.md",
+      "source": "cli-tool/components/skills/enterprise-communication/brand-guidelines/SKILL.md",
+      "git_blob_sha": "47c72c607bdb5dd81bdea5de2b5e4f3992a5fd59",
+      "size": 2235,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/capa-officer/SKILL.md",
+      "source": "cli-tool/components/skills/enterprise-communication/capa-officer/SKILL.md",
+      "git_blob_sha": "3d5e97ab0ca846a6ac7d5cade83568bb47289296",
+      "size": 8320,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/capa-officer/assets/example_asset.txt",
+      "source": "cli-tool/components/skills/enterprise-communication/capa-officer/assets/example_asset.txt",
+      "git_blob_sha": "d0ac20404fd641da1fa01160917f42bdccf4c512",
+      "size": 865,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/capa-officer/references/api_reference.md",
+      "source": "cli-tool/components/skills/enterprise-communication/capa-officer/references/api_reference.md",
+      "git_blob_sha": "56b6fbff9e69948f26ff29d6e9593c8a27032f4a",
+      "size": 963,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/capa-officer/scripts/example.py",
+      "source": "cli-tool/components/skills/enterprise-communication/capa-officer/scripts/example.py",
+      "git_blob_sha": "abeb8c25e5f2471d188ad877dfe378c2a8459822",
+      "size": 583,
+      "mode": "100755"
+    },
+    {
+      "path": "skills/enterprise-communication/daily-meeting-update/README.md",
+      "source": "cli-tool/components/skills/enterprise-communication/daily-meeting-update/README.md",
+      "git_blob_sha": "4f50a423136dce9de0007b3f685a313dca1fb736",
+      "size": 7533,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/daily-meeting-update/SKILL.md",
+      "source": "cli-tool/components/skills/enterprise-communication/daily-meeting-update/SKILL.md",
+      "git_blob_sha": "190b0702d226c00a591fb6c25f027f4370eec676",
+      "size": 12589,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/daily-meeting-update/scripts/claude_digest.py",
+      "source": "cli-tool/components/skills/enterprise-communication/daily-meeting-update/scripts/claude_digest.py",
+      "git_blob_sha": "41e4721ccaff7e0cb88408b5d825db7605a5e6a3",
+      "size": 10692,
+      "mode": "100755"
+    },
+    {
+      "path": "skills/enterprise-communication/data-privacy-compliance/SKILL.md",
+      "source": "cli-tool/components/skills/enterprise-communication/data-privacy-compliance/SKILL.md",
+      "git_blob_sha": "1c02bb8b4a222a64615a975d621da221cf180651",
+      "size": 17421,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/difficult-workplace-conversations/README.md",
+      "source": "cli-tool/components/skills/enterprise-communication/difficult-workplace-conversations/README.md",
+      "git_blob_sha": "1443557f281c6f49105507cab39a0cf3a6aee2d7",
+      "size": 9260,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/difficult-workplace-conversations/SKILL.md",
+      "source": "cli-tool/components/skills/enterprise-communication/difficult-workplace-conversations/SKILL.md",
+      "git_blob_sha": "be42193f5f4617554acdd744c34e33430c991660",
+      "size": 7277,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/difficult-workplace-conversations/references/conversation-framework.md",
+      "source": "cli-tool/components/skills/enterprise-communication/difficult-workplace-conversations/references/conversation-framework.md",
+      "git_blob_sha": "0dc572794f804b75d85fe8ca881525b069f4cfb1",
+      "size": 9460,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/difficult-workplace-conversations/references/delivery-scripts.md",
+      "source": "cli-tool/components/skills/enterprise-communication/difficult-workplace-conversations/references/delivery-scripts.md",
+      "git_blob_sha": "6be5721625738aa8a3d8adaec42bbf1736dfaea0",
+      "size": 8854,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/difficult-workplace-conversations/references/emotional-regulation.md",
+      "source": "cli-tool/components/skills/enterprise-communication/difficult-workplace-conversations/references/emotional-regulation.md",
+      "git_blob_sha": "e4373df7f7bd859d7d0684ad2de24d04c8b0c2a8",
+      "size": 8812,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/difficult-workplace-conversations/references/preparation-template.md",
+      "source": "cli-tool/components/skills/enterprise-communication/difficult-workplace-conversations/references/preparation-template.md",
+      "git_blob_sha": "fe2c95085a8128124eeb7b111bc87ccc88517a8a",
+      "size": 7357,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/discord-bot-architect/SKILL.md",
+      "source": "cli-tool/components/skills/enterprise-communication/discord-bot-architect/SKILL.md",
+      "git_blob_sha": "bf23467ee25dfba0391fb0c05fdb36d1f939d2f0",
+      "size": 8183,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/email-composer/SKILL.md",
+      "source": "cli-tool/components/skills/enterprise-communication/email-composer/SKILL.md",
+      "git_blob_sha": "5b49a1ba08ddf4be5ee3bb5e29ecaf51a839d257",
+      "size": 6813,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/excel-analysis/SKILL.md",
+      "source": "cli-tool/components/skills/enterprise-communication/excel-analysis/SKILL.md",
+      "git_blob_sha": "7c9b4a183a1dbdd3623aee5c0c78fdb50c6e064a",
+      "size": 5166,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/fda-consultant-specialist/SKILL.md",
+      "source": "cli-tool/components/skills/enterprise-communication/fda-consultant-specialist/SKILL.md",
+      "git_blob_sha": "a3fef7b1c7f7cf450eccc1fb5ac18ac539c534ab",
+      "size": 11190,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/fda-consultant-specialist/assets/example_asset.txt",
+      "source": "cli-tool/components/skills/enterprise-communication/fda-consultant-specialist/assets/example_asset.txt",
+      "git_blob_sha": "d0ac20404fd641da1fa01160917f42bdccf4c512",
+      "size": 865,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/fda-consultant-specialist/references/api_reference.md",
+      "source": "cli-tool/components/skills/enterprise-communication/fda-consultant-specialist/references/api_reference.md",
+      "git_blob_sha": "762f37c0fadb491c71b644427d2fd612f92fedd5",
+      "size": 976,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/fda-consultant-specialist/scripts/example.py",
+      "source": "cli-tool/components/skills/enterprise-communication/fda-consultant-specialist/scripts/example.py",
+      "git_blob_sha": "71fdf950bdd7848c0072cfe3a50f4eef471ce149",
+      "size": 609,
+      "mode": "100755"
+    },
+    {
+      "path": "skills/enterprise-communication/feedback-mastery/README.md",
+      "source": "cli-tool/components/skills/enterprise-communication/feedback-mastery/README.md",
+      "git_blob_sha": "14b65310a35d6ae40b26c36874c0135863c8b972",
+      "size": 9924,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/feedback-mastery/SKILL.md",
+      "source": "cli-tool/components/skills/enterprise-communication/feedback-mastery/SKILL.md",
+      "git_blob_sha": "4f2c6adb3af9fe9e22b72967979be0971845a333",
+      "size": 11541,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/feedback-mastery/references/difficult-conversation-scripts.md",
+      "source": "cli-tool/components/skills/enterprise-communication/feedback-mastery/references/difficult-conversation-scripts.md",
+      "git_blob_sha": "ff5c66af5e5cd5852247398f7bf529d0ccbc5403",
+      "size": 10232,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/feedback-mastery/references/expectation-alignment.md",
+      "source": "cli-tool/components/skills/enterprise-communication/feedback-mastery/references/expectation-alignment.md",
+      "git_blob_sha": "cd05885476a9aef19be848c21f95911492cf3e9e",
+      "size": 8398,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/feedback-mastery/references/feedback-sbi-model.md",
+      "source": "cli-tool/components/skills/enterprise-communication/feedback-mastery/references/feedback-sbi-model.md",
+      "git_blob_sha": "6d53bcb552038ac1bcb8fe4ed529b87151263b0b",
+      "size": 8623,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/frontend-to-backend-requirements/README.md",
+      "source": "cli-tool/components/skills/enterprise-communication/frontend-to-backend-requirements/README.md",
+      "git_blob_sha": "e49ca7751ecc7428c4203c46922d8f5c61853ddf",
+      "size": 5170,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/frontend-to-backend-requirements/SKILL.md",
+      "source": "cli-tool/components/skills/enterprise-communication/frontend-to-backend-requirements/SKILL.md",
+      "git_blob_sha": "09352d3b900ef551bce8c4a5df80eb9b386091c6",
+      "size": 5663,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/gdpr-dsgvo-expert/SKILL.md",
+      "source": "cli-tool/components/skills/enterprise-communication/gdpr-dsgvo-expert/SKILL.md",
+      "git_blob_sha": "83fb476332c20bbdf92cd715645ac0de6ef663cb",
+      "size": 12796,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/gdpr-dsgvo-expert/assets/example_asset.txt",
+      "source": "cli-tool/components/skills/enterprise-communication/gdpr-dsgvo-expert/assets/example_asset.txt",
+      "git_blob_sha": "d0ac20404fd641da1fa01160917f42bdccf4c512",
+      "size": 865,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/gdpr-dsgvo-expert/references/api_reference.md",
+      "source": "cli-tool/components/skills/enterprise-communication/gdpr-dsgvo-expert/references/api_reference.md",
+      "git_blob_sha": "8a6d7a83a976b15eb3147169c2381979b34ffbaa",
+      "size": 968,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/gdpr-dsgvo-expert/scripts/example.py",
+      "source": "cli-tool/components/skills/enterprise-communication/gdpr-dsgvo-expert/scripts/example.py",
+      "git_blob_sha": "99f734ec1ecf13ccd2a5111080b59d09cc0f72e2",
+      "size": 593,
+      "mode": "100755"
+    },
+    {
+      "path": "skills/enterprise-communication/information-security-manager-iso27001/SKILL.md",
+      "source": "cli-tool/components/skills/enterprise-communication/information-security-manager-iso27001/SKILL.md",
+      "git_blob_sha": "dcd6e396797f516f57da668f3b78c798dc9cfd4a",
+      "size": 11953,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/information-security-manager-iso27001/assets/example_asset.txt",
+      "source": "cli-tool/components/skills/enterprise-communication/information-security-manager-iso27001/assets/example_asset.txt",
+      "git_blob_sha": "d0ac20404fd641da1fa01160917f42bdccf4c512",
+      "size": 865,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/information-security-manager-iso27001/references/api_reference.md",
+      "source": "cli-tool/components/skills/enterprise-communication/information-security-manager-iso27001/references/api_reference.md",
+      "git_blob_sha": "27759c0fb4623a12596644fccf6318e4ba5e8641",
+      "size": 988,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/information-security-manager-iso27001/scripts/example.py",
+      "source": "cli-tool/components/skills/enterprise-communication/information-security-manager-iso27001/scripts/example.py",
+      "git_blob_sha": "208fd8fe7ded09923550c047179c34c67f14a658",
+      "size": 633,
+      "mode": "100755"
+    },
+    {
+      "path": "skills/enterprise-communication/internal-comms-anthropic/LICENSE.txt",
+      "source": "cli-tool/components/skills/enterprise-communication/internal-comms-anthropic/LICENSE.txt",
+      "git_blob_sha": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
+      "size": 11357,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/internal-comms-anthropic/SKILL.md",
+      "source": "cli-tool/components/skills/enterprise-communication/internal-comms-anthropic/SKILL.md",
+      "git_blob_sha": "7feda24b2a81c5bbd724fc5010ff022b27caaa18",
+      "size": 1521,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/internal-comms-anthropic/examples/3p-updates.md",
+      "source": "cli-tool/components/skills/enterprise-communication/internal-comms-anthropic/examples/3p-updates.md",
+      "git_blob_sha": "5329bfbf3b47035946a3995dd63025799b582f8c",
+      "size": 3274,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/internal-comms-anthropic/examples/company-newsletter.md",
+      "source": "cli-tool/components/skills/enterprise-communication/internal-comms-anthropic/examples/company-newsletter.md",
+      "git_blob_sha": "4997a072b62ed7f65a9fd113903db3d9eba34b98",
+      "size": 3295,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/internal-comms-anthropic/examples/faq-answers.md",
+      "source": "cli-tool/components/skills/enterprise-communication/internal-comms-anthropic/examples/faq-answers.md",
+      "git_blob_sha": "395262a860636434593cd3c3da258000231ea4f6",
+      "size": 2366,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/internal-comms-anthropic/examples/general-comms.md",
+      "source": "cli-tool/components/skills/enterprise-communication/internal-comms-anthropic/examples/general-comms.md",
+      "git_blob_sha": "0ea977018ca8167d39bfc9adb253f80336819578",
+      "size": 602,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/internal-comms-community/LICENSE.txt",
+      "source": "cli-tool/components/skills/enterprise-communication/internal-comms-community/LICENSE.txt",
+      "git_blob_sha": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
+      "size": 11357,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/internal-comms-community/SKILL.md",
+      "source": "cli-tool/components/skills/enterprise-communication/internal-comms-community/SKILL.md",
+      "git_blob_sha": "a6a2984a3571ee36c94dc871c9ba153a30a7395f",
+      "size": 1521,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/internal-comms/LICENSE.txt",
+      "source": "cli-tool/components/skills/enterprise-communication/internal-comms/LICENSE.txt",
+      "git_blob_sha": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+      "size": 11345,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/internal-comms/SKILL.md",
+      "source": "cli-tool/components/skills/enterprise-communication/internal-comms/SKILL.md",
+      "git_blob_sha": "56ea935b74f371bfeb4c7d3c19d5139df866e73b",
+      "size": 1511,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/internal-comms/examples/3p-updates.md",
+      "source": "cli-tool/components/skills/enterprise-communication/internal-comms/examples/3p-updates.md",
+      "git_blob_sha": "5329bfbf3b47035946a3995dd63025799b582f8c",
+      "size": 3274,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/internal-comms/examples/company-newsletter.md",
+      "source": "cli-tool/components/skills/enterprise-communication/internal-comms/examples/company-newsletter.md",
+      "git_blob_sha": "4997a072b62ed7f65a9fd113903db3d9eba34b98",
+      "size": 3295,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/internal-comms/examples/faq-answers.md",
+      "source": "cli-tool/components/skills/enterprise-communication/internal-comms/examples/faq-answers.md",
+      "git_blob_sha": "395262a860636434593cd3c3da258000231ea4f6",
+      "size": 2366,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/internal-comms/examples/general-comms.md",
+      "source": "cli-tool/components/skills/enterprise-communication/internal-comms/examples/general-comms.md",
+      "git_blob_sha": "0ea977018ca8167d39bfc9adb253f80336819578",
+      "size": 602,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/isms-audit-expert/SKILL.md",
+      "source": "cli-tool/components/skills/enterprise-communication/isms-audit-expert/SKILL.md",
+      "git_blob_sha": "7e6af6a2a2bd20bb0f77cce5b3345f41a1d341c3",
+      "size": 12922,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/isms-audit-expert/assets/example_asset.txt",
+      "source": "cli-tool/components/skills/enterprise-communication/isms-audit-expert/assets/example_asset.txt",
+      "git_blob_sha": "d0ac20404fd641da1fa01160917f42bdccf4c512",
+      "size": 865,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/isms-audit-expert/references/api_reference.md",
+      "source": "cli-tool/components/skills/enterprise-communication/isms-audit-expert/references/api_reference.md",
+      "git_blob_sha": "326e6f35df58268d1e7bfbea68fce424ac2355f3",
+      "size": 968,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/isms-audit-expert/scripts/example.py",
+      "source": "cli-tool/components/skills/enterprise-communication/isms-audit-expert/scripts/example.py",
+      "git_blob_sha": "53176c05a90763ba58e293dec9001ce1f9e9cbb5",
+      "size": 593,
+      "mode": "100755"
+    },
+    {
+      "path": "skills/enterprise-communication/mdr-745-specialist/SKILL.md",
+      "source": "cli-tool/components/skills/enterprise-communication/mdr-745-specialist/SKILL.md",
+      "git_blob_sha": "8041c43361e13ceac1b3cdcc21aea097e27a3b1e",
+      "size": 8778,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/mdr-745-specialist/assets/example_asset.txt",
+      "source": "cli-tool/components/skills/enterprise-communication/mdr-745-specialist/assets/example_asset.txt",
+      "git_blob_sha": "d0ac20404fd641da1fa01160917f42bdccf4c512",
+      "size": 865,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/mdr-745-specialist/references/api_reference.md",
+      "source": "cli-tool/components/skills/enterprise-communication/mdr-745-specialist/references/api_reference.md",
+      "git_blob_sha": "0b931844b872c191cf9c6c45b97c5927ced61620",
+      "size": 969,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/mdr-745-specialist/scripts/example.py",
+      "source": "cli-tool/components/skills/enterprise-communication/mdr-745-specialist/scripts/example.py",
+      "git_blob_sha": "890b3fd531095d9641e74775bb5e2818c0c32b8d",
+      "size": 595,
+      "mode": "100755"
+    },
+    {
+      "path": "skills/enterprise-communication/professional-communication/README.md",
+      "source": "cli-tool/components/skills/enterprise-communication/professional-communication/README.md",
+      "git_blob_sha": "4b74368a983228a9c0f7a2443e344e281c31da19",
+      "size": 6609,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/professional-communication/SKILL.md",
+      "source": "cli-tool/components/skills/enterprise-communication/professional-communication/SKILL.md",
+      "git_blob_sha": "d8b50a2d9d28afb2a567db5dcd68ce4f35446044",
+      "size": 9008,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/professional-communication/references/email-templates.md",
+      "source": "cli-tool/components/skills/enterprise-communication/professional-communication/references/email-templates.md",
+      "git_blob_sha": "d851f55b2af99a803eee62af7f9d339290ee4a94",
+      "size": 5783,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/professional-communication/references/jargon-simplification.md",
+      "source": "cli-tool/components/skills/enterprise-communication/professional-communication/references/jargon-simplification.md",
+      "git_blob_sha": "16456ce51291751e346470812c094c8ce4e14077",
+      "size": 8071,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/professional-communication/references/meeting-structures.md",
+      "source": "cli-tool/components/skills/enterprise-communication/professional-communication/references/meeting-structures.md",
+      "git_blob_sha": "48b058deb946411335bf500cbd8999bbeba72f36",
+      "size": 8834,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/professional-communication/references/remote-async-communication.md",
+      "source": "cli-tool/components/skills/enterprise-communication/professional-communication/references/remote-async-communication.md",
+      "git_blob_sha": "2705a085bf88435d38c8b65c7e5bb324ce51c6e2",
+      "size": 8075,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/qms-audit-expert/SKILL.md",
+      "source": "cli-tool/components/skills/enterprise-communication/qms-audit-expert/SKILL.md",
+      "git_blob_sha": "3be2aeb42df32dd01bfba33cd727d96823b81639",
+      "size": 11064,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/qms-audit-expert/assets/example_asset.txt",
+      "source": "cli-tool/components/skills/enterprise-communication/qms-audit-expert/assets/example_asset.txt",
+      "git_blob_sha": "d0ac20404fd641da1fa01160917f42bdccf4c512",
+      "size": 865,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/qms-audit-expert/references/api_reference.md",
+      "source": "cli-tool/components/skills/enterprise-communication/qms-audit-expert/references/api_reference.md",
+      "git_blob_sha": "ab76926e6aaf73f84af97511570631bb22051959",
+      "size": 967,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/qms-audit-expert/scripts/example.py",
+      "source": "cli-tool/components/skills/enterprise-communication/qms-audit-expert/scripts/example.py",
+      "git_blob_sha": "223c0b0e4da913ca7058659a269106454e0ea17a",
+      "size": 591,
+      "mode": "100755"
+    },
+    {
+      "path": "skills/enterprise-communication/quality-documentation-manager/SKILL.md",
+      "source": "cli-tool/components/skills/enterprise-communication/quality-documentation-manager/SKILL.md",
+      "git_blob_sha": "d00189b05d44ac4fd89e110cbc77f0f1d342095e",
+      "size": 13421,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/quality-documentation-manager/assets/example_asset.txt",
+      "source": "cli-tool/components/skills/enterprise-communication/quality-documentation-manager/assets/example_asset.txt",
+      "git_blob_sha": "d0ac20404fd641da1fa01160917f42bdccf4c512",
+      "size": 865,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/quality-documentation-manager/references/api_reference.md",
+      "source": "cli-tool/components/skills/enterprise-communication/quality-documentation-manager/references/api_reference.md",
+      "git_blob_sha": "bf7ecf94abe8eabaf36112e77bb35641552ff025",
+      "size": 980,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/quality-documentation-manager/scripts/example.py",
+      "source": "cli-tool/components/skills/enterprise-communication/quality-documentation-manager/scripts/example.py",
+      "git_blob_sha": "e8e403b6aa9cdee1b6c755ddd4d5ad2cb7118266",
+      "size": 617,
+      "mode": "100755"
+    },
+    {
+      "path": "skills/enterprise-communication/quality-manager-qmr/SKILL.md",
+      "source": "cli-tool/components/skills/enterprise-communication/quality-manager-qmr/SKILL.md",
+      "git_blob_sha": "2d4b7b939fabb1ca98a824832ee5101ba49c3d69",
+      "size": 10002,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/quality-manager-qmr/assets/example_asset.txt",
+      "source": "cli-tool/components/skills/enterprise-communication/quality-manager-qmr/assets/example_asset.txt",
+      "git_blob_sha": "d0ac20404fd641da1fa01160917f42bdccf4c512",
+      "size": 865,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/quality-manager-qmr/references/api_reference.md",
+      "source": "cli-tool/components/skills/enterprise-communication/quality-manager-qmr/references/api_reference.md",
+      "git_blob_sha": "c62ccd91abe746320fa256933b218ecc367ce16e",
+      "size": 970,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/quality-manager-qmr/scripts/example.py",
+      "source": "cli-tool/components/skills/enterprise-communication/quality-manager-qmr/scripts/example.py",
+      "git_blob_sha": "0551a60af9fa012666017338d01b0b250bb038ff",
+      "size": 597,
+      "mode": "100755"
+    },
+    {
+      "path": "skills/enterprise-communication/quality-manager-qms-iso13485/SKILL.md",
+      "source": "cli-tool/components/skills/enterprise-communication/quality-manager-qms-iso13485/SKILL.md",
+      "git_blob_sha": "1f342909330f75f2a61f4ba3046acc899cad1fbd",
+      "size": 7587,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/quality-manager-qms-iso13485/assets/example_asset.txt",
+      "source": "cli-tool/components/skills/enterprise-communication/quality-manager-qms-iso13485/assets/example_asset.txt",
+      "git_blob_sha": "d0ac20404fd641da1fa01160917f42bdccf4c512",
+      "size": 865,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/quality-manager-qms-iso13485/references/api_reference.md",
+      "source": "cli-tool/components/skills/enterprise-communication/quality-manager-qms-iso13485/references/api_reference.md",
+      "git_blob_sha": "f7cee725a65130d7ed35205eab6a910df407ac1e",
+      "size": 979,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/quality-manager-qms-iso13485/scripts/example.py",
+      "source": "cli-tool/components/skills/enterprise-communication/quality-manager-qms-iso13485/scripts/example.py",
+      "git_blob_sha": "33c7f6767e0b7eada0ecef0c525b443fb82c8539",
+      "size": 615,
+      "mode": "100755"
+    },
+    {
+      "path": "skills/enterprise-communication/regulatory-affairs-head/SKILL.md",
+      "source": "cli-tool/components/skills/enterprise-communication/regulatory-affairs-head/SKILL.md",
+      "git_blob_sha": "7d2eaa09637d2f51d4f6f749a13bf5549632a93a",
+      "size": 5308,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/regulatory-affairs-head/assets/example_asset.txt",
+      "source": "cli-tool/components/skills/enterprise-communication/regulatory-affairs-head/assets/example_asset.txt",
+      "git_blob_sha": "d0ac20404fd641da1fa01160917f42bdccf4c512",
+      "size": 865,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/regulatory-affairs-head/references/eu-mdr-submission-guide.md",
+      "source": "cli-tool/components/skills/enterprise-communication/regulatory-affairs-head/references/eu-mdr-submission-guide.md",
+      "git_blob_sha": "458d6ece1a3d39aada8f535ab128f87d3d8733ab",
+      "size": 3272,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/regulatory-affairs-head/references/fda-submission-guide.md",
+      "source": "cli-tool/components/skills/enterprise-communication/regulatory-affairs-head/references/fda-submission-guide.md",
+      "git_blob_sha": "203e303ff315663caa09f78357360e47d0bfffec",
+      "size": 3931,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/regulatory-affairs-head/scripts/regulatory_tracker.py",
+      "source": "cli-tool/components/skills/enterprise-communication/regulatory-affairs-head/scripts/regulatory_tracker.py",
+      "git_blob_sha": "6938259850f28909820193916b40d13241f513a8",
+      "size": 8223,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/risk-management-specialist/SKILL.md",
+      "source": "cli-tool/components/skills/enterprise-communication/risk-management-specialist/SKILL.md",
+      "git_blob_sha": "c41223e783dd82443957f777fa83c03fbeb16229",
+      "size": 10260,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/risk-management-specialist/assets/example_asset.txt",
+      "source": "cli-tool/components/skills/enterprise-communication/risk-management-specialist/assets/example_asset.txt",
+      "git_blob_sha": "d0ac20404fd641da1fa01160917f42bdccf4c512",
+      "size": 865,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/risk-management-specialist/references/api_reference.md",
+      "source": "cli-tool/components/skills/enterprise-communication/risk-management-specialist/references/api_reference.md",
+      "git_blob_sha": "a2c821a9a70330b4035b4bdd2c86daa35651a432",
+      "size": 977,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/risk-management-specialist/scripts/example.py",
+      "source": "cli-tool/components/skills/enterprise-communication/risk-management-specialist/scripts/example.py",
+      "git_blob_sha": "a6218fcddfe5741daa8bed2bd1b35638d736cbb3",
+      "size": 611,
+      "mode": "100755"
+    },
+    {
+      "path": "skills/enterprise-communication/session-handoff/README.md",
+      "source": "cli-tool/components/skills/enterprise-communication/session-handoff/README.md",
+      "git_blob_sha": "5580efd6bea9504f8df341026ed047b33a539e45",
+      "size": 7033,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/session-handoff/SKILL.md",
+      "source": "cli-tool/components/skills/enterprise-communication/session-handoff/SKILL.md",
+      "git_blob_sha": "1d61d970431fdbebc7c1a952351af8fa7cca1f8b",
+      "size": 6307,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/session-handoff/evals/model-expectations.md",
+      "source": "cli-tool/components/skills/enterprise-communication/session-handoff/evals/model-expectations.md",
+      "git_blob_sha": "cf5a5591dcdd997b066e19d3cbd09629e2493126",
+      "size": 5757,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/session-handoff/evals/results-opus-baseline.md",
+      "source": "cli-tool/components/skills/enterprise-communication/session-handoff/evals/results-opus-baseline.md",
+      "git_blob_sha": "10e22d3d785349cc9cba468b212bd72f7352d6e7",
+      "size": 2704,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/session-handoff/evals/setup_test_env.py",
+      "source": "cli-tool/components/skills/enterprise-communication/session-handoff/evals/setup_test_env.py",
+      "git_blob_sha": "43b07d0c58c0c6f780f3fa12789ac540d8c7f512",
+      "size": 10293,
+      "mode": "100755"
+    },
+    {
+      "path": "skills/enterprise-communication/session-handoff/evals/test-scenarios.md",
+      "source": "cli-tool/components/skills/enterprise-communication/session-handoff/evals/test-scenarios.md",
+      "git_blob_sha": "4a9f4e2cb7e68cddef3342f250284189ebb1e0f1",
+      "size": 5306,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/session-handoff/references/handoff-template.md",
+      "source": "cli-tool/components/skills/enterprise-communication/session-handoff/references/handoff-template.md",
+      "git_blob_sha": "a9470d883ff01eb68aa49cc2087e03a942409635",
+      "size": 3963,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/session-handoff/references/resume-checklist.md",
+      "source": "cli-tool/components/skills/enterprise-communication/session-handoff/references/resume-checklist.md",
+      "git_blob_sha": "c23803ced28aea4d5df56c4fc43879c0ef9f4ed1",
+      "size": 2782,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/session-handoff/scripts/check_staleness.py",
+      "source": "cli-tool/components/skills/enterprise-communication/session-handoff/scripts/check_staleness.py",
+      "git_blob_sha": "dec4e11265d0abd2d8ec934e27cc7e215c8809e5",
+      "size": 13721,
+      "mode": "100755"
+    },
+    {
+      "path": "skills/enterprise-communication/session-handoff/scripts/create_handoff.py",
+      "source": "cli-tool/components/skills/enterprise-communication/session-handoff/scripts/create_handoff.py",
+      "git_blob_sha": "39ffb9dc46a0b203aceb993ce02ce992f944c82e",
+      "size": 10666,
+      "mode": "100755"
+    },
+    {
+      "path": "skills/enterprise-communication/session-handoff/scripts/list_handoffs.py",
+      "source": "cli-tool/components/skills/enterprise-communication/session-handoff/scripts/list_handoffs.py",
+      "git_blob_sha": "3f3856998050625fb62b53def088d1929408416c",
+      "size": 3813,
+      "mode": "100755"
+    },
+    {
+      "path": "skills/enterprise-communication/session-handoff/scripts/validate_handoff.py",
+      "source": "cli-tool/components/skills/enterprise-communication/session-handoff/scripts/validate_handoff.py",
+      "git_blob_sha": "ad1e3c16e8ce9e25a94826bcf402ebd90cc34663",
+      "size": 10821,
+      "mode": "100755"
+    },
+    {
+      "path": "skills/enterprise-communication/slack-bot-builder/SKILL.md",
+      "source": "cli-tool/components/skills/enterprise-communication/slack-bot-builder/SKILL.md",
+      "git_blob_sha": "c09e4753a4f564f16dc9673213b14ff4202ca1e0",
+      "size": 8791,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/slack-gif-creator/LICENSE.txt",
+      "source": "cli-tool/components/skills/enterprise-communication/slack-gif-creator/LICENSE.txt",
+      "git_blob_sha": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+      "size": 11345,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/slack-gif-creator/SKILL.md",
+      "source": "cli-tool/components/skills/enterprise-communication/slack-gif-creator/SKILL.md",
+      "git_blob_sha": "16660d8ceb77af47986bba1c9176c2ff3f287a91",
+      "size": 7841,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/slack-gif-creator/core/easing.py",
+      "source": "cli-tool/components/skills/enterprise-communication/slack-gif-creator/core/easing.py",
+      "git_blob_sha": "772fa830235dac37ba995ee66778111f59c2ee31",
+      "size": 6265,
+      "mode": "100755"
+    },
+    {
+      "path": "skills/enterprise-communication/slack-gif-creator/core/frame_composer.py",
+      "source": "cli-tool/components/skills/enterprise-communication/slack-gif-creator/core/frame_composer.py",
+      "git_blob_sha": "1afe434811bd4a8a1bdb4df7961147f2c9afd130",
+      "size": 4548,
+      "mode": "100755"
+    },
+    {
+      "path": "skills/enterprise-communication/slack-gif-creator/core/gif_builder.py",
+      "source": "cli-tool/components/skills/enterprise-communication/slack-gif-creator/core/gif_builder.py",
+      "git_blob_sha": "5759f144fe3cef50f3dfd3b8911e612e80099cea",
+      "size": 9847,
+      "mode": "100755"
+    },
+    {
+      "path": "skills/enterprise-communication/slack-gif-creator/core/validators.py",
+      "source": "cli-tool/components/skills/enterprise-communication/slack-gif-creator/core/validators.py",
+      "git_blob_sha": "a6f5bdf28ddd0a9613f2e076e37d940e03ad997c",
+      "size": 3785,
+      "mode": "100755"
+    },
+    {
+      "path": "skills/enterprise-communication/slack-gif-creator/requirements.txt",
+      "source": "cli-tool/components/skills/enterprise-communication/slack-gif-creator/requirements.txt",
+      "git_blob_sha": "8bc4493e9163cb513d4be38ab9fe5c1ff763e0d7",
+      "size": 66,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/telegram-bot-builder/SKILL.md",
+      "source": "cli-tool/components/skills/enterprise-communication/telegram-bot-builder/SKILL.md",
+      "git_blob_sha": "fc55a1aa17542e1c5cf019b6f5133edf6a3c7baa",
+      "size": 6051,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/telegram-mini-app/SKILL.md",
+      "source": "cli-tool/components/skills/enterprise-communication/telegram-mini-app/SKILL.md",
+      "git_blob_sha": "5de38243c026dcb78e1ee78a804bc29752a0683b",
+      "size": 6180,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/twilio-communications/SKILL.md",
+      "source": "cli-tool/components/skills/enterprise-communication/twilio-communications/SKILL.md",
+      "git_blob_sha": "1c3decaadb3c75f5f2c1d50fd5aa675dcdedbb94",
+      "size": 9018,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/writing-clearly-and-concisely/README.md",
+      "source": "cli-tool/components/skills/enterprise-communication/writing-clearly-and-concisely/README.md",
+      "git_blob_sha": "07a2470f40507430c65c418072c33ddb7b3e4af5",
+      "size": 5853,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/writing-clearly-and-concisely/SKILL.md",
+      "source": "cli-tool/components/skills/enterprise-communication/writing-clearly-and-concisely/SKILL.md",
+      "git_blob_sha": "215c9b290db4bccb1cf2f247f8e16ae2c5838f97",
+      "size": 3768,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/writing-clearly-and-concisely/elements-of-style/01-introductory.md",
+      "source": "cli-tool/components/skills/enterprise-communication/writing-clearly-and-concisely/elements-of-style/01-introductory.md",
+      "git_blob_sha": "6896b3a026148dffaf828394a4a03596a7e42f91",
+      "size": 303,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/writing-clearly-and-concisely/elements-of-style/02-elementary-rules-of-usage.md",
+      "source": "cli-tool/components/skills/enterprise-communication/writing-clearly-and-concisely/elements-of-style/02-elementary-rules-of-usage.md",
+      "git_blob_sha": "194e591ca6e1a041ba01ae8538b88f7f8678e8f1",
+      "size": 12161,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/writing-clearly-and-concisely/elements-of-style/03-elementary-principles-of-composition.md",
+      "source": "cli-tool/components/skills/enterprise-communication/writing-clearly-and-concisely/elements-of-style/03-elementary-principles-of-composition.md",
+      "git_blob_sha": "42dd60017601232d457b451a5823a234601b9614",
+      "size": 33622,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/writing-clearly-and-concisely/elements-of-style/04-a-few-matters-of-form.md",
+      "source": "cli-tool/components/skills/enterprise-communication/writing-clearly-and-concisely/elements-of-style/04-a-few-matters-of-form.md",
+      "git_blob_sha": "bad4a9c7c48d3786446b474868b2b5b63331b5e9",
+      "size": 4918,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/writing-clearly-and-concisely/elements-of-style/05-words-and-expressions-commonly-misused.md",
+      "source": "cli-tool/components/skills/enterprise-communication/writing-clearly-and-concisely/elements-of-style/05-words-and-expressions-commonly-misused.md",
+      "git_blob_sha": "fa4e2dc4e63a2209f30bdb86dd1758a864b32a7c",
+      "size": 22310,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/enterprise-communication/writing-clearly-and-concisely/signs-of-ai-writing.md",
+      "source": "cli-tool/components/skills/enterprise-communication/writing-clearly-and-concisely/signs-of-ai-writing.md",
+      "git_blob_sha": "54b387cef8630f8aff9f445a438b1dfcd207ced3",
+      "size": 94774,
+      "mode": "100644"
+    },
+    {
+      "path": "LICENSE",
+      "source": "LICENSE",
+      "git_blob_sha": "b92d7062bc207a15cf2fee3d04280fec730c8440",
+      "size": 1075,
+      "mode": "100644"
+    },
+    {
+      "path": "skills/ANTHROPIC_ATTRIBUTION.md",
+      "source": "cli-tool/components/skills/ANTHROPIC_ATTRIBUTION.md",
+      "git_blob_sha": "41fc4a1e7652340a34cf7414260069f56feb5044",
+      "size": 3611,
+      "mode": "100644"
+    }
+  ]
+}

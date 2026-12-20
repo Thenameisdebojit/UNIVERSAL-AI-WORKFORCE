@@ -1,0 +1,17 @@
+{
+    "csharp": {
+        "command": "OmniSharp",
+        "args": [
+            "--languageserver"
+        ],
+        "extensionToLanguage": {
+            ".cs": "csharp",
+            ".csx": "csharp"
+        },
+        "transport": "stdio",
+        "initializationOptions": {},
+        "settings": {},
+        "startupTimeout": 90000,
+        "maxRestarts": 3
+    }
+}

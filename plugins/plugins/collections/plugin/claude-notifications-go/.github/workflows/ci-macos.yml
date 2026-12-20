@@ -1,0 +1,311 @@
+name: macOS CI
+
+on:
+  push:
+    branches: [ main, develop ]
+  workflow_dispatch:
+    inputs:
+      use_github_runner:
+        description: Use GitHub-hosted runners for native macOS checks
+        required: false
+        default: false
+        type: boolean
+  pull_request:
+    types: [opened, synchronize, reopened, labeled, unlabeled, ready_for_review, edited]
+
+# PR/develop checks are replaceable; main runs retain exact-source release evidence.
+# Manual diagnostics and metadata-only edits keep independent groups.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event_name }}-${{ github.event.action == 'edited' && github.event.changes.base == null && (github.event.changes.title != null || github.event.changes.body != null) && github.run_id || github.event.pull_request.number || github.event_name == 'push' && github.ref == 'refs/heads/develop' && github.ref || github.run_id }}
+  cancel-in-progress: ${{ (github.event_name == 'push' && github.ref == 'refs/heads/develop') || github.event_name == 'pull_request' && !(github.event.action == 'edited' && github.event.changes.base == null && (github.event.changes.title != null || github.event.changes.body != null)) }}
+
+jobs:
+  # Body/title edits create no canonical check names and cannot cancel full CI.
+  scope:
+    if: ${{ !(github.event.action == 'edited' && github.event.changes.base == null && (github.event.changes.title != null || github.event.changes.body != null)) }}
+    name: ${{ github.event.action == 'edited' && github.event.changes.base == null && (github.event.changes.title != null || github.event.changes.body != null) && 'Metadata edit ignored (scope)' || 'Classify macOS CI scope' }}
+    # Read-only, fail-open classifier: free the shared Linux native CI pool.
+    # Fork PRs already used this hosted runner; E2E remains on original VMs.
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    permissions:
+      contents: read
+      actions: read
+      pull-requests: read
+    outputs:
+      mode: ${{ github.event_name == 'pull_request' && github.event.action == 'edited' && github.event.changes.base != null && 'full' || steps.release-scope.outputs.mode || steps.classify.outputs.mode }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event_name == 'pull_request' && github.event.action == 'edited' && github.event.changes.base != null && github.event.pull_request.head.sha || '' }}
+          fetch-depth: 0
+          persist-credentials: false
+      - &qualify_base_edit
+        name: Qualify exact changed-base source
+        if: ${{ github.event_name == 'pull_request' && github.event.action == 'edited' && github.event.changes.base != null }}
+        shell: bash
+        env:
+          CI_PR_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          CI_PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          CI_PR_SOURCE_HELPER_SHA: 80a9792c811231e9d10813d913f5a682dee18c6a
+        run: |
+          set -euo pipefail
+          helper_dir=$(mktemp -d "$RUNNER_TEMP/ci-pr-base-source.XXXXXX")
+          trap 'rm -rf "$helper_dir"' EXIT
+          git init --bare --quiet "$helper_dir/source.git"
+          git -C "$helper_dir/source.git" -c http.lowSpeedLimit=1024 -c http.lowSpeedTime=60 fetch --quiet --no-tags --depth=1 https://github.com/777genius/agent-notifications.git "$CI_PR_SOURCE_HELPER_SHA"
+          git -C "$helper_dir/source.git" show "$CI_PR_SOURCE_HELPER_SHA:tools/ci_qualify_pr_base.sh" > "$helper_dir/qualify.sh"
+          bash "$helper_dir/qualify.sh"
+      - name: Test exact changed-base checkout contract
+        if: ${{ !(github.event_name == 'pull_request' && github.event.action == 'edited' && github.event.changes.base != null) }}
+        run: python3 -B tools/ci_pr_checkout_test.py
+      - name: Test conservative classification and installer mode contracts
+        run: |
+          python3 scripts/ci_macos_scope_test.py
+          python3 -B tools/ci_release_scope_test.py
+          python3 -B tools/ci_native_evidence_test.py
+          bash bin/install_e2e_mode_test.sh
+      - name: Classify exact PR revision (errors retain full CI)
+        id: classify
+        run: python3 scripts/ci_macos_scope.py classify
+      - name: Classify release tooling only when native scope is full
+        id: release-scope
+        if: ${{ steps.classify.outputs.mode == 'full' && !(github.event_name == 'pull_request' && github.event.action == 'edited' && github.event.changes.base != null) }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CI_NATIVE_WORKFLOW: ci-macos.yml
+        run: python3 -B tools/ci_release_scope.py classify
+
+  release-tools:
+    name: ${{ github.event.action == 'edited' && github.event.changes.base == null && (github.event.changes.title != null || github.event.changes.body != null) && 'Metadata edit ignored (release tools)' || 'Release tools scoped contract (macOS)' }}
+    needs: scope
+    if: needs.scope.outputs.mode == 'release-tools'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event_name == 'pull_request' && github.event.action == 'edited' && github.event.changes.base != null && github.event.pull_request.head.sha || '' }}
+          persist-credentials: false
+          fetch-depth: ${{ github.event_name == 'pull_request' && github.event.action == 'edited' && github.event.changes.base != null && '0' || '1' }}
+      - *qualify_base_edit
+      - uses: actions/setup-go@v7
+        with:
+          go-version: '1.27.2'
+          cache: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - run: npm --prefix scripts/codex-offline-release-smoke ci
+      - run: make release-tools-check
+      - run: make release-preflight
+
+  test:
+    needs: scope
+    if: ${{ (github.event_name != 'pull_request' || github.event.pull_request.draft == false) && (!cancelled() && !(github.event.action == 'edited' && github.event.changes.base == null && (github.event.changes.title != null || github.event.changes.body != null)) && needs.scope.outputs.mode != 'docs' && needs.scope.outputs.mode != 'windows-only' && needs.scope.outputs.mode != 'release-tools' && needs.scope.outputs.mode != 'release-equivalent') }}
+    name: ${{ github.event.action == 'edited' && github.event.changes.base == null && (github.event.changes.title != null || github.event.changes.body != null) && format('Metadata edit ignored (macOS {0})', matrix.go) || format('Test on macOS ({0})', matrix.go) }}
+    runs-on: ${{ github.event_name == 'workflow_dispatch' && inputs.use_github_runner && matrix.os || github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository && matrix.os || matrix.os == 'macos-15' && (vars.CI_MACOS_15_RUNNER || 'macos-15') || matrix.os == 'macos-26' && (vars.CI_MACOS_26_RUNNER || 'macos-26') || matrix.os }}
+    # Both Go versions run the full offline installer suite; the 30-minute
+    # Go 1.25 job budget cancelled active tests on a hosted macOS runner.
+    # Keep individual test deadlines and reserve time for post-action cleanup.
+    timeout-minutes: 40
+
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - go: '1.25'
+            os: macos-15
+          - go: '1.26'
+            os: macos-26
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event_name == 'pull_request' && github.event.action == 'edited' && github.event.changes.base != null && github.event.pull_request.head.sha || '' }}
+          fetch-depth: 0 # Frozen-reader compatibility needs exact historical commits.
+      - *qualify_base_edit
+
+      - name: Set up Go
+        uses: actions/setup-go@v7
+        with:
+          go-version: ${{ matrix.go }}
+
+      - name: Display Go version
+        run: go version
+
+      - name: Download dependencies
+        run: go mod download
+
+      - name: Verify dependencies
+        run: go mod verify
+
+      - name: Run go vet
+        run: go vet ./...
+
+      - name: Run go fmt check
+        run: |
+          fmt_output=$(go fmt ./...)
+          if [ -n "$fmt_output" ]; then
+            echo "The following files need formatting:"
+            echo "$fmt_output"
+            exit 1
+          fi
+
+      - name: Build binary
+        run: go build -ldflags="-s -w" -trimpath -o bin/claude-notifications ./cmd/claude-notifications
+
+      # Build first so installer units retain their wrapper presence assertion.
+      # Their helpers use private sandboxes and ephemeral HTTP ports, while
+      # test-env.sh preserves prepared Go caches. Wait for both suites before help.
+      - parallel:
+          - name: Run tests
+            run: |
+              skip_args=()
+              if [ '${{ matrix.go }}' = '1.25' ]; then
+                # Audited portable tests still run in the full Go 1.26 cell.
+                # Exact names leave every unknown/new test enabled; all packages
+                # and test files still compile in this single race-enabled run.
+                skip_args=(-skip '^(TestWizardInstallOrUpdateBootstrapE2E|TestSetupWizardRepairMixedRevisionsKeepsSiblingE2E|TestSetupWizardTTYMixedRepairPlanShowsPerBindingDigestsE2E|TestGeminiEventTransportTotalBudget|TestWizardTTYAddSecondClientKeepProposesNewDefaults|TestWizardTTYKeepBoundMixedCancels)$')
+              fi
+              go test -timeout 20m -v -race -coverprofile=coverage.txt -covermode=atomic "${skip_args[@]}" ./...
+          - name: Run install.sh unit tests
+            run: bash bin/install_test.sh
+
+      - name: Test binary execution (help)
+        run: ./bin/claude-notifications help
+
+      - name: Qualify native selector bootstrap E2E (isolated, offline)
+        id: selector-e2e
+        if: matrix.go == '1.26'
+        run: bash scripts/selector_e2e.sh "$RUNNER_TEMP/TEST-selector-e2e"
+
+      - name: Upload selector bootstrap evidence
+        if: always() && matrix.go == '1.26' && steps.selector-e2e.outcome != 'skipped'
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: selector-e2e-${{ runner.os }}
+          path: ${{ runner.temp }}/TEST-selector-e2e
+          if-no-files-found: error
+
+      - name: Test python/node installer runtime fallback (isolated, offline)
+        run: bash bin/installer_runtime_fallback_e2e_test.sh
+
+      - name: Build sound preview binary
+        run: go build -o bin/sound-preview ./cmd/sound-preview
+
+      - name: Build list-sounds binary
+        run: go build -o bin/list-sounds ./cmd/list-sounds
+
+      - name: Check for system sounds
+        run: |
+          if [ -d "/System/Library/Sounds" ]; then
+            echo "✓ System sounds directory found"
+            find /System/Library/Sounds -maxdepth 1 -type f -name '*.aiff' -print | sed -n '1,3p'
+          else
+            echo "⚠ System sounds directory not found (expected on macOS)"
+          fi
+
+      # Both suites re-enter env -i with private HOME/XDG/TMPDIR. Only the
+      # installer binds 18888; the loader uses curl stubs and no network port.
+      # Native parallel waits for both children and propagates either failure.
+      - parallel:
+          - name: Test one-line setup loader (isolated, offline)
+            run: bash bin/setup_test.sh
+          - name: Run install.sh E2E tests (offline + mock)
+            run: bash bin/install_e2e_test.sh
+
+      - name: Run install.sh E2E diagnostics (real network)
+        if: matrix.go == '1.26'
+        run: bash bin/install_e2e_test.sh --real-network-only
+        timeout-minutes: 5
+        continue-on-error: true
+
+  swift-test:
+    needs: scope
+    if: ${{ (github.event_name != 'pull_request' || github.event.pull_request.draft == false) && (!cancelled() && !(github.event.action == 'edited' && github.event.changes.base == null && (github.event.changes.title != null || github.event.changes.body != null)) && needs.scope.outputs.mode != 'docs' && needs.scope.outputs.mode != 'windows-only' && needs.scope.outputs.mode != 'release-tools' && needs.scope.outputs.mode != 'release-equivalent') }}
+    name: ${{ github.event.action == 'edited' && github.event.changes.base == null && (github.event.changes.title != null || github.event.changes.body != null) && 'Metadata edit ignored (Swift)' || 'Swift notifier tests' }}
+    runs-on: ${{ github.event_name == 'workflow_dispatch' && inputs.use_github_runner && 'macos-15' || github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository && 'macos-15' || vars.CI_MACOS_15_RUNNER || 'macos-15' }}
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event_name == 'pull_request' && github.event.action == 'edited' && github.event.changes.base != null && github.event.pull_request.head.sha || '' }}
+          fetch-depth: ${{ github.event_name == 'pull_request' && github.event.action == 'edited' && github.event.changes.base != null && '0' || '1' }}
+      - *qualify_base_edit
+
+      - name: Run Swift tests
+        run: swift test --package-path swift-notifier
+
+  full-ci:
+    name: ${{ github.event.action == 'edited' && github.event.changes.base == null && (github.event.changes.title != null || github.event.changes.body != null) && 'Metadata edit ignored (full macOS gate)' || 'Full macOS CI required' }}
+    needs: [scope, test, swift-test]
+    if: ${{ (github.event_name != 'pull_request' || github.event.pull_request.draft == false) && (always() && !cancelled() && needs.scope.outputs.mode != 'release-tools' && needs.scope.outputs.mode != 'release-equivalent' && !(github.event.action == 'edited' && github.event.changes.base == null && (github.event.changes.title != null || github.event.changes.body != null))) }}
+    runs-on: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository && 'ubuntu-latest' || vars.CI_LINUX_RUNNER || 'ubuntu-latest' }}
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event_name == 'pull_request' && github.event.action == 'edited' && github.event.changes.base != null && github.event.pull_request.head.sha || '' }}
+          persist-credentials: false
+          fetch-depth: ${{ github.event_name == 'pull_request' && github.event.action == 'edited' && github.event.changes.base != null && '0' || '1' }}
+      - *qualify_base_edit
+      - name: Require actual full native success on this revision
+        env:
+          CI_MODE: ${{ needs.scope.outputs.mode }}
+          NEEDS_JSON: ${{ toJSON(needs) }}
+        run: python3 scripts/ci_macos_scope.py gate test swift-test
+
+  release-equivalent:
+    name: Release-equivalent native proof (macOS)
+    needs: scope
+    if: ${{ needs.scope.outputs.mode == 'release-equivalent' && !(github.event_name == 'pull_request' && github.event.action == 'edited' && github.event.changes.base != null) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      actions: read
+      pull-requests: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event_name == 'pull_request' && github.event.action == 'edited' && github.event.changes.base != null && github.event.pull_request.head.sha || '' }}
+          fetch-depth: 0
+          persist-credentials: false
+      - *qualify_base_edit
+      - name: Reverify immutable full native checkout evidence
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B tools/ci_native_evidence.py verify --workflow ci-macos.yml
+
+  native-input-evidence:
+    name: Native input evidence (macOS)
+    needs: [scope, test, swift-test]
+    if: ${{ (github.event_name != 'pull_request' || github.event.pull_request.draft == false) && (!cancelled() && needs.scope.outputs.mode == 'full' && !(github.event_name == 'pull_request' && github.event.action == 'edited' && github.event.changes.base != null)) }}
+    runs-on: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository && 'ubuntu-latest' || vars.CI_LINUX_RUNNER || 'ubuntu-latest' }}
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event_name == 'pull_request' && github.event.action == 'edited' && github.event.changes.base != null && github.event.pull_request.head.sha || '' }}
+          fetch-depth: 0
+          persist-credentials: false
+      - *qualify_base_edit
+      - name: Record only successful full native inputs
+        env:
+          CI_MODE: ${{ needs.scope.outputs.mode }}
+          NEEDS_JSON: ${{ toJSON(needs) }}
+        run: python3 -B tools/ci_native_evidence.py receipt --workflow ci-macos.yml --jobs test swift-test
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: native-inputs-ci-macos.yml-${{ github.run_id }}-${{ github.run_attempt }}
+          path: native-input-receipt.json
+          if-no-files-found: error
+          retention-days: 30

@@ -1,0 +1,378 @@
+# Installation Guide
+
+One codebase works across five platforms - Claude Code, OpenCode, Codex CLI, Cursor, and Kiro. Install once, get the same workflows everywhere. State files adapt automatically to each platform's conventions.
+
+---
+
+## Quick Navigation
+
+| Section | Jump to |
+|---------|---------|
+| [Claude Code](#claude-code-recommended) | Marketplace install (easiest) |
+| [npm Install](#all-platforms-npm-global-install) | Works for all platforms |
+| [Alternative Methods](#alternative-installation-methods) | Local dev, manual |
+| [Verify Installation](#verify-installation) | Check it worked |
+| [Prerequisites](#prerequisites) | What you need first |
+| [Troubleshooting](#troubleshooting) | Common issues |
+
+---
+
+## Claude Code (Recommended)
+
+Add the marketplace and install plugins directly in Claude Code:
+
+```bash
+/plugin marketplace add agent-sh/agentsys
+/plugin install foreman@agentsys
+/plugin install deslop@agentsys
+/plugin install learn@agentsys
+/plugin install agnix@agentsys
+```
+
+**Scopes** (optional):
+```bash
+# User scope (default) - available in all projects
+/plugin install deslop@agentsys
+
+# Project scope - shared with team
+/plugin install deslop@agentsys --scope project
+```
+
+---
+
+## All Platforms (npm Global Install)
+
+Interactive installer for Claude Code, OpenCode, Codex CLI, Cursor, and Kiro:
+
+```bash
+npm install -g @avifen/agentsys@latest
+agentsys
+```
+
+The npm package is `@avifen/agentsys`. It was `agentsys` up to 6.1.1; that name gets no further releases for now. Both install the `agentsys` command, so remove the old one before you switch: `npm uninstall -g agentsys`.
+
+Select one or more platforms when prompted:
+```
+Which platforms do you want to install for?
+
+  1) Claude Code
+  2) OpenCode
+  3) Codex CLI
+
+Your selection: 1 2
+```
+
+### Non-Interactive Installation
+
+Use flags for CI/scripts or when you know what you want:
+
+```bash
+# Single tool
+agentsys --tool claude
+agentsys --tool opencode
+agentsys --tool codex
+
+# Multiple tools
+agentsys --tools "claude,opencode"
+agentsys --tools claude,opencode,codex
+```
+
+### CLI Flags
+
+| Flag | Description |
+|------|-------------|
+| `--tool <name>` | Install for single tool (claude, opencode, codex, cursor, kiro) |
+| `--tools <list>` | Install for multiple tools (comma-separated) |
+| `--development`, `--dev` | Development mode: install directly to ~/.claude/plugins |
+| `--no-strip`, `-ns` | Include model specifications (stripped by default) |
+| `--remove` | Remove local installation |
+| `--version`, `-v` | Show version |
+| `--help`, `-h` | Show help |
+
+### Plugin Versions
+
+The installer downloads each plugin into `~/.agentsys/plugins/<name>/` at the commit pinned in `.claude-plugin/marketplace.json`, the same commit Claude Code installs. The pin is the entry's `sha`, the key Claude Code reads, or its `commit` when it has no `sha`; every entry carries both with the same value. A pin is a full 40-character SHA. Each plugin directory records the fetched commit in `.commit`. A download is extracted beside the cache and moved into `plugins/` only when it is complete and from the pinned commit, so a failed download leaves no plugin directory. A full `agentsys` run starts from an empty `~/.agentsys` and downloads every plugin again; `agentsys install <plugin>` reuses a cached plugin whose `.commit` matches the pin. `agentsys install <plugin>@<version>` for a version other than the marketplace one is not pinned: it tries the `v<version>` tag, then `<version>`, `main` and `master`. Set `GITHUB_TOKEN` if GitHub rate-limits the downloads.
+
+The plugin directory holds what Claude Code installs for the marketplace entry: the repo root, or for a `git-subdir` source the folder its `path` names (agnix: `plugin/`, which holds its `/agnix` command, agnix-agent and skill), and records that folder in `.path`. A plugin that ships no `.claude-plugin/plugin.json` there (zig-lsp at its pin) gets one made from its marketplace entry, so OpenCode, Codex, Cursor and Kiro install its commands, agents and skills.
+
+### Model Stripping
+
+By default, model specifications (sonnet/opus/haiku) are stripped from agents when installing for OpenCode. This prevents errors when the target platform doesn't have the same model mappings configured.
+
+Use `--no-strip` or `-ns` to include models if your OpenCode setup has proper model aliases.
+
+**Commands:**
+```bash
+npm update -g @avifen/agentsys     # Update
+npm uninstall -g @avifen/agentsys  # Remove npm package
+agentsys --remove                  # Clean up configs
+```
+
+Coming from the unscoped `agentsys` package: both install the `agentsys` command, so remove the old one before you switch - `npm uninstall -g agentsys`, then `npm install -g @avifen/agentsys@latest`.
+
+---
+
+## Alternative Installation Methods
+
+### Development Mode (Claude Code)
+
+For testing RC versions or local changes, use development mode:
+
+```bash
+agentsys --development
+```
+
+This bypasses the marketplace and installs plugins directly to `~/.claude/plugins/`. To revert to the marketplace version:
+
+```bash
+rm -rf ~/.claude/plugins/*@agentsys
+agentsys --tool claude
+```
+
+### Local Development (Plugin Directory)
+
+Plugins now live in standalone repos. To load a plugin locally, clone its repo:
+
+```bash
+git clone https://github.com/agent-sh/deslop.git
+claude --plugin-dir ./deslop
+```
+
+### Quick Dev Install (Contributors)
+
+For contributors: install to all tools at once from local source:
+
+```bash
+node scripts/dev-install.js           # Install to all tools
+node scripts/dev-install.js claude    # Install to Claude only
+node scripts/dev-install.js --clean   # Remove all installations
+```
+
+This script uses local source files (not npm package), installs Claude in development mode, and strips models from OpenCode agents.
+
+### OpenCode / Codex CLI
+
+Use the npm installer (recommended):
+
+```bash
+npm install -g @avifen/agentsys@latest
+agentsys
+```
+
+Select your platform when prompted. The installer configures:
+
+| Platform | Config Location | State Directory |
+|----------|-----------------|-----------------|
+| Claude Code | Marketplace | `.claude/` |
+| OpenCode | `~/.config/opencode/` | `.opencode/` |
+| Codex CLI | `~/.codex/` | `.codex/` |
+| Kiro | `~/.kiro/` | `.kiro/` |
+
+> **Note:** Codex uses `$` prefix for skills (e.g., `$deslop` instead of `/deslop`).
+
+---
+
+## Verify Installation
+
+### Claude Code
+
+```bash
+/help
+```
+
+You should see commands:
+- `/deslop` - AI slop cleanup
+- `/banthis` - Durable negative behavior memory
+- `/learn` - Topic research and learning guides
+- `/skillers` - Workflow pattern learning and automation suggestions
+- `/skill-curator` - Skill authoring and review
+- `/system-prompt-curator` - System prompt curation
+- `/agnix` - Linter for AI agent configs
+- `/foreman` - GitHub issue queue for native agents (needs Node 22+, `gh` and `waitfor`)
+
+### OpenCode / Codex
+
+Type the command name and it should be recognized:
+- `/deslop` (OpenCode) or `$deslop` (Codex)
+
+### Local Repo Diagnostics (optional)
+
+If you're running from the repo, you can verify platform detection and tool availability:
+
+```bash
+npm run detect   # Platform detection (CI, deploy, project type)
+npm run verify   # Tool availability + versions
+```
+
+---
+
+## Prerequisites
+
+### Required
+
+- **Git** - Version control
+  ```bash
+  git --version
+  ```
+
+- **Node.js 18+** - For library functions
+
+### Recommended (Repo Intel)
+
+- **agent-analyzer** - Builds the repo-intel map (git history, AST symbols) that deslop reads. Downloaded automatically on first use.
+
+### Required for GitHub Workflows
+
+- **GitHub CLI (`gh`)** - For PR operations and issue discovery
+  ```bash
+  # Install
+  brew install gh        # macOS
+  winget install GitHub.cli  # Windows
+
+  # Authenticate
+  gh auth login
+
+  # Verify
+  gh auth status
+  ```
+
+### Required for /foreman
+
+- **Node.js 22+**, an authenticated `gh`, and `waitfor` on `PATH`. `run-long` needs systemd user units (Linux). A repo can add a `.foreman.json` in its root; every key has a default.
+
+### Optional (Auto-Detected)
+
+These tools are detected automatically if present:
+- Railway CLI, Vercel CLI, Netlify CLI (for deployments)
+- GitLab CLI (`glab`) for GitLab workflows
+
+---
+
+## Managing Plugins
+
+### Update Marketplace
+
+```bash
+/plugin marketplace update agentsys
+```
+
+### Update Plugins
+
+```bash
+/plugin update deslop@agentsys
+```
+
+### Disable/Enable
+
+```bash
+/plugin disable deslop@agentsys
+/plugin enable deslop@agentsys
+```
+
+### Uninstall
+
+```bash
+/plugin uninstall deslop@agentsys
+
+# Or remove marketplace entirely
+/plugin marketplace remove agentsys
+```
+
+### Local Installation Update
+
+```bash
+cd path/to/agentsys
+git pull origin main
+```
+
+---
+
+## Troubleshooting
+
+### Commands Don't Appear
+
+1. **Check marketplace is added:**
+   ```bash
+   /plugin marketplace list
+   ```
+
+2. **Check plugin is installed:**
+   ```bash
+   /plugin list
+   ```
+
+3. **Restart Claude Code** after installation
+
+### "Marketplace not found"
+
+The repository must be public or you need authentication:
+
+```bash
+# For private repos, ensure gh is authenticated
+gh auth status
+```
+
+### Plugin Install Fails
+
+Try adding the full GitHub URL:
+```bash
+/plugin marketplace add https://github.com/agent-sh/agentsys.git
+```
+
+### "GitHub CLI not found"
+
+Required for `/foreman` and GitHub-based workflows:
+```bash
+brew install gh  # macOS
+winget install GitHub.cli  # Windows
+
+gh auth login
+```
+
+---
+
+## Platform-Specific Notes
+
+### Claude Code
+- Plugins installed via marketplace are cached locally
+- Use `--scope project` to share plugins with your team
+- State stored in `.claude/`
+
+### OpenCode
+- MCP server provides workflow tools
+- Slash commands defined in `~/.config/opencode/commands/`
+- Each skill directory is copied whole to `~/.config/opencode/skills/<name>/`
+- State stored in `.opencode/`
+
+### Codex CLI
+- Uses `$` prefix instead of `/` for commands
+- Skills defined in `~/.codex/skills/`: one per command, plus each plugin skill directory copied whole unless a command has its name
+- State stored in `.codex/`
+
+### Kiro
+- Global: installs to `~/.kiro/`
+- Commands become prompts in `~/.kiro/prompts/` (invoke with `@name` in kiro-cli)
+- Each skill directory is copied whole to `~/.kiro/skills/<name>/`, references and scripts included; paths that pointed at the plugin root point at `~/.agentsys/plugins/<plugin>/`
+- Agents converted to JSON in `~/.kiro/agents/`
+- Reads AGENTS.md and `.kiro/steering/*.md` for instructions
+- **Note**: Kiro's subagent spawning is experimental (max 4). A `Promise.all` block of Task() calls becomes one delegation line per subagent
+
+### Skill directories on OpenCode, Codex, Cursor and Kiro
+- Each skill directory agentsys installs has a `.agentsys-skill` marker file. A reinstall replaces a marked directory, so a file you add inside one is removed.
+- Skill directories from agentsys versions before the marker have none. A reinstall replaces and marks such a directory when every file in it is one the skill ships, which is what those versions wrote (`SKILL.md` alone), so upgrading needs no manual step. Your own skill at a plugin skill's name that is only a `SKILL.md` looks the same, so on OpenCode, Cursor and Kiro, and for Codex command skills, it is replaced too. Add any other file to it to keep it.
+- Codex plugin skills are the exception: no version before the marker installed them, so an unmarked directory at a Codex plugin skill's name is never replaced, whatever it holds, unless it is empty.
+- Any other directory with the name of a skill agentsys installs (one that holds a file the skill does not ship, an unmarked Codex plugin skill directory, or a symlink) is never deleted or written to: the install skips that skill and prints a warning with the path. To install the skill, move your files out and remove the directory.
+- To keep a directory agentsys installed as your own, delete its marker and add a file of your own to it.
+
+---
+
+## Getting Help
+
+- **Issues:** https://github.com/agent-sh/agentsys/issues
+- **Discussions:** https://github.com/agent-sh/agentsys/discussions
+
+```bash
+gh issue create --repo agent-sh/agentsys \
+  --title "Installation: [description]" \
+  --body "Environment: [Claude Code/OpenCode/Codex], OS: [...]"
+```

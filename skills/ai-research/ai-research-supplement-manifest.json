@@ -1,0 +1,31 @@
+{
+  "repo": "https://github.com/sanjay3290/ai-skills",
+  "commit": "c84255839a1bfaa06d681aa528f9b50d70002afb",
+  "skillPath": "skills/deep-research",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha": "1fce823bd18bf2b3bf2f01ad9176050fb333b468"
+    },
+    {
+      "path": "README.md",
+      "sha": "7a25d0a68754e9df1110bbb52733652b51beca6b"
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "a177644d9707c5a149916739e83be0eb1cb45ddc"
+    },
+    {
+      "path": ".env.example",
+      "sha": "92d154c2904e5109d03c4834878e2f96eb125ca0"
+    },
+    {
+      "path": ".gitignore",
+      "sha": "8725a18438e6c6afb0de96d34b00ed39bd6569b5"
+    },
+    {
+      "path": "scripts/research.py",
+      "sha": "d5bdebe3afaae60fc7733a0fcd8dc2b9973c6be2"
+    }
+  ]
+}

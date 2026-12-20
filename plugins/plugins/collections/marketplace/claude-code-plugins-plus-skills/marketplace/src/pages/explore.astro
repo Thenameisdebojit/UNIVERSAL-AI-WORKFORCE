@@ -1,0 +1,755 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CompareBar from '../components/CompareBar.astro';
+import CrossProperty from '../components/CrossProperty.astro';
+import CountProvenance from '../components/CountProvenance.astro';
+import PluginCard from '../components/PluginCard.astro';
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { buildExploreIndex } from '../../scripts/search-projection.mjs';
+import { PAGE_SIZE } from '../lib/catalog-state.js';
+import { renderCard } from '../lib/result-card.js';
+
+// PluginCard is imported for the side-effect of registering the global
+// `.pcard` stylesheet — the cards on this page are built by renderCard(), on
+// the server for the first page and in the browser after that.
+void PluginCard;
+
+// The page renders the filter options and the first page of results at build
+// time from the canonical index. The browser downloads catalog data only when
+// a visitor searches, filters or asks for more: /data/explore-index.json, the
+// minified projection written by scripts/copy-public-data.mjs.
+const _rawIndex = JSON.parse(
+  readFileSync(resolve(process.cwd(), 'src/data/unified-search-index.json'), 'utf-8')
+);
+const _rawStats = _rawIndex.stats;
+const exploreIndex = buildExploreIndex(_rawIndex);
+const { facets } = exploreIndex;
+const firstPageHtml = exploreIndex.items.slice(0, PAGE_SIZE).map(renderCard).join('');
+const fmt = (value: number) => value.toLocaleString('en-US');
+
+const pageTitle = 'Explore Plugins & Skills';
+const pageDescription = `Search all ${_rawStats.totalPlugins} catalog plugins and ${_rawStats.totalSkills} agent skills in one place. Find exactly what you need with instant fuzzy search.`;
+---
+
+<BaseLayout title={pageTitle} description={pageDescription}>
+  <style>
+    /* Explorer Page Styles */
+
+    /* Prevent horizontal scroll on mobile */
+    :global(section) {
+      max-width: 100vw;
+      overflow-x: hidden;
+    }
+
+    .explorer-hero {
+      background: var(--surface);
+      color: var(--text);
+      padding: 3.5rem 3rem 2.5rem;
+      text-align: center;
+      position: relative;
+    }
+
+    .explorer-title {
+      font-size: clamp(2.5rem, 5vw, 3.5rem);
+      font-weight: 700;
+      margin-bottom: 1rem;
+      line-height: 1.1;
+    }
+
+    .explorer-subtitle {
+      font-size: 1.2rem;
+      color: var(--text-2);
+      max-width: 700px;
+      margin: 0 auto 2.5rem;
+    }
+
+    .hero-search-box {
+      max-width: 800px;
+      margin: 0 auto;
+      position: relative;
+    }
+
+    .hero-search-input {
+      width: 100%;
+      padding: 1.25rem 1.75rem;
+      font-size: 1.1rem;
+      border: 1px solid var(--rule-control);
+      border-radius: 0;
+      font-family: var(--font-body);
+      background: var(--surface-1);
+      color: var(--text);
+      
+    }
+
+    .hero-search-input:focus-visible {
+      outline: 2px solid var(--focus-ring);
+      outline-offset: 2px;
+    }
+
+    .hero-search-label {
+      display: block;
+      text-align: left;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .hero-search-input::placeholder {
+      color: var(--brand-mid-gray);
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 3rem;
+      justify-content: center;
+      margin-top: 2rem;
+      font-size: 0.9rem;
+      color: var(--text-2);
+    }
+
+    .hero-stat span {
+      font-weight: 700;
+      font-size: 1.2rem;
+      display: block;
+      font-family: var(--font-mono);
+    }
+
+    /* Filters Section */
+    .filters-bar {
+      background: var(--surface-1);
+      border-bottom: 1px solid var(--border);
+      padding: 1.5rem 4rem;
+      position: sticky;
+      top: 80px;
+      z-index: 50;
+    }
+
+    .filters-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: flex;
+      gap: 1rem 1.25rem;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .type-toggle {
+      display: flex;
+      gap: 0.5rem;
+      background: var(--surface-3);
+      padding: 0.25rem;
+      border-radius: 0;
+    }
+
+    .type-btn {
+      font-family: var(--font-body);
+      padding: 0.5rem 1.25rem;
+      border: none;
+      background: transparent;
+      color: var(--brand-mid-gray);
+      font-size: 0.9rem;
+      font-weight: 600;
+      border-radius: 0;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .type-btn.active {
+      background: var(--surface-1);
+      color: var(--primary);
+      
+    }
+
+    /* Every control may shrink inside the wrapping row; a long option label
+       is cut with an ellipsis instead of widening the page. */
+    .filters-container > * {
+      min-width: 0;
+    }
+
+    .filter-select {
+      min-width: 0;
+      max-width: min(100%, 15rem);
+      min-height: 44px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      padding: 0.6rem 1rem;
+      border: 1px solid var(--rule-control);
+      border-radius: 0;
+      font-size: 0.9rem;
+      font-family: var(--font-body);
+      background: var(--surface-2);
+      color: var(--text);
+      cursor: pointer;
+      transition: border-color 0.2s;
+    }
+
+    .filter-select:focus-visible,
+    .type-btn:focus-visible,
+    .more-filters summary:focus-visible {
+      outline: 2px solid var(--focus-ring);
+      outline-offset: 2px;
+    }
+
+    .type-btn {
+      min-height: 44px;
+    }
+
+    /* Closed, the disclosure is one more control in the row. Open, it takes
+       the full row below so its controls have room. */
+    .more-filters[open] {
+      flex: 1 1 100%;
+      order: 10;
+    }
+
+    .more-filters summary {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-2);
+      cursor: pointer;
+    }
+
+    .more-filters-body {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem 1.5rem;
+      align-items: center;
+      padding-top: 0.75rem;
+    }
+
+    .more-filters-body > * {
+      min-width: 0;
+    }
+
+    .results-note {
+      margin: 0 0 1.5rem;
+      padding: 0.75rem 1rem;
+      border-left: 3px solid var(--signal);
+      background: var(--surface-1);
+      color: var(--text);
+      font-size: 0.9rem;
+    }
+
+    .results-note[hidden] {
+      display: none;
+    }
+
+    .results-note button {
+      margin-left: 0.5rem;
+      min-height: 32px;
+      padding: 0 0.75rem;
+      font: inherit;
+      color: var(--ink);
+      background: var(--panel);
+      border: 1px solid var(--rule-bright);
+      cursor: pointer;
+    }
+
+    .results-info {
+      margin-left: auto;
+      font-size: 0.875rem;
+      color: var(--brand-mid-gray);
+    }
+
+    .keyboard-hint {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 0.35rem;
+      margin: 0.5rem 0 0;
+      font-size: 0.75rem;
+      color: var(--text-2);
+    }
+
+    .keyboard-hint kbd {
+      background: var(--surface-3);
+      border: 1px solid var(--brand-light-gray);
+      border-radius: 0;
+      padding: 0.15rem 0.4rem;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+    }
+
+    @media (max-width: 768px) {
+      .keyboard-hint {
+        display: none;
+      }
+    }
+
+    /* Results Grid */
+    .results-section {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 3rem 4rem;
+    }
+
+    /* Results grid — layout only; card styling lives in PluginCard.
+       minmax(0, 1fr) lets columns shrink below content min-content so long
+       install commands in .pcard code don't overflow the viewport. */
+    .results-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    @media (min-width: 768px) {
+      .results-grid {
+        grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr));
+        gap: 1rem;
+      }
+    }
+
+    /* "Show more": the grid renders RESULTS_PAGE cards at a time. Rendering the
+       whole catalogue (3,000+ cards, ~24,000 elements, a 275,000px page) made
+       the page slow to settle and a screen-reader live region announce
+       thousands of cards. Search and filters still run over every item. */
+    .results-more {
+      display: flex;
+      justify-content: center;
+      padding-top: 2rem;
+    }
+
+    .results-more[hidden] {
+      display: none;
+    }
+
+    .results-more button {
+      min-height: 44px;
+      padding: 0 1.5rem;
+      font: inherit;
+      font-size: 0.9rem;
+      color: var(--ink);
+      background: var(--panel);
+      border: 1px solid var(--rule-bright);
+      cursor: pointer;
+    }
+
+    .results-more button:hover {
+      border-color: var(--signal);
+    }
+
+    /* A card focused by keyboard must land clear of the pinned nav and filter bar. */
+    .results-grid :global(.pcard) {
+      scroll-margin-top: 14rem;
+    }
+
+    /* Keyboard navigation focus state */
+    .pcard.keyboard-focused {
+      outline: 2px solid var(--focus-ring);
+      outline-offset: -2px;
+    }
+
+    .author-toggle {
+      margin-left: 0;
+    }
+
+    .no-results {
+      text-align: center;
+      padding: 4rem 2rem;
+      grid-column: 1 / -1;
+    }
+
+    .no-results h3 {
+      font-size: 1.5rem;
+      color: var(--text);
+      margin-bottom: 1rem;
+    }
+
+    .no-results p {
+      color: var(--brand-mid-gray);
+      margin-bottom: 1.5rem;
+    }
+
+    .no-results button {
+      font-family: var(--font-body);
+      padding: 0.75rem 1.5rem;
+      background: var(--primary);
+      color: var(--bg);
+      border: none;
+      border-radius: 0;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .no-results button:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 768px) {
+      .explorer-hero {
+        padding: 2.5rem 2rem 2rem;
+      }
+
+      .explorer-hero,
+      .filters-bar,
+      .results-section {
+        padding-left: 2rem;
+        padding-right: 2rem;
+      }
+
+      /* Stacked controls are too tall to pin: a pinned bar would cover half
+         of a phone screen. */
+      .filters-bar {
+        position: static;
+      }
+
+      .filters-container {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.75rem;
+      }
+
+      .type-toggle {
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+
+      .type-btn {
+        padding: 0.4rem 0.75rem;
+        font-size: 0.8rem;
+      }
+
+      .filter-select {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+      }
+
+      .more-filters-body {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .results-info {
+        margin-left: 0;
+        text-align: center;
+      }
+
+      .hero-stats {
+        flex-direction: column;
+        gap: 1rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .explorer-hero {
+        padding: 2rem 1rem 1.5rem;
+      }
+
+      .filters-bar,
+      .results-section {
+        padding-left: 1rem;
+        padding-right: 1rem;
+      }
+
+      .explorer-title {
+        font-size: 1.5rem;
+      }
+
+      .explorer-subtitle {
+        font-size: 0.85rem;
+        margin-bottom: 1.5rem;
+      }
+
+      .hero-search-input {
+        font-size: 0.95rem;
+        padding: 0.75rem 1rem;
+      }
+
+      .hero-stats {
+        gap: 0.75rem;
+      }
+
+      .hero-stat span {
+        font-size: 1rem;
+      }
+
+      .no-results {
+        padding: 2rem 1rem;
+      }
+    }
+  </style>
+
+  <!-- Hero Section with Search -->
+  <section class="explorer-hero">
+    <h1 class="explorer-title">Explore Everything</h1>
+    <p class="explorer-subtitle">
+      Search the full catalog in one place.
+    </p>
+
+    <div class="hero-search-box" role="search">
+      <label class="hero-search-label" for="main-search">Search plugins, skills and docs</label>
+      <input
+        type="search"
+        id="main-search"
+        name="q"
+        class="hero-search-input"
+        placeholder="kubernetes deploy, validate json, terraform"
+        autocomplete="off"
+        spellcheck="false"
+        aria-describedby="results-info"
+      />
+      <p class="keyboard-hint">
+        <kbd>/</kbd> or <kbd>Ctrl</kbd> <kbd>K</kbd> search <kbd>j</kbd> <kbd>k</kbd> move between results <kbd>Enter</kbd> open
+      </p>
+    </div>
+
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <span>{_rawStats.totalPlugins}</span>
+        Plugins
+      </div>
+      <div class="hero-stat">
+        <span>{_rawStats.totalSkills}</span>
+        Skills
+      </div>
+      <div class="hero-stat">
+        <span>{_rawStats.categories.length}</span>
+        Categories
+      </div>
+    </div>
+
+    <CountProvenance cohort="marketplace-visible" />
+  </section>
+
+  <!-- Filters Bar -->
+  <div class="filters-bar">
+    <div class="filters-container">
+      <div class="type-toggle" role="group" aria-label="Show">
+        <button type="button" class="type-btn active" data-type="all" aria-pressed="true">All</button>
+        <button type="button" class="type-btn" data-type="plugin" aria-pressed="false">Plugins</button>
+        <button type="button" class="type-btn" data-type="skill" aria-pressed="false">Skills</button>
+        <button type="button" class="type-btn" data-type="docs" aria-pressed="false">Docs</button>
+        <button type="button" class="type-btn" data-type="favorites" id="favorites-btn" aria-pressed="false">Favorites</button>
+      </div>
+
+      <select id="category-filter" class="filter-select" aria-label="Filter by category">
+        <option value="">All categories</option>
+        {facets.categories.map((option) => (
+          <option value={option.value}>{option.label} ({fmt(option.count)})</option>
+        ))}
+      </select>
+
+      <select id="sort-filter" class="filter-select" aria-label="Sort results">
+        <option value="relevance">Sort: Relevance</option>
+        <option value="a-z">Sort: A → Z</option>
+        <option value="z-a">Sort: Z → A</option>
+        <option value="category">Sort: Category</option>
+      </select>
+
+      <span id="results-info" class="results-info">
+        Showing {fmt(exploreIndex.counts.total)} of {fmt(exploreIndex.counts.total)} items
+      </span>
+
+      <details class="more-filters" id="more-filters">
+        <summary>More filters</summary>
+        <div class="more-filters-body">
+          <div class="type-toggle author-toggle" role="group" aria-label="Author">
+            <button type="button" class="type-btn active" data-author="all" aria-pressed="true">All authors</button>
+            <button type="button" class="type-btn" data-author="official">Official</button>
+            <button type="button" class="type-btn" data-author="community">Community</button>
+          </div>
+
+          <select id="tool-filter" class="filter-select" aria-label="Filter skills by a tool they use">
+            <option value="">Any tool (skills)</option>
+            {facets.tools.map((option) => (
+              <option value={option.value}>{option.label} ({fmt(option.count)})</option>
+            ))}
+          </select>
+
+          <select id="keyword-filter" class="filter-select" aria-label="Filter by keyword">
+            <option value="">Any keyword</option>
+            {facets.keywords.map((option) => (
+              <option value={option.value}>{option.label} ({fmt(option.count)})</option>
+            ))}
+          </select>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <!-- Results: the first page is rendered here at build time; search, filters and
+       "Show more" load /data/explore-index.json and redraw the grid. -->
+  <div class="results-section">
+    <!-- Cards are h3; this gives them a section to sit under. -->
+    <h2 class="sr-only">Results</h2>
+    <p id="results-status" class="sr-only" role="status"></p>
+    <p id="results-note" class="results-note" hidden></p>
+    <div id="results-grid" class="results-grid" aria-busy="false" data-total={exploreIndex.counts.total} set:html={firstPageHtml} />
+    <div id="results-more" class="results-more">
+      <button type="button" id="results-more-btn">Show more</button>
+    </div>
+    <noscript>
+      <p class="results-note">
+        Search and filters need JavaScript. Without it, browse
+        <a href="/plugins/">all plugins</a>, <a href="/skills/">all skills</a> or
+        <a href="/docs/">the docs</a>.
+      </p>
+    </noscript>
+    <CountProvenance classification="entity-local" class="count-provenance--start" />
+  </div>
+
+  <!-- Search & Filter Logic -->
+  <script>
+    import { initCatalogBrowser } from '../lib/catalog-browser.js';
+
+    initCatalogBrowser({
+      grid: 'results-grid',
+      search: 'main-search',
+      info: 'results-info',
+      status: 'results-status',
+      note: 'results-note',
+      more: 'results-more',
+      moreButton: 'results-more-btn',
+      category: 'category-filter',
+      keyword: 'keyword-filter',
+      tool: 'tool-filter',
+      sort: 'sort-filter',
+      moreFilters: 'more-filters',
+      total: Number(document.getElementById('results-grid').dataset.total),
+      noun: 'items',
+      keyboard: true,
+      trackSource: 'explore',
+    });
+  </script>
+
+  <!-- Bookmark/Favorites functionality -->
+  <script>
+    window.BookmarkManager = {
+      favorites: new Set(),
+
+      init() {
+        const saved = localStorage.getItem('plugin-favorites');
+        if (saved) {
+          try {
+            this.favorites = new Set(JSON.parse(saved));
+          } catch (e) {
+            this.favorites = new Set();
+          }
+        }
+        this.updateUI();
+        this.updateFavoritesCount();
+      },
+
+      toggle(id) {
+        var action;
+        if (this.favorites.has(id)) {
+          this.favorites.delete(id);
+          this.showToast('Removed from favorites');
+          action = 'remove';
+        } else {
+          this.favorites.add(id);
+          this.showToast('Added to favorites');
+          action = 'add';
+        }
+        if (window.trackEvent) {
+          window.trackEvent('favorite_toggled', { plugin_name: id, action: action });
+        }
+        this.save();
+        this.updateUI();
+        this.updateFavoritesCount();
+
+        // Re-apply filters if favorites filter is active
+        const favBtn = document.querySelector('.type-btn[data-type="favorites"]');
+        if (favBtn && favBtn.classList.contains('active')) {
+          window.dispatchEvent(new CustomEvent('reapply-filters'));
+        }
+      },
+
+      has(id) {
+        return this.favorites.has(id);
+      },
+
+      getAll() {
+        return Array.from(this.favorites);
+      },
+
+      save() {
+        localStorage.setItem('plugin-favorites', JSON.stringify(Array.from(this.favorites)));
+      },
+
+      updateUI() {
+        document.querySelectorAll('.bookmark-btn').forEach(btn => {
+          const id = btn.dataset.bookmarkId;
+          if (this.has(id)) {
+            btn.classList.add('active');
+            btn.textContent = '♥';
+            btn.title = 'Remove from favorites';
+          } else {
+            btn.classList.remove('active');
+            btn.textContent = '♡';
+            btn.title = 'Add to favorites';
+          }
+        });
+      },
+
+      updateFavoritesCount() {
+        const favBtn = document.getElementById('favorites-btn');
+        if (favBtn) {
+          const count = this.favorites.size;
+          favBtn.textContent = count > 0 ? `Favorites (${count})` : 'Favorites';
+        }
+      },
+
+      showToast(message) {
+        const existing = document.querySelector('.bookmark-toast');
+        if (existing) existing.remove();
+
+        const toast = document.createElement('div');
+        toast.className = 'bookmark-toast';
+        toast.textContent = message;
+        toast.style.cssText = `
+          position: fixed;
+          bottom: 2rem;
+          left: 50%;
+          transform: translateX(-50%);
+          background: #1a1a1a;
+          color: white;
+          padding: 0.75rem 1.25rem;
+          border-radius: 0;
+          font-size: 0.9rem;
+          z-index: 1001;
+          animation: fadeInOut 2s ease-in-out forwards;
+        `;
+        document.body.appendChild(toast);
+        setTimeout(() => toast.remove(), 2000);
+      }
+    };
+
+    document.addEventListener('DOMContentLoaded', () => {
+      BookmarkManager.init();
+
+      // Add click handlers to bookmark buttons
+      document.querySelectorAll('.bookmark-btn').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          BookmarkManager.toggle(btn.dataset.bookmarkId);
+        });
+      });
+    });
+  </script>
+
+  <CrossProperty eyebrow="From the workshop" />
+
+  <CompareBar />
+</BaseLayout>

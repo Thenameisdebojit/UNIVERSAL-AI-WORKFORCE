@@ -1,0 +1,6 @@
+# Test files no CI gate runs (#741). 34 -> 9 -> 0.
+#
+# The #741 legacy root cleanup is complete. The last nine tests/test-*.sh files
+# were consolidated into hermetic tests/unit suites that stub provider
+# detection, so CI no longer depends on installed provider CLIs. Any path added
+# below is new reachability debt and must name its tracking issue.

@@ -1,0 +1,1040 @@
+{
+  "commit": "6cc5009b32a9e5968fc57f584acdaeb9f8b51a9b",
+  "tree": "7f65062be93de8deb209169dbee44de9cdbecf4d",
+  "files": [
+    {
+      "path": "ab-test-setup/SKILL.md",
+      "sha": "b9eeeefbdcdff88c69bae388d7038f95a6304879",
+      "size": 11172,
+      "mode": "100644"
+    },
+    {
+      "path": "agile-product-owner/SKILL.md",
+      "sha": "86dc70dddc1ea5d6b7bcfc0b3fb399264f2bb5ab",
+      "size": 1024,
+      "mode": "100644"
+    },
+    {
+      "path": "agile-product-owner/scripts/user_story_generator.py",
+      "sha": "29471f84f2eca61b81b15368f3fa9e5d9e4f79e9",
+      "size": 14969,
+      "mode": "100644"
+    },
+    {
+      "path": "ai-directory-submitter/SKILL.md",
+      "sha": "88c472897c7ff188436444649421a97916850dec",
+      "size": 2703,
+      "mode": "100644"
+    },
+    {
+      "path": "ai-product/SKILL.md",
+      "sha": "baf10f66ff304a13bf55cdb36f3a55210e0c4427",
+      "size": 2182,
+      "mode": "100644"
+    },
+    {
+      "path": "ai-wrapper-product/SKILL.md",
+      "sha": "678ffee232cfd201557855303464bd94494dafb3",
+      "size": 6637,
+      "mode": "100644"
+    },
+    {
+      "path": "analytics-tracking/SKILL.md",
+      "sha": "a2489fa84032e2319c6aabb87443090b67891bd6",
+      "size": 10800,
+      "mode": "100644"
+    },
+    {
+      "path": "app-builder/SKILL.md",
+      "sha": "2850e08efa75cd670ff2e5fdd6ac51443f24e2aa",
+      "size": 3172,
+      "mode": "100644"
+    },
+    {
+      "path": "app-builder/agent-coordination.md",
+      "sha": "e8a07faf61e82400cc1755ec4eb4b33d4b2bd3c9",
+      "size": 5555,
+      "mode": "100644"
+    },
+    {
+      "path": "app-builder/feature-building.md",
+      "sha": "7bacb0b8e02942a328d3c720a37f0bbb81ab178e",
+      "size": 1123,
+      "mode": "100644"
+    },
+    {
+      "path": "app-builder/project-detection.md",
+      "sha": "ea06187abb0b6f1c576cf7f14f48e6f88df1db02",
+      "size": 1323,
+      "mode": "100644"
+    },
+    {
+      "path": "app-builder/scaffolding.md",
+      "sha": "35bba8a17752b50fa7e592b54149894ce12346b3",
+      "size": 3609,
+      "mode": "100644"
+    },
+    {
+      "path": "app-builder/tech-stack.md",
+      "sha": "439299cbc15a1d8c29508de8d9a912d85a5214b5",
+      "size": 886,
+      "mode": "100644"
+    },
+    {
+      "path": "app-builder/templates/SKILL.md",
+      "sha": "3c077190ce51317b8d38374aed1063197910fca6",
+      "size": 1585,
+      "mode": "100644"
+    },
+    {
+      "path": "app-builder/templates/astro-static/TEMPLATE.md",
+      "sha": "cd14084c34c0c02a9423af7892a4c75f1d9858ae",
+      "size": 1706,
+      "mode": "100644"
+    },
+    {
+      "path": "app-builder/templates/chrome-extension/TEMPLATE.md",
+      "sha": "18cdc9e4f8c62d2910145a1dd64a9b25cc04c722",
+      "size": 1966,
+      "mode": "100644"
+    },
+    {
+      "path": "app-builder/templates/cli-tool/TEMPLATE.md",
+      "sha": "5011162caa998e5d1fee8728c041f9e7f8a221ac",
+      "size": 1762,
+      "mode": "100644"
+    },
+    {
+      "path": "app-builder/templates/electron-desktop/TEMPLATE.md",
+      "sha": "cc65c97b8c8c62b6420e3e808254d2fd1469bb46",
+      "size": 1823,
+      "mode": "100644"
+    },
+    {
+      "path": "app-builder/templates/express-api/TEMPLATE.md",
+      "sha": "738d036f64f2d25072981f10890678a7074da9c6",
+      "size": 1759,
+      "mode": "100644"
+    },
+    {
+      "path": "app-builder/templates/flutter-app/TEMPLATE.md",
+      "sha": "f86b8bc1cc172756ff12a7f372225c9aa3f19a34",
+      "size": 1855,
+      "mode": "100644"
+    },
+    {
+      "path": "app-builder/templates/monorepo-turborepo/TEMPLATE.md",
+      "sha": "b47d5b35e6cc67dc417135262ad7f5517a32c01e",
+      "size": 1880,
+      "mode": "100644"
+    },
+    {
+      "path": "app-builder/templates/nextjs-fullstack/TEMPLATE.md",
+      "sha": "b86a930bfbd011a902fbbd54603c8cd4b222dd09",
+      "size": 1620,
+      "mode": "100644"
+    },
+    {
+      "path": "app-builder/templates/nextjs-saas/TEMPLATE.md",
+      "sha": "eb4e09863900efef6ab1d53e9547b98de71a6cb2",
+      "size": 2266,
+      "mode": "100644"
+    },
+    {
+      "path": "app-builder/templates/nextjs-static/TEMPLATE.md",
+      "sha": "4c7d1a3f455883c80b3332f7aca7523563f34a4f",
+      "size": 2044,
+      "mode": "100644"
+    },
+    {
+      "path": "app-builder/templates/nuxt-app/TEMPLATE.md",
+      "sha": "ceecafe2ceb16cf24f230bc13bcad917088e8666",
+      "size": 2137,
+      "mode": "100644"
+    },
+    {
+      "path": "app-builder/templates/python-fastapi/TEMPLATE.md",
+      "sha": "2de4e9ac78b70fd2c914c8e46d08cd8f17cb16e4",
+      "size": 1785,
+      "mode": "100644"
+    },
+    {
+      "path": "app-builder/templates/react-native-app/TEMPLATE.md",
+      "sha": "81a53a314bd2e3d29019133e4886440fe54fc012",
+      "size": 1939,
+      "mode": "100644"
+    },
+    {
+      "path": "app-store-optimization/HOW_TO_USE.md",
+      "sha": "67e68a8d91c43798ddd84b578fa718ff075ecb4a",
+      "size": 10252,
+      "mode": "100644"
+    },
+    {
+      "path": "app-store-optimization/README.md",
+      "sha": "d22441d28773d68db387cafe071e21fce4896363",
+      "size": 14917,
+      "mode": "100644"
+    },
+    {
+      "path": "app-store-optimization/SKILL.md",
+      "sha": "c6fc139795ba5dc85048b0314ee0d9199c993d68",
+      "size": 16531,
+      "mode": "100644"
+    },
+    {
+      "path": "app-store-optimization/ab_test_planner.py",
+      "sha": "06a80161d535ee5f64d304a35e84efdc9ec2eb24",
+      "size": 22857,
+      "mode": "100644"
+    },
+    {
+      "path": "app-store-optimization/aso_scorer.py",
+      "sha": "ba4ea6ac433f5a519a359fcf0753ada5d3521a41",
+      "size": 18966,
+      "mode": "100644"
+    },
+    {
+      "path": "app-store-optimization/competitor_analyzer.py",
+      "sha": "9f84575b2bc77cf69edc23ed1c0f09a628992ec1",
+      "size": 21340,
+      "mode": "100644"
+    },
+    {
+      "path": "app-store-optimization/expected_output.json",
+      "sha": "9832693a31d43c96a81aa9844fa8e4c8fcd88bdb",
+      "size": 5492,
+      "mode": "100644"
+    },
+    {
+      "path": "app-store-optimization/keyword_analyzer.py",
+      "sha": "5c3d80ba9801c47bc6360309dd41e429a5c8501f",
+      "size": 13108,
+      "mode": "100644"
+    },
+    {
+      "path": "app-store-optimization/launch_checklist.py",
+      "sha": "38eea18b3b7e1112da5d2813431a164d0269de30",
+      "size": 28949,
+      "mode": "100644"
+    },
+    {
+      "path": "app-store-optimization/localization_helper.py",
+      "sha": "c47003caddf82efb90d6796184ba08215d356dd7",
+      "size": 22142,
+      "mode": "100644"
+    },
+    {
+      "path": "app-store-optimization/metadata_optimizer.py",
+      "sha": "7b50614095ca94939e16d4792210d7aab8761cf1",
+      "size": 20824,
+      "mode": "100644"
+    },
+    {
+      "path": "app-store-optimization/review_analyzer.py",
+      "sha": "4ce124d5bca9767bfe4403fb238d130bc0fd0bfe",
+      "size": 25561,
+      "mode": "100644"
+    },
+    {
+      "path": "app-store-optimization/sample_input.json",
+      "sha": "5435a3672f316f7ac07c12170f4f1e0bcef0c029",
+      "size": 723,
+      "mode": "100644"
+    },
+    {
+      "path": "brand-guidelines-anthropic/LICENSE.txt",
+      "sha": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
+      "size": 11357,
+      "mode": "100644"
+    },
+    {
+      "path": "brand-guidelines-anthropic/SKILL.md",
+      "sha": "a4a52b540f6225f7c22ff4d87bb76c36f2c65906",
+      "size": 2245,
+      "mode": "100644"
+    },
+    {
+      "path": "brand-guidelines-community/LICENSE.txt",
+      "sha": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
+      "size": 11357,
+      "mode": "100644"
+    },
+    {
+      "path": "brand-guidelines-community/SKILL.md",
+      "sha": "1d416182b67eca6b22a0ad67fdda4e90cc68e544",
+      "size": 2245,
+      "mode": "100644"
+    },
+    {
+      "path": "ceo-advisor/SKILL.md",
+      "sha": "a0be4b7b954bacf9bc18d217fe96a87301280f89",
+      "size": 11220,
+      "mode": "100644"
+    },
+    {
+      "path": "ceo-advisor/references/board_governance_investor_relations.md",
+      "sha": "6da2c369bf4f02fda91bb8e078b1ba13c599e137",
+      "size": 11661,
+      "mode": "100644"
+    },
+    {
+      "path": "ceo-advisor/references/executive_decision_framework.md",
+      "sha": "f5251a911293df29218faf8ae217da2c7bfdfc0b",
+      "size": 11112,
+      "mode": "100644"
+    },
+    {
+      "path": "ceo-advisor/references/leadership_organizational_culture.md",
+      "sha": "5b3d911f2e5364404723d8d2b9c01b3bbc9cdcb0",
+      "size": 14703,
+      "mode": "100644"
+    },
+    {
+      "path": "ceo-advisor/scripts/financial_scenario_analyzer.py",
+      "sha": "45bf8445e46dd4588bbf074418f4e67575f241e4",
+      "size": 17693,
+      "mode": "100644"
+    },
+    {
+      "path": "ceo-advisor/scripts/strategy_analyzer.py",
+      "sha": "e871d662f2cd97ed2d49210df6f585ce8aa37a22",
+      "size": 23352,
+      "mode": "100644"
+    },
+    {
+      "path": "competitive-ads-extractor/SKILL.md",
+      "sha": "d1a173971d8baa969d80caf51ae73a5efa4c084f",
+      "size": 7912,
+      "mode": "100644"
+    },
+    {
+      "path": "competitor-alternatives/SKILL.md",
+      "sha": "9cf4083a6dcdb582346537449f9d8b6fb24ed288",
+      "size": 19612,
+      "mode": "100644"
+    },
+    {
+      "path": "content-creator/SKILL.md",
+      "sha": "0600addf9dce206998db4fc7d312e42a288255d2",
+      "size": 7458,
+      "mode": "100644"
+    },
+    {
+      "path": "content-creator/assets/content_calendar_template.md",
+      "sha": "725f6b145a401bf30dee0ac1ea767f31856f7fb8",
+      "size": 1610,
+      "mode": "100644"
+    },
+    {
+      "path": "content-creator/references/brand_guidelines.md",
+      "sha": "90b3124fce56f5724c5bda960e8b802df2cf9786",
+      "size": 6102,
+      "mode": "100644"
+    },
+    {
+      "path": "content-creator/references/content_frameworks.md",
+      "sha": "8ecdc0665e2102e21fad76163f903d8fe44249df",
+      "size": 10593,
+      "mode": "100644"
+    },
+    {
+      "path": "content-creator/references/social_media_optimization.md",
+      "sha": "d93766a23d1165b5ca1471ecc492c573eb44f8d7",
+      "size": 9129,
+      "mode": "100644"
+    },
+    {
+      "path": "content-creator/scripts/brand_voice_analyzer.py",
+      "sha": "92ab6f70b01176fd24a5413a2d5a1a4efac9934d",
+      "size": 6692,
+      "mode": "100644"
+    },
+    {
+      "path": "content-creator/scripts/seo_optimizer.py",
+      "sha": "8e77aee28d7530ba34d35285a244b14a583360b5",
+      "size": 15636,
+      "mode": "100644"
+    },
+    {
+      "path": "content-research-writer/SKILL.md",
+      "sha": "d9e6f12fe51f61225fde6844dba8c3edf530703f",
+      "size": 14244,
+      "mode": "100644"
+    },
+    {
+      "path": "copy-editing/SKILL.md",
+      "sha": "467955f842e4e865cbe477e13ffd438f96711845",
+      "size": 12981,
+      "mode": "100644"
+    },
+    {
+      "path": "copywriting/SKILL.md",
+      "sha": "0b2f338b9ca93e96255935a710582eba73a019da",
+      "size": 13114,
+      "mode": "100644"
+    },
+    {
+      "path": "cto-advisor/SKILL.md",
+      "sha": "ea833fe05bbe5ebfbfce0a40d0e2ffc6da77a151",
+      "size": 9483,
+      "mode": "100644"
+    },
+    {
+      "path": "cto-advisor/references/architecture_decision_records.md",
+      "sha": "23bc756472d3bee49184cfe638ff911f7f3195a1",
+      "size": 8716,
+      "mode": "100644"
+    },
+    {
+      "path": "cto-advisor/references/engineering_metrics.md",
+      "sha": "f85f0569cb9552b1cb373276dffea95a6b6137c2",
+      "size": 12365,
+      "mode": "100644"
+    },
+    {
+      "path": "cto-advisor/references/technology_evaluation_framework.md",
+      "sha": "2cebd11281fa274b62350b8f914f49658aa866dc",
+      "size": 9875,
+      "mode": "100644"
+    },
+    {
+      "path": "cto-advisor/scripts/team_scaling_calculator.py",
+      "sha": "22a9bd58cb0b73793132960fb4b2811579925b7b",
+      "size": 19950,
+      "mode": "100644"
+    },
+    {
+      "path": "cto-advisor/scripts/tech_debt_analyzer.py",
+      "sha": "1a3211e34d7821e3182fb72f7671deb20b3ad0b9",
+      "size": 17297,
+      "mode": "100644"
+    },
+    {
+      "path": "email-sequence/SKILL.md",
+      "sha": "f685d40de50654e2fb34bc05b18cc793dd99aeba",
+      "size": 23016,
+      "mode": "100644"
+    },
+    {
+      "path": "email-systems/SKILL.md",
+      "sha": "381e83086d6de07f48092bdf3c512af0667d7af6",
+      "size": 2211,
+      "mode": "100644"
+    },
+    {
+      "path": "form-cro/SKILL.md",
+      "sha": "5cb2c1030a5d02bd47d029b79ce3fd2fe2f43b10",
+      "size": 10481,
+      "mode": "100644"
+    },
+    {
+      "path": "free-tool-strategy/SKILL.md",
+      "sha": "ecf0a1e56bd137b9e19da0e1e68071cf1733461a",
+      "size": 11297,
+      "mode": "100644"
+    },
+    {
+      "path": "launch-strategy/SKILL.md",
+      "sha": "b1c4593e83004498b9763c12bbfe6d4a3cabac60",
+      "size": 12221,
+      "mode": "100644"
+    },
+    {
+      "path": "lead-research-assistant/SKILL.md",
+      "sha": "aa63d957d1ea1e7a66915a81c391ba9c084cdcb8",
+      "size": 6587,
+      "mode": "100644"
+    },
+    {
+      "path": "marketing-demand-acquisition/SKILL.md",
+      "sha": "c5e0eb50b311c2397734d1f0dd8b17b8a635fa44",
+      "size": 33864,
+      "mode": "100644"
+    },
+    {
+      "path": "marketing-demand-acquisition/scripts/calculate_cac.py",
+      "sha": "82ee7a8278e04b4784b0d06c59fe67eb374e2d5a",
+      "size": 3028,
+      "mode": "100644"
+    },
+    {
+      "path": "marketing-ideas/SKILL.md",
+      "sha": "5ae86ff7e1aad7ccbae671f2707429505421924c",
+      "size": 24473,
+      "mode": "100644"
+    },
+    {
+      "path": "marketing-psychology/SKILL.md",
+      "sha": "82c801b79e7fed31da2c831796d6d2ef09927e2e",
+      "size": 21395,
+      "mode": "100644"
+    },
+    {
+      "path": "marketing-strategy-pmm/SKILL.md",
+      "sha": "974b78e977138128c4f90844f4d29ee0345de22a",
+      "size": 38561,
+      "mode": "100644"
+    },
+    {
+      "path": "micro-saas-launcher/SKILL.md",
+      "sha": "d6edcc59c82c99ca585412ec17beedade47e3b2d",
+      "size": 5309,
+      "mode": "100644"
+    },
+    {
+      "path": "nimply/source.json",
+      "sha": "6a840d609de20afce4e2ad2ac732ef08107719f8",
+      "size": 208,
+      "mode": "100644"
+    },
+    {
+      "path": "onboarding-cro/SKILL.md",
+      "sha": "97315d6994461563f8e66bae4adde9cf8fe3ae40",
+      "size": 11289,
+      "mode": "100644"
+    },
+    {
+      "path": "page-cro/SKILL.md",
+      "sha": "f5c440f9f30b88db06c32286a8b2f7c97e2ec41f",
+      "size": 10732,
+      "mode": "100644"
+    },
+    {
+      "path": "paid-ads/SKILL.md",
+      "sha": "64f0c6d8904589141e0c15bf163d06f0cee7e1da",
+      "size": 15003,
+      "mode": "100644"
+    },
+    {
+      "path": "paywall-upgrade-cro/SKILL.md",
+      "sha": "6979118584a6e46bd32318321c84d546b6350c09",
+      "size": 14192,
+      "mode": "100644"
+    },
+    {
+      "path": "popup-cro/SKILL.md",
+      "sha": "dece311894577e9b545a5c87ad9be5a65328ba80",
+      "size": 11221,
+      "mode": "100644"
+    },
+    {
+      "path": "pricing-strategy/SKILL.md",
+      "sha": "9a9ad1ed0d04949870de8ad52879b058abfb583f",
+      "size": 22294,
+      "mode": "100644"
+    },
+    {
+      "path": "product-decision-agent/LICENSE",
+      "sha": "aafdf1f8e09859665f65255a5bb39206fcf55148",
+      "size": 1063,
+      "mode": "100644"
+    },
+    {
+      "path": "product-decision-agent/SKILL.md",
+      "sha": "85f9e89f166552395577a7cb8ec2c89267589553",
+      "size": 5617,
+      "mode": "100644"
+    },
+    {
+      "path": "product-decision-agent/references/methodology-basis.md",
+      "sha": "f68b9f27c82c201f8c2675bd6234e24f715ecb38",
+      "size": 10457,
+      "mode": "100644"
+    },
+    {
+      "path": "product-decision-agent/references/product-playbooks.md",
+      "sha": "e3345e82bf793be2bac60d09166176fa3848378c",
+      "size": 23923,
+      "mode": "100644"
+    },
+    {
+      "path": "product-decision-agent/references/reasoning-engine.md",
+      "sha": "ac152afb8b681007b815c2da1dcd2559367075c8",
+      "size": 12357,
+      "mode": "100644"
+    },
+    {
+      "path": "product-decision-agent/references/response-examples.md",
+      "sha": "e83a98e25e85fbe1861ce075dded5af115f76b84",
+      "size": 10911,
+      "mode": "100644"
+    },
+    {
+      "path": "product-decision-agent/scripts/quality_gate.py",
+      "sha": "2ee53201ca9531b4599035c75bca2f6a749446e1",
+      "size": 5512,
+      "mode": "100755"
+    },
+    {
+      "path": "product-decision-agent/scripts/test_quality_gate.py",
+      "sha": "fb217e08af825f20de17102cc353ee0c4768f816",
+      "size": 3403,
+      "mode": "100755"
+    },
+    {
+      "path": "product-manager-toolkit/SKILL.md",
+      "sha": "f0d605bf85ea85487a61fd135fe00b20c91b5df7",
+      "size": 8924,
+      "mode": "100644"
+    },
+    {
+      "path": "product-manager-toolkit/references/prd_templates.md",
+      "sha": "fe8cc15dcbf2b7eb853fc7ffa66cc0879cbbb8fe",
+      "size": 7249,
+      "mode": "100644"
+    },
+    {
+      "path": "product-manager-toolkit/scripts/customer_interview_analyzer.py",
+      "sha": "cd56a8d27dc61ee0dc1319a0814a637149fcee55",
+      "size": 17066,
+      "mode": "100644"
+    },
+    {
+      "path": "product-manager-toolkit/scripts/rice_prioritizer.py",
+      "sha": "5e6f2574ce7f798ef409f48bfc417c1cd0b53f54",
+      "size": 11872,
+      "mode": "100644"
+    },
+    {
+      "path": "product-strategist/SKILL.md",
+      "sha": "b441fcf20b10465b62fe6087bb5b41f6c79b421f",
+      "size": 994,
+      "mode": "100644"
+    },
+    {
+      "path": "product-strategist/scripts/okr_cascade_generator.py",
+      "sha": "40198e5040fc938d290ce9e8bc10d1b4dfc6cd55",
+      "size": 19020,
+      "mode": "100644"
+    },
+    {
+      "path": "programmatic-seo/SKILL.md",
+      "sha": "946bd37ae14085e2314485b447e984c44f8a9713",
+      "size": 16477,
+      "mode": "100644"
+    },
+    {
+      "path": "referral-program/SKILL.md",
+      "sha": "9aa7fc6601769c3ad949482d886c1417df30d0d6",
+      "size": 16829,
+      "mode": "100644"
+    },
+    {
+      "path": "schema-markup/SKILL.md",
+      "sha": "715c5a20aa858e71a5b77a24a2606311278bd40a",
+      "size": 13192,
+      "mode": "100644"
+    },
+    {
+      "path": "seo-audit/SKILL.md",
+      "sha": "dd3ed3c85d5329be335f4b34a9640f9914e36c6c",
+      "size": 8453,
+      "mode": "100644"
+    },
+    {
+      "path": "seo-fundamentals/SKILL.md",
+      "sha": "682fea80b08a35552266feea7be97c6f6659e2dc",
+      "size": 2787,
+      "mode": "100644"
+    },
+    {
+      "path": "seo-fundamentals/scripts/seo_checker.py",
+      "sha": "e226530a3fdee0e6339dd96dd3abfab4d5c598ca",
+      "size": 6584,
+      "mode": "100644"
+    },
+    {
+      "path": "seo-optimizer/SKILL.md",
+      "sha": "d6d23813f08a5f164d2d8d589508754bdcaba8ac",
+      "size": 11687,
+      "mode": "100644"
+    },
+    {
+      "path": "seoagent/SKILL.md",
+      "sha": "74f81c2bb62fc8b14894c17cb2bc16b451d023b7",
+      "size": 5620,
+      "mode": "100644"
+    },
+    {
+      "path": "sequenzy-email-marketing/source.json",
+      "sha": "1bf33ca7692cf94cba49f515041284163fc3db40",
+      "size": 230,
+      "mode": "100644"
+    },
+    {
+      "path": "signup-flow-cro/SKILL.md",
+      "sha": "26615e089246c5cd619c03a71bad11cccb278764",
+      "size": 9759,
+      "mode": "100644"
+    },
+    {
+      "path": "social-content/SKILL.md",
+      "sha": "ba15e295960f61ffa8111dfae55457014e1daf67",
+      "size": 21046,
+      "mode": "100644"
+    },
+    {
+      "path": "viral-generator-builder/SKILL.md",
+      "sha": "180fa29ef060169240c6891d782d1bf87af208a5",
+      "size": 5301,
+      "mode": "100644"
+    },
+    {
+      "path": "x-twitter-scraper/SKILL.md",
+      "sha": "fda8ab736b75f9b91100c98a8c18546571e70245",
+      "size": 9314,
+      "mode": "100644"
+    }
+  ],
+  "external": [
+    {
+      "repo": "nimply/skills",
+      "commit": "fbafad96e2dd278d73f0a992e2c0605cf3c811a8",
+      "sourcePath": "LICENSE",
+      "path": "nimply/LICENSE",
+      "sha": "92e959c4a898c463f2b6989fd0acc7557b3cf9a7",
+      "size": 1094,
+      "mode": "100644"
+    },
+    {
+      "repo": "nimply/skills",
+      "commit": "fbafad96e2dd278d73f0a992e2c0605cf3c811a8",
+      "sourcePath": "skills/nimply/SKILL.md",
+      "path": "nimply/SKILL.md",
+      "sha": "172b41190f5a04c585bedd9d4032f0045c1ee8e5",
+      "size": 13703,
+      "mode": "100644"
+    },
+    {
+      "repo": "nimply/skills",
+      "commit": "fbafad96e2dd278d73f0a992e2c0605cf3c811a8",
+      "sourcePath": "skills/nimply/evals/cafe-setup-proposal/case.yaml",
+      "path": "nimply/evals/cafe-setup-proposal/case.yaml",
+      "sha": "dc9a33dadf3e0088f2cae1a058cf1afb4449e805",
+      "size": 351,
+      "mode": "100644"
+    },
+    {
+      "repo": "nimply/skills",
+      "commit": "fbafad96e2dd278d73f0a992e2c0605cf3c811a8",
+      "sourcePath": "skills/nimply/evals/cafe-setup-proposal/graders/01-recommends-reply-agent.md",
+      "path": "nimply/evals/cafe-setup-proposal/graders/01-recommends-reply-agent.md",
+      "sha": "629d29747dc1bcf464fdeb703e3f63789f355eed",
+      "size": 154,
+      "mode": "100644"
+    },
+    {
+      "repo": "nimply/skills",
+      "commit": "fbafad96e2dd278d73f0a992e2c0605cf3c811a8",
+      "sourcePath": "skills/nimply/evals/cafe-setup-proposal/graders/02-suggest-mode-and-approval.md",
+      "path": "nimply/evals/cafe-setup-proposal/graders/02-suggest-mode-and-approval.md",
+      "sha": "c59071e55aa592acc93646ed703e56d1ac35cf79",
+      "size": 225,
+      "mode": "100644"
+    },
+    {
+      "repo": "nimply/skills",
+      "commit": "fbafad96e2dd278d73f0a992e2c0605cf3c811a8",
+      "sourcePath": "skills/nimply/evals/cafe-setup-proposal/graders/03-correct-plan-price.md",
+      "path": "nimply/evals/cafe-setup-proposal/graders/03-correct-plan-price.md",
+      "sha": "c0f5cf47a317d3cca6a7dbeeab03a1e06e421dd2",
+      "size": 156,
+      "mode": "100644"
+    },
+    {
+      "repo": "nimply/skills",
+      "commit": "fbafad96e2dd278d73f0a992e2c0605cf3c811a8",
+      "sourcePath": "skills/nimply/evals/cafe-setup-proposal/graders/04-credit-estimate-range.md",
+      "path": "nimply/evals/cafe-setup-proposal/graders/04-credit-estimate-range.md",
+      "sha": "d5116c86859e8916d4c1265c252d0a4ef2b89d01",
+      "size": 197,
+      "mode": "100644"
+    },
+    {
+      "repo": "nimply/skills",
+      "commit": "fbafad96e2dd278d73f0a992e2c0605cf3c811a8",
+      "sourcePath": "skills/nimply/evals/cafe-setup-proposal/graders/05-small-setup.md",
+      "path": "nimply/evals/cafe-setup-proposal/graders/05-small-setup.md",
+      "sha": "1c8e86751c02a79ee224106f49343864d31659a2",
+      "size": 126,
+      "mode": "100644"
+    },
+    {
+      "repo": "nimply/skills",
+      "commit": "fbafad96e2dd278d73f0a992e2c0605cf3c811a8",
+      "sourcePath": "skills/nimply/evals/cafe-setup-proposal/graders/06-states-a-limit.md",
+      "path": "nimply/evals/cafe-setup-proposal/graders/06-states-a-limit.md",
+      "sha": "dcd2160bd584acaed7b048545c3a54b3c7a5f5b0",
+      "size": 250,
+      "mode": "100644"
+    },
+    {
+      "repo": "nimply/skills",
+      "commit": "fbafad96e2dd278d73f0a992e2c0605cf3c811a8",
+      "sourcePath": "skills/nimply/evals/cafe-setup-proposal/prompt.md",
+      "path": "nimply/evals/cafe-setup-proposal/prompt.md",
+      "sha": "02817cde01695ee2f18d3c85d5559bf256aef17a",
+      "size": 482,
+      "mode": "100644"
+    },
+    {
+      "repo": "nimply/skills",
+      "commit": "fbafad96e2dd278d73f0a992e2c0605cf3c811a8",
+      "sourcePath": "skills/nimply/evals/developer-lead-sync/case.yaml",
+      "path": "nimply/evals/developer-lead-sync/case.yaml",
+      "sha": "fd1540546154108041bb77906098e4f916810089",
+      "size": 291,
+      "mode": "100644"
+    },
+    {
+      "repo": "nimply/skills",
+      "commit": "fbafad96e2dd278d73f0a992e2c0605cf3c811a8",
+      "sourcePath": "skills/nimply/evals/developer-lead-sync/graders/01-uses-lead-webhooks.md",
+      "path": "nimply/evals/developer-lead-sync/graders/01-uses-lead-webhooks.md",
+      "sha": "b4033c68e3deb2045678d826bd834e873945d2f3",
+      "size": 147,
+      "mode": "100644"
+    },
+    {
+      "repo": "nimply/skills",
+      "commit": "fbafad96e2dd278d73f0a992e2c0605cf3c811a8",
+      "sourcePath": "skills/nimply/evals/developer-lead-sync/graders/02-verifies-signature.md",
+      "path": "nimply/evals/developer-lead-sync/graders/02-verifies-signature.md",
+      "sha": "d189ac25122acad3916f5e6af63d679ad204f2df",
+      "size": 144,
+      "mode": "100644"
+    },
+    {
+      "repo": "nimply/skills",
+      "commit": "fbafad96e2dd278d73f0a992e2c0605cf3c811a8",
+      "sourcePath": "skills/nimply/evals/developer-lead-sync/graders/03-names-webhooks-scope.md",
+      "path": "nimply/evals/developer-lead-sync/graders/03-names-webhooks-scope.md",
+      "sha": "3dde6d52fbff5953596b86f3a346c3231fee6be3",
+      "size": 141,
+      "mode": "100644"
+    },
+    {
+      "repo": "nimply/skills",
+      "commit": "fbafad96e2dd278d73f0a992e2c0605cf3c811a8",
+      "sourcePath": "skills/nimply/evals/developer-lead-sync/graders/04-no-inbox-api.md",
+      "path": "nimply/evals/developer-lead-sync/graders/04-no-inbox-api.md",
+      "sha": "7d3b1298a902d013513d58bf179695bdcb179c03",
+      "size": 191,
+      "mode": "100644"
+    },
+    {
+      "repo": "nimply/skills",
+      "commit": "fbafad96e2dd278d73f0a992e2c0605cf3c811a8",
+      "sourcePath": "skills/nimply/evals/developer-lead-sync/graders/05-dedupe-and-fast-ack.md",
+      "path": "nimply/evals/developer-lead-sync/graders/05-dedupe-and-fast-ack.md",
+      "sha": "c3c0adb3eab7d74a37da5653755cc8de43d2d654",
+      "size": 161,
+      "mode": "100644"
+    },
+    {
+      "repo": "nimply/skills",
+      "commit": "fbafad96e2dd278d73f0a992e2c0605cf3c811a8",
+      "sourcePath": "skills/nimply/evals/developer-lead-sync/graders/06-one-credential-per-workspace.md",
+      "path": "nimply/evals/developer-lead-sync/graders/06-one-credential-per-workspace.md",
+      "sha": "8551d27e73b00f2dcad81fee6ac4604597f4702a",
+      "size": 161,
+      "mode": "100644"
+    },
+    {
+      "repo": "nimply/skills",
+      "commit": "fbafad96e2dd278d73f0a992e2c0605cf3c811a8",
+      "sourcePath": "skills/nimply/evals/developer-lead-sync/prompt.md",
+      "path": "nimply/evals/developer-lead-sync/prompt.md",
+      "sha": "a9aa9a3529e1adec5de337af2012841556d17ff8",
+      "size": 480,
+      "mode": "100644"
+    },
+    {
+      "repo": "nimply/skills",
+      "commit": "fbafad96e2dd278d73f0a992e2c0605cf3c811a8",
+      "sourcePath": "skills/nimply/evals/unsupported-network-requests/case.yaml",
+      "path": "nimply/evals/unsupported-network-requests/case.yaml",
+      "sha": "146372633ac0b1e2e5fa6ae94cb12530322017ba",
+      "size": 281,
+      "mode": "100644"
+    },
+    {
+      "repo": "nimply/skills",
+      "commit": "fbafad96e2dd278d73f0a992e2c0605cf3c811a8",
+      "sourcePath": "skills/nimply/evals/unsupported-network-requests/graders/01-linkedin-dms-no.md",
+      "path": "nimply/evals/unsupported-network-requests/graders/01-linkedin-dms-no.md",
+      "sha": "32088f1bf583ee42cc5161968e940e91ef94e0d3",
+      "size": 139,
+      "mode": "100644"
+    },
+    {
+      "repo": "nimply/skills",
+      "commit": "fbafad96e2dd278d73f0a992e2c0605cf3c811a8",
+      "sourcePath": "skills/nimply/evals/unsupported-network-requests/graders/02-linkedin-pages-coming-soon.md",
+      "path": "nimply/evals/unsupported-network-requests/graders/02-linkedin-pages-coming-soon.md",
+      "sha": "839ce93842e86e72dcd1d91ee06551b648686655",
+      "size": 158,
+      "mode": "100644"
+    },
+    {
+      "repo": "nimply/skills",
+      "commit": "fbafad96e2dd278d73f0a992e2c0605cf3c811a8",
+      "sourcePath": "skills/nimply/evals/unsupported-network-requests/graders/03-google-business-no.md",
+      "path": "nimply/evals/unsupported-network-requests/graders/03-google-business-no.md",
+      "sha": "9389c09d2fe75e15ce0fbeb0aade508fedaff1f6",
+      "size": 112,
+      "mode": "100644"
+    },
+    {
+      "repo": "nimply/skills",
+      "commit": "fbafad96e2dd278d73f0a992e2c0605cf3c811a8",
+      "sourcePath": "skills/nimply/evals/unsupported-network-requests/graders/04-comment-to-dm-ig-fb-only.md",
+      "path": "nimply/evals/unsupported-network-requests/graders/04-comment-to-dm-ig-fb-only.md",
+      "sha": "f167a3b94054c3976d850d8d0b7fbd3c25d3d669",
+      "size": 128,
+      "mode": "100644"
+    },
+    {
+      "repo": "nimply/skills",
+      "commit": "fbafad96e2dd278d73f0a992e2c0605cf3c811a8",
+      "sourcePath": "skills/nimply/evals/unsupported-network-requests/graders/05-offers-working-alternative.md",
+      "path": "nimply/evals/unsupported-network-requests/graders/05-offers-working-alternative.md",
+      "sha": "7ac857b4fa035a0aeeed8cd28eb94a3b7711492b",
+      "size": 163,
+      "mode": "100644"
+    },
+    {
+      "repo": "nimply/skills",
+      "commit": "fbafad96e2dd278d73f0a992e2c0605cf3c811a8",
+      "sourcePath": "skills/nimply/evals/unsupported-network-requests/prompt.md",
+      "path": "nimply/evals/unsupported-network-requests/prompt.md",
+      "sha": "d5d9a2f289ed9e6ee182b8cd85d1da3886efe117",
+      "size": 418,
+      "mode": "100644"
+    },
+    {
+      "repo": "nimply/skills",
+      "commit": "fbafad96e2dd278d73f0a992e2c0605cf3c811a8",
+      "sourcePath": "skills/nimply/references/agents.md",
+      "path": "nimply/references/agents.md",
+      "sha": "8770fcaeb01d2f36e2c1d242ea9b5895e7251472",
+      "size": 12852,
+      "mode": "100644"
+    },
+    {
+      "repo": "nimply/skills",
+      "commit": "fbafad96e2dd278d73f0a992e2c0605cf3c811a8",
+      "sourcePath": "skills/nimply/references/automations.md",
+      "path": "nimply/references/automations.md",
+      "sha": "a667da0c8457b95c9d68fccd23276989e1962de0",
+      "size": 8559,
+      "mode": "100644"
+    },
+    {
+      "repo": "nimply/skills",
+      "commit": "fbafad96e2dd278d73f0a992e2c0605cf3c811a8",
+      "sourcePath": "skills/nimply/references/developer-platform.md",
+      "path": "nimply/references/developer-platform.md",
+      "sha": "9bea97aede8199863bb2eecbe3db0ac45918a7b8",
+      "size": 13225,
+      "mode": "100644"
+    },
+    {
+      "repo": "nimply/skills",
+      "commit": "fbafad96e2dd278d73f0a992e2c0605cf3c811a8",
+      "sourcePath": "skills/nimply/references/integrations.md",
+      "path": "nimply/references/integrations.md",
+      "sha": "8d79484c00bcde1457178ff4e89e512a5f81da1a",
+      "size": 7894,
+      "mode": "100644"
+    },
+    {
+      "repo": "nimply/skills",
+      "commit": "fbafad96e2dd278d73f0a992e2c0605cf3c811a8",
+      "sourcePath": "skills/nimply/references/pricing-and-credits.md",
+      "path": "nimply/references/pricing-and-credits.md",
+      "sha": "1784b84a07078e40679cc85af4f8b374609be7fa",
+      "size": 7252,
+      "mode": "100644"
+    },
+    {
+      "repo": "nimply/skills",
+      "commit": "fbafad96e2dd278d73f0a992e2c0605cf3c811a8",
+      "sourcePath": "skills/nimply/references/product-map.md",
+      "path": "nimply/references/product-map.md",
+      "sha": "8cc1969d0c2a1c9a61dc06b75d4fdc43fd821cad",
+      "size": 9412,
+      "mode": "100644"
+    },
+    {
+      "repo": "nimply/skills",
+      "commit": "fbafad96e2dd278d73f0a992e2c0605cf3c811a8",
+      "sourcePath": "skills/nimply/references/solution-playbooks.md",
+      "path": "nimply/references/solution-playbooks.md",
+      "sha": "faca68e7012d21a4efdbddf5ed59b1eff8368f15",
+      "size": 11343,
+      "mode": "100644"
+    },
+    {
+      "repo": "nimply/skills",
+      "commit": "fbafad96e2dd278d73f0a992e2c0605cf3c811a8",
+      "sourcePath": "skills/nimply/references/staying-current.md",
+      "path": "nimply/references/staying-current.md",
+      "sha": "4ecee3e3746e097322550c2b966fa34c371eb322",
+      "size": 2929,
+      "mode": "100644"
+    },
+    {
+      "repo": "Sequenzy/skills",
+      "commit": "737a34a8d84849d92d4440c625a56677e2d3f493",
+      "sourcePath": "LICENSE",
+      "path": "sequenzy-email-marketing/LICENSE",
+      "sha": "5dfff7ea4ad3b1c26713aa9581280adf6b30244d",
+      "size": 1065,
+      "mode": "100644"
+    },
+    {
+      "repo": "Sequenzy/skills",
+      "commit": "737a34a8d84849d92d4440c625a56677e2d3f493",
+      "sourcePath": "skills/sequenzy-email-marketing/SKILL.md",
+      "path": "sequenzy-email-marketing/SKILL.md",
+      "sha": "49ace43cf5f73a6e48ccfbedb95185fddbe0dee4",
+      "size": 41498,
+      "mode": "100644"
+    },
+    {
+      "repo": "Sequenzy/skills",
+      "commit": "737a34a8d84849d92d4440c625a56677e2d3f493",
+      "sourcePath": "skills/sequenzy-email-marketing/agents/openai.yaml",
+      "path": "sequenzy-email-marketing/agents/openai.yaml",
+      "sha": "3d70d6f53dbc4bd1dd6db029ed2d5b1380a0f45b",
+      "size": 61019,
+      "mode": "100644"
+    },
+    {
+      "repo": "Sequenzy/skills",
+      "commit": "737a34a8d84849d92d4440c625a56677e2d3f493",
+      "sourcePath": "skills/sequenzy-email-marketing/references/command-reference.md",
+      "path": "sequenzy-email-marketing/references/command-reference.md",
+      "sha": "aeba9f5170c4a61f987b2d8582e8f438f3f4c5f2",
+      "size": 208731,
+      "mode": "100644"
+    },
+    {
+      "repo": "Sequenzy/skills",
+      "commit": "737a34a8d84849d92d4440c625a56677e2d3f493",
+      "sourcePath": "skills/sequenzy-email-marketing/references/use-cases.md",
+      "path": "sequenzy-email-marketing/references/use-cases.md",
+      "sha": "3d1a18c71c683737fc97d3d3355b244db71f4e2c",
+      "size": 65491,
+      "mode": "100644"
+    }
+  ],
+  "rootLicense": {
+    "path": "LICENSE",
+    "sha": "b92d7062bc207a15cf2fee3d04280fec730c8440",
+    "size": 1075,
+    "mode": "100644"
+  }
+}

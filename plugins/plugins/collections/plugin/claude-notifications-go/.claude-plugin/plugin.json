@@ -1,0 +1,22 @@
+{
+    "name": "claude-notifications-go",
+    "displayName": "Agent Notifications",
+    "version": "1.51.6",
+    "description": "Agent Notifications for Claude and Codex CLI (Go implementation)",
+    "author": {
+        "name": "777genius",
+        "email": "iliyazelenkog@gmail.com"
+    },
+    "license": "GPL-3.0",
+    "repository": "https://github.com/777genius/agent-notifications",
+    "metadata": {
+        "renamePolicy": "Legacy Claude identity. Do not rename; see docs/CLAUDE_PLUGIN_IDENTITY.md."
+    },
+    "keywords": ["notifications", "alerts", "productivity", "go"],
+    "commands": [
+        "./commands/init.md",
+        "./commands/settings.md",
+        "./commands/notifications-init.md",
+        "./commands/notifications-settings.md"
+    ]
+}

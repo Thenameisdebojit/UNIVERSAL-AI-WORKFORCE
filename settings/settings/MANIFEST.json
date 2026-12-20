@@ -1,0 +1,498 @@
+{
+  "source": "https://github.com/davila7/claude-code-templates",
+  "commit": "f03154597224a79e3f1cc19b83858800702f60d2",
+  "sourceDirectory": "cli-tool/components/settings/",
+  "gitBlobHash": "sha1(\"blob \" + byteLength + NUL + content)",
+  "files": [
+    {
+      "path": "api/bedrock-configuration.json",
+      "size": 330,
+      "gitBlobSha1": "ec19f989d50c3c848aac383da0020c9d5e5135d2"
+    },
+    {
+      "path": "api/corporate-proxy.json",
+      "size": 346,
+      "gitBlobSha1": "17ffbce22f1b7f68ff999da16c54e7a613e718dd"
+    },
+    {
+      "path": "api/custom-headers.json",
+      "size": 360,
+      "gitBlobSha1": "b43fa388e41b2e347649ba855738b442a7915181"
+    },
+    {
+      "path": "api/vertex-configuration.json",
+      "size": 981,
+      "gitBlobSha1": "a8edf0bc2b79a26b4cc6a6ab3d90604353d29e35"
+    },
+    {
+      "path": "appearance/halloween-spinner.json",
+      "size": 555,
+      "gitBlobSha1": "c04e9ef2a8c955e13b523ce5e886ddcf4b0df195"
+    },
+    {
+      "path": "appearance/halloween-theme.json",
+      "size": 1037,
+      "gitBlobSha1": "3b745c5a29af2510950b4d99fa580cadc26c966b"
+    },
+    {
+      "path": "authentication/api-key-helper.json",
+      "size": 379,
+      "gitBlobSha1": "61381286bb89a65984993bc98dd3810a4daa3c15"
+    },
+    {
+      "path": "authentication/force-claudeai-login.json",
+      "size": 277,
+      "gitBlobSha1": "7ac1b896a546a1bb235463446f5891d2ebd35023"
+    },
+    {
+      "path": "authentication/force-console-login.json",
+      "size": 283,
+      "gitBlobSha1": "ffd0e0e71d0595f04eb3834e11411e3ee5570b2e"
+    },
+    {
+      "path": "cleanup/retention-7-days.json",
+      "size": 101,
+      "gitBlobSha1": "5d832f9bcac8798ba7ce01ea6599117b2d1cc7cd"
+    },
+    {
+      "path": "cleanup/retention-90-days.json",
+      "size": 112,
+      "gitBlobSha1": "8faf33330c2e0b02636765aa33b9ff0b692699de"
+    },
+    {
+      "path": "environment/bash-timeouts.json",
+      "size": 350,
+      "gitBlobSha1": "489ad3f995f177f3aa80a3d8128f65c22d34b323"
+    },
+    {
+      "path": "environment/claude-lean-slim.json",
+      "size": 705,
+      "gitBlobSha1": "1867f2d5153eb479b16679fe8ac14a745d4a75a9"
+    },
+    {
+      "path": "environment/code-mode.json",
+      "size": 714,
+      "gitBlobSha1": "3dfb2011e48a3c85d4e6787cb211b76e3f3439ca"
+    },
+    {
+      "path": "environment/dependency-cooldown.json",
+      "size": 1203,
+      "gitBlobSha1": "7a7393a1116f8860d5212b46e0685b0745d739f5"
+    },
+    {
+      "path": "environment/development-utils.json",
+      "size": 380,
+      "gitBlobSha1": "50619320efc64e50b557aeb24d3b4f50736791c6"
+    },
+    {
+      "path": "environment/force-terminal-images.json",
+      "size": 555,
+      "gitBlobSha1": "9c16dc78c391c07303abb75a578138c7060d81e5"
+    },
+    {
+      "path": "environment/friday-deploy-warning.json",
+      "size": 345,
+      "gitBlobSha1": "e1e2cafc3acf0121a590d6922d6be6f6866af8bf"
+    },
+    {
+      "path": "environment/idle-compaction-early.json",
+      "size": 625,
+      "gitBlobSha1": "6aca81aae0ac944c6bb5bb5ca4cabaa962c84594"
+    },
+    {
+      "path": "environment/idle-compaction-off.json",
+      "size": 513,
+      "gitBlobSha1": "e4bc4f2acea10265fc440a4d12965baffde1fa27"
+    },
+    {
+      "path": "environment/performance-optimization.json",
+      "size": 385,
+      "gitBlobSha1": "5b5b7d1378d668dfb40829546a3c9a9d1049eead"
+    },
+    {
+      "path": "environment/privacy-focused.json",
+      "size": 418,
+      "gitBlobSha1": "be46ef37826b40cb822f3e3dff92d788a468b089"
+    },
+    {
+      "path": "git/git-flow-settings.json",
+      "size": 8015,
+      "gitBlobSha1": "cccff7e6485268377032c8244463e264a65bee97"
+    },
+    {
+      "path": "global/aws-credentials.json",
+      "size": 326,
+      "gitBlobSha1": "e65d7bbd17f37e503c2836b85e2ad3cda9487c2d"
+    },
+    {
+      "path": "global/company-announcements.json",
+      "size": 522,
+      "gitBlobSha1": "36a9610f6b952aca7986ce401c4eaac98248e59c"
+    },
+    {
+      "path": "global/concise-mode.json",
+      "size": 399,
+      "gitBlobSha1": "5a7689840365d34b63b015ba061b0f30848ef3f8"
+    },
+    {
+      "path": "global/custom-model.json",
+      "size": 304,
+      "gitBlobSha1": "ba8c884d2fb8aed7b6e7ad0ff0ddd10d2d98d329"
+    },
+    {
+      "path": "global/git-commit-settings.json",
+      "size": 253,
+      "gitBlobSha1": "7e166206a817fcdf9043544e0294efd7fa5c4aca"
+    },
+    {
+      "path": "global/spinner-tips-override.json",
+      "size": 463,
+      "gitBlobSha1": "face1e0904fe0d61385fb577eac9dbf89137ee52"
+    },
+    {
+      "path": "hooks/subagent-lifecycle-logger.json",
+      "size": 1151,
+      "gitBlobSha1": "1097ac9ebd2ca0f280af0603564c7deb5e3643c1"
+    },
+    {
+      "path": "hooks/subagents-explore-only.json",
+      "size": 1508,
+      "gitBlobSha1": "8c81586f590a854dfc6a7a6ba13ba794be5eaaac"
+    },
+    {
+      "path": "mcp/disable-risky-servers.json",
+      "size": 308,
+      "gitBlobSha1": "dae2b2be56c3c9fdb1f503fb7805d054d05c2859"
+    },
+    {
+      "path": "mcp/enable-all-project-servers.json",
+      "size": 283,
+      "gitBlobSha1": "92e5292ae67e08f1163d275f0c463dd381ffcd5e"
+    },
+    {
+      "path": "mcp/enable-specific-servers.json",
+      "size": 313,
+      "gitBlobSha1": "93aab2538fe1a5d28832a1ee0799b1df2cd211b2"
+    },
+    {
+      "path": "mcp/mcp-timeouts.json",
+      "size": 331,
+      "gitBlobSha1": "6236ba763a6f6e6c66bef89cad8ca64bfe87f7db"
+    },
+    {
+      "path": "model/fable-5-2-advisor.json",
+      "size": 654,
+      "gitBlobSha1": "e02870ee00894bd86ec2b75a029601e53ec57b1e"
+    },
+    {
+      "path": "model/haiku-5-5-advisor.json",
+      "size": 638,
+      "gitBlobSha1": "3b39ed57132c603790a6ca60a8d4a64972ddaeda"
+    },
+    {
+      "path": "model/opus-5-5-advisor.json",
+      "size": 565,
+      "gitBlobSha1": "6cc5f6607986c4093ccb8954029e6f7fdd9fad91"
+    },
+    {
+      "path": "model/sonnet-5-5-advisor.json",
+      "size": 672,
+      "gitBlobSha1": "9064e88d13752628e9e3ab416e622033df35a84e"
+    },
+    {
+      "path": "model/sonnet-opus-advisor-haiku-subagents.json",
+      "size": 633,
+      "gitBlobSha1": "83eaf8020ac143d1058f86790591a25ef4cba210"
+    },
+    {
+      "path": "model/use-haiku.json",
+      "size": 375,
+      "gitBlobSha1": "12d6d3c7d3aa50d0d93faabccdf862fd4b6719ea"
+    },
+    {
+      "path": "model/use-opus.json",
+      "size": 367,
+      "gitBlobSha1": "7b004e8063ae006d3dd069f68158e47393c579d5"
+    },
+    {
+      "path": "model/use-sonnet.json",
+      "size": 368,
+      "gitBlobSha1": "d3705ceec3e0f14c4b93b114eaa9d5a5046bc210"
+    },
+    {
+      "path": "partnerships/glm-coding-plan.json",
+      "size": 725,
+      "gitBlobSha1": "a3c67d8e7c656a6684101d5d86ed539778a0bff4"
+    },
+    {
+      "path": "partnerships/minimax-provider.json",
+      "size": 591,
+      "gitBlobSha1": "0662edfa317e5ec9db857bf1acff518e8752e3be"
+    },
+    {
+      "path": "permissions/additional-directories.json",
+      "size": 376,
+      "gitBlobSha1": "799fefe378d67fda3046f9ed492982a835972e17"
+    },
+    {
+      "path": "permissions/allow-git-operations.json",
+      "size": 465,
+      "gitBlobSha1": "b442cfd33ed65580df3a6c931fa104533d3b4e3e"
+    },
+    {
+      "path": "permissions/allow-npm-commands.json",
+      "size": 244,
+      "gitBlobSha1": "42b2001256df425123398f51be6cc64d9e6dcc27"
+    },
+    {
+      "path": "permissions/deny-sensitive-files.json",
+      "size": 251,
+      "gitBlobSha1": "7dde5425bad9f606efc80ff5cd54526cc44f2ed7"
+    },
+    {
+      "path": "permissions/development-mode.json",
+      "size": 810,
+      "gitBlobSha1": "8414c64e06fb58ccb1d3b284bea565395e48277f"
+    },
+    {
+      "path": "permissions/mintlify-mcp-confirm-writes.json",
+      "size": 1602,
+      "gitBlobSha1": "846644f341042debb6e48e4de67925e8ab9a5375"
+    },
+    {
+      "path": "permissions/read-only-mode.json",
+      "size": 420,
+      "gitBlobSha1": "a94e31423f58109775b92b85d91119ea1ac2cc15"
+    },
+    {
+      "path": "permissions/stripe-mcp-confirm-writes.json",
+      "size": 700,
+      "gitBlobSha1": "f83091d7eb64912120606a375f4de6d420ab28fb"
+    },
+    {
+      "path": "statusline/asset-pipeline-controller-statusline.json",
+      "size": 1970,
+      "gitBlobSha1": "0b9d68dca21ba127ce7017f0ad192857690b2233"
+    },
+    {
+      "path": "statusline/bug-circus-statusline.json",
+      "size": 1216,
+      "gitBlobSha1": "a57e3d71a8fa4dcb2d79c223ee09915b536e1403"
+    },
+    {
+      "path": "statusline/ccx-handoff-statusline.json",
+      "size": 782,
+      "gitBlobSha1": "0e1f8cabae1c68d6eae7496bd1a82795664ecf43"
+    },
+    {
+      "path": "statusline/ccx-handoff-statusline.py",
+      "size": 3874,
+      "gitBlobSha1": "d046f03aacc9a1b6def439694e6d6e4b83a161cb"
+    },
+    {
+      "path": "statusline/cloudflare-pages-deployment-monitor.json",
+      "size": 2844,
+      "gitBlobSha1": "8c6c24e940404275afa4819df352079e18122518"
+    },
+    {
+      "path": "statusline/code-casino-statusline.json",
+      "size": 1182,
+      "gitBlobSha1": "22d86033511ef46af323d33542a448818b9f9e76"
+    },
+    {
+      "path": "statusline/code-spaceship-statusline.json",
+      "size": 1376,
+      "gitBlobSha1": "128bc0e4b4e02bb8aa1de8fa15ad242d2b7576b8"
+    },
+    {
+      "path": "statusline/colorful-statusline.json",
+      "size": 589,
+      "gitBlobSha1": "9dcee0ada5e62ecacd5905aae1a3d17a5966d42d"
+    },
+    {
+      "path": "statusline/command-statusline.json",
+      "size": 390,
+      "gitBlobSha1": "3e77c91ac3390ad4b4977c4d90586e81dc214711"
+    },
+    {
+      "path": "statusline/context-monitor.json",
+      "size": 400,
+      "gitBlobSha1": "08363d8f529efb51650d31c73261b51d61695573"
+    },
+    {
+      "path": "statusline/context-monitor.py",
+      "size": 9528,
+      "gitBlobSha1": "0bdd95566926c820eb243788d9cea81df2d2191b"
+    },
+    {
+      "path": "statusline/data-ocean-statusline.json",
+      "size": 1120,
+      "gitBlobSha1": "d9b610b965ffbe8cb2c405be1929c94b83241456"
+    },
+    {
+      "path": "statusline/deadline-countdown.json",
+      "size": 326,
+      "gitBlobSha1": "e767888af368e66395c9ed13ca2174c18cecf4f6"
+    },
+    {
+      "path": "statusline/deadline-countdown.py",
+      "size": 3112,
+      "gitBlobSha1": "93b0f80335e82452e9e9221773902383dcc3f348"
+    },
+    {
+      "path": "statusline/emotion-theater-statusline.json",
+      "size": 1100,
+      "gitBlobSha1": "ce87d99aa49121bfaa2fc448a41b8df58a062ddc"
+    },
+    {
+      "path": "statusline/game-performance-monitor-statusline.json",
+      "size": 2294,
+      "gitBlobSha1": "160af33d5482eb1dee2db12401e3166e523da825"
+    },
+    {
+      "path": "statusline/git-branch-statusline.json",
+      "size": 717,
+      "gitBlobSha1": "badfe64ee94419b77a43c0fb9a94c0a61bbaf6a9"
+    },
+    {
+      "path": "statusline/git-flow-status.json",
+      "size": 1762,
+      "gitBlobSha1": "f09224054a371eb611aa1bd53dfa883a99f939a5"
+    },
+    {
+      "path": "statusline/minimal-statusline.json",
+      "size": 444,
+      "gitBlobSha1": "946e84ad0bef60dd379f5c7133b2100fac05ead3"
+    },
+    {
+      "path": "statusline/multiplatform-build-status-statusline.json",
+      "size": 2659,
+      "gitBlobSha1": "e590c25f264ec73b1201d62fdc45661f5735553b"
+    },
+    {
+      "path": "statusline/neon-database-context.json",
+      "size": 2498,
+      "gitBlobSha1": "356f1b08dcdea4f9b1933be7507c181121dce982"
+    },
+    {
+      "path": "statusline/neon-database-dev.json",
+      "size": 3080,
+      "gitBlobSha1": "a37cfc2ef9b3865cbf297cb61953a6003af6df2b"
+    },
+    {
+      "path": "statusline/neon-database-resources.json",
+      "size": 3565,
+      "gitBlobSha1": "8b758af9539fdf302faf989191ec04eee6f94726"
+    },
+    {
+      "path": "statusline/productivity-rainbow-statusline.json",
+      "size": 1053,
+      "gitBlobSha1": "0b29b07ab4e9646cb2abfb89128c6c6274f3d549"
+    },
+    {
+      "path": "statusline/programmer-tamagotchi-statusline.json",
+      "size": 1593,
+      "gitBlobSha1": "b9becf01d72d2677164619f64e1969a7829e40bc"
+    },
+    {
+      "path": "statusline/programming-fitness-tracker-statusline.json",
+      "size": 1191,
+      "gitBlobSha1": "be9d170c012ccdd62e9e57b177788870353794f3"
+    },
+    {
+      "path": "statusline/project-info-statusline.json",
+      "size": 610,
+      "gitBlobSha1": "d64fcaad840bab79ba4f70da9014963e5f03be68"
+    },
+    {
+      "path": "statusline/rpg-status-bar-statusline.json",
+      "size": 1353,
+      "gitBlobSha1": "92e06baaa75c34ba45aee05061b949fa31f534ba"
+    },
+    {
+      "path": "statusline/time-statusline.json",
+      "size": 469,
+      "gitBlobSha1": "0d027b694445611b7cfb3b0f44d73d293eeaa39e"
+    },
+    {
+      "path": "statusline/unity-project-dashboard-statusline.json",
+      "size": 2091,
+      "gitBlobSha1": "57bf851074547c97668b55baec2900f5a66f84b1"
+    },
+    {
+      "path": "statusline/vercel-deployment-monitor.json",
+      "size": 1679,
+      "gitBlobSha1": "dd3c56a86c96bf2a801aee2ecb0101b9b4b5adbf"
+    },
+    {
+      "path": "statusline/vercel-error-alert-system.json",
+      "size": 1844,
+      "gitBlobSha1": "7e10fe5a75c7bd99ad147a11a40d43eba6c78367"
+    },
+    {
+      "path": "statusline/vercel-multi-env-status.json",
+      "size": 1622,
+      "gitBlobSha1": "280f7e999b79f2be89bf4cfff4d47546c5e3d000"
+    },
+    {
+      "path": "statusline/virtual-code-garden-statusline.json",
+      "size": 1233,
+      "gitBlobSha1": "058d5e34d8aafbccb6252b26cd03aae54f5acbd9"
+    },
+    {
+      "path": "statusline/worktree-context-statusline.json",
+      "size": 599,
+      "gitBlobSha1": "82a5856112962980e4891c827f80ff4b67e958a1"
+    },
+    {
+      "path": "statusline/worktree-context-statusline.py",
+      "size": 4570,
+      "gitBlobSha1": "9b1176a3d63a09cf386621e2407e90635cd34bd2"
+    },
+    {
+      "path": "statusline/zero-config-deployment-monitor.json",
+      "size": 2598,
+      "gitBlobSha1": "2147b0e4eec4c4bfe6abba4dc9f049482d2893df"
+    },
+    {
+      "path": "telemetry/custom-telemetry.json",
+      "size": 173,
+      "gitBlobSha1": "241cc0e0a4c3ddd79c0f81c775338714e3b72284"
+    },
+    {
+      "path": "telemetry/disable-telemetry.json",
+      "size": 110,
+      "gitBlobSha1": "31198e78f40dcbec52be5b6b9159a95f78d506ca"
+    },
+    {
+      "path": "telemetry/enable-telemetry.json",
+      "size": 145,
+      "gitBlobSha1": "4804b5768f0e2fbe0a472be07815f2a5206cd2c1"
+    },
+    {
+      "path": "telemetry/langsmith-tracing.json",
+      "size": 594,
+      "gitBlobSha1": "84a91e03c1f57222538be8f00435e3d3d1e28f7d"
+    }
+  ],
+  "repositoryFiles": [
+    {
+      "sourcePath": "LICENSE",
+      "packagePath": "LICENSE",
+      "size": 1075,
+      "gitBlobSha1": "b92d7062bc207a15cf2fee3d04280fec730c8440"
+    },
+    {
+      "sourcePath": "README.md",
+      "packagePath": "SOURCE-README.md",
+      "size": 13195,
+      "gitBlobSha1": "75b740b78e01065cf55133d2e9d4aad34bf9980f"
+    },
+    {
+      "sourcePath": "CONTRIBUTING.md",
+      "packagePath": "SOURCE-CONTRIBUTING.md",
+      "size": 16780,
+      "gitBlobSha1": "f7f91a8b5dd9b71169cf1c801df1f2d5565d2187"
+    }
+  ]
+}

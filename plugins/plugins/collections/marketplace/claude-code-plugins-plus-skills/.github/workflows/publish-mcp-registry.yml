@@ -1,0 +1,151 @@
+name: Publish MCP Servers to Registry
+
+on:
+  push:
+    tags:
+      - 'mcp-v*'
+  workflow_dispatch:
+    inputs:
+      server:
+        description: 'Server to publish (leave empty for all)'
+        type: choice
+        options:
+          - all
+          - project-health-auditor
+          - conversational-api-debugger
+          - domain-memory-agent
+          - ai-experiment-logger
+          - design-to-code
+          - lumera-agent-memory
+          - workflow-orchestrator
+        default: 'all'
+      dry_run:
+        description: 'Dry run - validate without publishing'
+        type: boolean
+        default: true
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  publish:
+    name: 'Publish MCP: ${{ matrix.server }}'
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        server:
+          - project-health-auditor
+          - conversational-api-debugger
+          - domain-memory-agent
+          - ai-experiment-logger
+          - design-to-code
+          - lumera-agent-memory
+          - workflow-orchestrator
+    steps:
+      - name: Check if should run
+        id: check
+        run: |
+          if [ "${{ inputs.server }}" = "all" ] || [ "${{ inputs.server }}" = "${{ matrix.server }}" ] || [ -z "${{ inputs.server }}" ]; then
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "should_run=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: steps.check.outputs.should_run == 'true'
+
+      - name: Install mcp-publisher
+        if: steps.check.outputs.should_run == 'true'
+        run: |
+          curl -L "https://github.com/modelcontextprotocol/registry/releases/download/latest/mcp-publisher_linux_amd64.tar.gz" -o mcp-publisher.tar.gz
+          tar xzf mcp-publisher.tar.gz
+          sudo mv mcp-publisher /usr/local/bin/
+          mcp-publisher --version
+
+      - name: Authenticate via GitHub OIDC
+        if: steps.check.outputs.should_run == 'true'
+        run: mcp-publisher login github-oidc
+
+      - name: Validate server.json
+        if: steps.check.outputs.should_run == 'true'
+        working-directory: plugins/mcp/${{ matrix.server }}
+        run: |
+          echo "Validating ${{ matrix.server }}..."
+          mcp-publisher validate
+
+      - name: Publish to MCP Registry
+        if: steps.check.outputs.should_run == 'true' && inputs.dry_run != true
+        working-directory: plugins/mcp/${{ matrix.server }}
+        run: |
+          echo "Publishing ${{ matrix.server }}..."
+          mcp-publisher publish
+
+      - name: Verify Publication
+        if: steps.check.outputs.should_run == 'true' && inputs.dry_run != true
+        run: |
+          sleep 3
+          echo "Verifying ${{ matrix.server }}..."
+          curl -s "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.jeremylongshore/${{ matrix.server }}" | head -20
+
+  prepare-publication-evidence:
+    name: Record exactly the completed MCP publication selection
+    needs: publish
+    if: ${{ always() && inputs.dry_run != true }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
+    outputs:
+      publication_report: ${{ steps.report.outputs.publication_report }}
+      sbom_artifact_id: ${{ steps.sbom-files.outputs.artifact-id }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: pnpm/action-setup@0977fd99725f1db4007ccb2928dbb4e90d06cc86 # v6
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - id: report
+        env:
+          SELECTION: ${{ inputs.server || 'all' }}
+          GH_TOKEN: ${{ github.token }}
+          WORKFLOW_HEAD: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          gh api --paginate --slurp "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}/attempts/${GITHUB_RUN_ATTEMPT}/jobs?per_page=100" > /tmp/mcp-publication-jobs.json
+          node scripts/completed-mcp-publications.mjs \
+            --jobs /tmp/mcp-publication-jobs.json --run-id "$GITHUB_RUN_ID" \
+            --attempt "$GITHUB_RUN_ATTEMPT" --head-sha "$WORKFLOW_HEAD" --selection "$SELECTION" \
+            > /tmp/completed-publications.json
+          if [ "$(jq length /tmp/completed-publications.json)" -gt 0 ]; then
+            node scripts/build-publication-report.mjs --completed /tmp/completed-publications.json --out /tmp/publication-report.json --sbom-dir /tmp/publication-sboms
+            echo "publication_report=$(jq -c . /tmp/publication-report.json)" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Hand off completed publication SBOM bytes
+        id: sbom-files
+        if: ${{ always() && steps.report.outputs.publication_report != '' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: publication-sboms-${{ github.run_id }}-${{ github.run_attempt }}
+          path: /tmp/publication-sboms/*.cdx.json
+          if-no-files-found: error
+          retention-days: 7
+          overwrite: false
+
+  emit-publication-evidence:
+    name: Emit signed evidence for every completed MCP publication
+    needs: prepare-publication-evidence
+    if: ${{ always() && needs.prepare-publication-evidence.outputs.publication_report != '' && needs.prepare-publication-evidence.outputs.sbom_artifact_id != '' }}
+    uses: ./.github/workflows/emit-publication-evidence.yml
+    permissions:
+      actions: read
+      checks: read
+      contents: write
+      id-token: write
+    with:
+      source_sha: ${{ github.sha }}
+      publication_report: ${{ needs.prepare-publication-evidence.outputs.publication_report }}
+      sbom_artifact_id: ${{ needs.prepare-publication-evidence.outputs.sbom_artifact_id }}

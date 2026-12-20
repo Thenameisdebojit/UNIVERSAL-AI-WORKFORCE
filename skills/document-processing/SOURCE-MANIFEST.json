@@ -1,0 +1,3190 @@
+{
+  "catalogRepository": "https://github.com/davila7/claude-code-templates",
+  "commit": "744d10fc89807f522da9a49f6f4c7a61f5f96afd",
+  "tree": "5a46351c7322d8c38f37c9260160a3935c099747",
+  "files": [
+    {
+      "path": "doc/LICENSE.txt",
+      "sha": "13e25df86ce06eb6488e6a6bc5c5847f5dedc352",
+      "size": 10776,
+      "mode": "100644"
+    },
+    {
+      "path": "doc/SKILL.md",
+      "sha": "2c275a085cb8a0cfad0a5d7196eb084537e32546",
+      "size": 3015,
+      "mode": "100644"
+    },
+    {
+      "path": "doc/agents/openai.yaml",
+      "sha": "27ce451bb48722fa3592b279efb56dfa1c0fc2a0",
+      "size": 271,
+      "mode": "100644"
+    },
+    {
+      "path": "doc/assets/doc-small.svg",
+      "sha": "97289eb28a926f4beb80a96ef467c8a876d6a377",
+      "size": 1678,
+      "mode": "100644"
+    },
+    {
+      "path": "doc/assets/doc.png",
+      "sha": "e16517899921ddc1e7691226014b7ef0256c4d54",
+      "size": 1211,
+      "mode": "100644"
+    },
+    {
+      "path": "doc/scripts/render_docx.py",
+      "sha": "907ec89c90ef71b646cad2dbe98dcae4bfe93dae",
+      "size": 9700,
+      "mode": "100755"
+    },
+    {
+      "path": "documentation-templates/SKILL.md",
+      "sha": "37b55c55568ded596b7626d9eac7dd7bee06936e",
+      "size": 3312,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/LICENSE.txt",
+      "sha": "c55ab42224874608473643de0a85736b7fec0730",
+      "size": 1467,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/SKILL.md",
+      "sha": "36ea48969a9d325705a2c40298bd0f6cc9b5bfb3",
+      "size": 20093,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/__init__.py",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "size": 1,
+      "mode": "100755"
+    },
+    {
+      "path": "docx-official/scripts/accept_changes.py",
+      "sha": "8e363161915d3720409bb8b6ef9bc4ade33b64e4",
+      "size": 4051,
+      "mode": "100755"
+    },
+    {
+      "path": "docx-official/scripts/comment.py",
+      "sha": "36e1c935f2aac390ed468d0637e83cea18decd64",
+      "size": 10694,
+      "mode": "100755"
+    },
+    {
+      "path": "docx-official/scripts/office/helpers/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/helpers/merge_runs.py",
+      "sha": "ad7c25eec0d064fbd9f5624b17b60e5dd49b5903",
+      "size": 5567,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/helpers/simplify_redlines.py",
+      "sha": "db963bb998d7d5a8517d8252ce82ec9ab28665bc",
+      "size": 5754,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/pack.py",
+      "sha": "db29ed8b1c3676a4980b2d67e9dfe432556d2e58",
+      "size": 4991,
+      "mode": "100755"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+      "sha": "6454ef9a94d52512e4905df61280a3fd1dafc0a4",
+      "size": 74984,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+      "sha": "afa4f463e3140a3f626c73f7966d689270d89b2c",
+      "size": 6956,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+      "sha": "64e66b8abd496d2e450c08110e40607e90b3fe13",
+      "size": 51302,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+      "sha": "687eea8297caa298581aa06c40ca40ef7b8a58bc",
+      "size": 624,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+      "sha": "6ac81b06b7a3ef916d677953084ae225504a77bc",
+      "size": 152039,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+      "sha": "1dbf05140d07fa014f18a5630acc0613d8058e52",
+      "size": 1231,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+      "sha": "f1af17db4e83b1c40152577eca4a575ab63a1ca7",
+      "size": 8862,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+      "sha": "0a185ab6ed0c2dd9b383a403c56c909bbab8b9a1",
+      "size": 14795,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
+      "sha": "14ef488865f3ae6150776220ebbcf4788f89066a",
+      "size": 83612,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+      "sha": "c20f3bf14720d34247e8e1302dc3c40f7b832099",
+      "size": 1269,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+      "sha": "ac60252262534e7b87523fd04d252f085b38bec0",
+      "size": 7328,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+      "sha": "424b8ba8d1f9ebb22ba72cdd174c8a2ade0ecf89",
+      "size": 6382,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+      "sha": "2bddce29214882eb9fdf2be8a50ed5bdd0c69dfc",
+      "size": 1248,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+      "sha": "8a8c18ba2d5caa7e60a365e77ae0d1b872141bb0",
+      "size": 880,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+      "sha": "5c42706a0d53c5e8b96818d9c29a292d1504f720",
+      "size": 2608,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+      "sha": "853c341c87feb51e10d757aea28b4185ae4c2731",
+      "size": 3507,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+      "sha": "da835ee82d5cc31be9fa9792512930f7ae3fb5ce",
+      "size": 7507,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+      "sha": "87ad2658fa51cb4c172f82d0fdf33a492a750eca",
+      "size": 23313,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+      "sha": "9e86f1b2be0d431cd3c250ddeaf4efabdbcb088b",
+      "size": 1367,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+      "sha": "d0be42e757f3cce533c1c80770239f0097d3de6b",
+      "size": 242277,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+      "sha": "8821dd183caf9c8c3b809e0e2d9e0df56c4e9ed9",
+      "size": 26148,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+      "sha": "ca2575c753be78cdaa96de56b3ff8770173c324d",
+      "size": 25279,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+      "sha": "dd079e603f5770176212776a1d565b108875cf64",
+      "size": 535,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+      "sha": "3dd6cf625a740398c2a4dc8abbe18e25e0ac5e9f",
+      "size": 5712,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+      "sha": "f1041e34ef365926f5670b896f5bb23e553ac36d",
+      "size": 4010,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+      "sha": "9c5b7a633411c2313ce839f748e4623bb0a70efe",
+      "size": 171367,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
+      "sha": "0f13678d80a762375223f060e23b56c7b2eac89e",
+      "size": 4646,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+      "sha": "a6de9d2733d3f0eea12ae87b24122495df1f0928",
+      "size": 1963,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+      "sha": "10e978b661fc291cbeea9ab0c248601cf216f96d",
+      "size": 2515,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
+      "sha": "4248bf7a39c793c9f319bae7d09f92983efe5368",
+      "size": 2856,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+      "sha": "56497467120b52b742756379959d4b2536be6df7",
+      "size": 1344,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/mce/mc.xsd",
+      "sha": "ef725457cf39116672e285d021be69b7ad022574",
+      "size": 3127,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/microsoft/wml-2010.xsd",
+      "sha": "f65f777730d82162f4248f03c703b1b85fda5fe2",
+      "size": 26549,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/microsoft/wml-2012.xsd",
+      "sha": "6b00755a9a8733f0fb171a47b25d0d7b4c70dee8",
+      "size": 3745,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/microsoft/wml-2018.xsd",
+      "sha": "f321d333a5e6ef98cbdfeeeaa334923e4cfc8a6c",
+      "size": 901,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/microsoft/wml-cex-2018.xsd",
+      "sha": "364c6a9b8df6e252bb5ae39e2ca031fcbfc4e8a5",
+      "size": 1778,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/microsoft/wml-cid-2016.xsd",
+      "sha": "fed9d15b7f504e14ac82793d79db2d7ad83d56ed",
+      "size": 1002,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+      "sha": "680cf15400cd57ce2bf17a58ecd29caa0d8a8422",
+      "size": 600,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/schemas/microsoft/wml-symex-2015.xsd",
+      "sha": "89ada90837b2db3f3d453212ae426520acedbbea",
+      "size": 745,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/soffice.py",
+      "sha": "c7f7e3289fdff196399fd6f3d6668b9aa68eec87",
+      "size": 5301,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/unpack.py",
+      "sha": "00152533ac0fa95109f74253ac6a475401fa6afe",
+      "size": 4052,
+      "mode": "100755"
+    },
+    {
+      "path": "docx-official/scripts/office/validate.py",
+      "sha": "03b01f6e3ba40e1408d0bd16d587154fa9798a87",
+      "size": 3668,
+      "mode": "100755"
+    },
+    {
+      "path": "docx-official/scripts/office/validators/__init__.py",
+      "sha": "db092ece7e21de98f87bd81471578259a1bc642f",
+      "size": 336,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/validators/base.py",
+      "sha": "db4a06a2291abf80bd9b000b6ff3b7f012e6dd2f",
+      "size": 32651,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/validators/docx.py",
+      "sha": "fec405e694790259824feebb95061f56a705621c",
+      "size": 16376,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/validators/pptx.py",
+      "sha": "09842aa99866fe270ecfeec6f7993495e1865f2b",
+      "size": 9824,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/office/validators/redlining.py",
+      "sha": "71c81b6bf4cacda322db32c87df7b2301c469933",
+      "size": 8918,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/templates/comments.xml",
+      "sha": "cd01a7d7155f9a78cf3d11470e2ce2b5ccdac640",
+      "size": 2603,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/templates/commentsExtended.xml",
+      "sha": "411003cc485356c560e29687ca359d64cd89d4b4",
+      "size": 2611,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/templates/commentsExtensible.xml",
+      "sha": "f5572d710826dd7a1f455af7487e2157ef01ada0",
+      "size": 2707,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/templates/commentsIds.xml",
+      "sha": "32f1629f2a8bb9aafebb0699349d0d799edce9f3",
+      "size": 2619,
+      "mode": "100644"
+    },
+    {
+      "path": "docx-official/scripts/templates/people.xml",
+      "sha": "3803d2de0faa635687a48947b52ab98b9655f631",
+      "size": 115,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/LICENSE.txt",
+      "sha": "c55ab42224874608473643de0a85736b7fec0730",
+      "size": 1467,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/SKILL.md",
+      "sha": "2951e559989765293b6fbf83942378a3c2d0cba6",
+      "size": 20084,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/docx-js.md",
+      "sha": "c6d7b2ddd642ea97ca7fd8acb187b1db6fe5ebd9",
+      "size": 16509,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml.md",
+      "sha": "7677e7b83694e9667c07606b15bb75bfd8acce0f",
+      "size": 23572,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+      "sha": "6454ef9a94d52512e4905df61280a3fd1dafc0a4",
+      "size": 74984,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+      "sha": "afa4f463e3140a3f626c73f7966d689270d89b2c",
+      "size": 6956,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+      "sha": "64e66b8abd496d2e450c08110e40607e90b3fe13",
+      "size": 51302,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+      "sha": "687eea8297caa298581aa06c40ca40ef7b8a58bc",
+      "size": 624,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+      "sha": "6ac81b06b7a3ef916d677953084ae225504a77bc",
+      "size": 152039,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+      "sha": "1dbf05140d07fa014f18a5630acc0613d8058e52",
+      "size": 1231,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+      "sha": "f1af17db4e83b1c40152577eca4a575ab63a1ca7",
+      "size": 8862,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+      "sha": "0a185ab6ed0c2dd9b383a403c56c909bbab8b9a1",
+      "size": 14795,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/pml.xsd",
+      "sha": "14ef488865f3ae6150776220ebbcf4788f89066a",
+      "size": 83612,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+      "sha": "c20f3bf14720d34247e8e1302dc3c40f7b832099",
+      "size": 1269,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+      "sha": "ac60252262534e7b87523fd04d252f085b38bec0",
+      "size": 7328,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+      "sha": "424b8ba8d1f9ebb22ba72cdd174c8a2ade0ecf89",
+      "size": 6382,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+      "sha": "2bddce29214882eb9fdf2be8a50ed5bdd0c69dfc",
+      "size": 1248,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+      "sha": "8a8c18ba2d5caa7e60a365e77ae0d1b872141bb0",
+      "size": 880,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+      "sha": "5c42706a0d53c5e8b96818d9c29a292d1504f720",
+      "size": 2608,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+      "sha": "853c341c87feb51e10d757aea28b4185ae4c2731",
+      "size": 3507,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+      "sha": "da835ee82d5cc31be9fa9792512930f7ae3fb5ce",
+      "size": 7507,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+      "sha": "87ad2658fa51cb4c172f82d0fdf33a492a750eca",
+      "size": 23313,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+      "sha": "9e86f1b2be0d431cd3c250ddeaf4efabdbcb088b",
+      "size": 1367,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/sml.xsd",
+      "sha": "d0be42e757f3cce533c1c80770239f0097d3de6b",
+      "size": 242277,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+      "sha": "8821dd183caf9c8c3b809e0e2d9e0df56c4e9ed9",
+      "size": 26148,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+      "sha": "ca2575c753be78cdaa96de56b3ff8770173c324d",
+      "size": 25279,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+      "sha": "dd079e603f5770176212776a1d565b108875cf64",
+      "size": 535,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+      "sha": "3dd6cf625a740398c2a4dc8abbe18e25e0ac5e9f",
+      "size": 5712,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+      "sha": "f1041e34ef365926f5670b896f5bb23e553ac36d",
+      "size": 4010,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/wml.xsd",
+      "sha": "9c5b7a633411c2313ce839f748e4623bb0a70efe",
+      "size": 171367,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/ISO-IEC29500-4_2016/xml.xsd",
+      "sha": "0f13678d80a762375223f060e23b56c7b2eac89e",
+      "size": 4646,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+      "sha": "a6de9d2733d3f0eea12ae87b24122495df1f0928",
+      "size": 1963,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+      "sha": "10e978b661fc291cbeea9ab0c248601cf216f96d",
+      "size": 2515,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/ecma/fouth-edition/opc-digSig.xsd",
+      "sha": "4248bf7a39c793c9f319bae7d09f92983efe5368",
+      "size": 2856,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/ecma/fouth-edition/opc-relationships.xsd",
+      "sha": "56497467120b52b742756379959d4b2536be6df7",
+      "size": 1344,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/mce/mc.xsd",
+      "sha": "ef725457cf39116672e285d021be69b7ad022574",
+      "size": 3127,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/microsoft/wml-2010.xsd",
+      "sha": "f65f777730d82162f4248f03c703b1b85fda5fe2",
+      "size": 26549,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/microsoft/wml-2012.xsd",
+      "sha": "6b00755a9a8733f0fb171a47b25d0d7b4c70dee8",
+      "size": 3745,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/microsoft/wml-2018.xsd",
+      "sha": "f321d333a5e6ef98cbdfeeeaa334923e4cfc8a6c",
+      "size": 901,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/microsoft/wml-cex-2018.xsd",
+      "sha": "364c6a9b8df6e252bb5ae39e2ca031fcbfc4e8a5",
+      "size": 1778,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/microsoft/wml-cid-2016.xsd",
+      "sha": "fed9d15b7f504e14ac82793d79db2d7ad83d56ed",
+      "size": 1002,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+      "sha": "680cf15400cd57ce2bf17a58ecd29caa0d8a8422",
+      "size": 600,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/schemas/microsoft/wml-symex-2015.xsd",
+      "sha": "89ada90837b2db3f3d453212ae426520acedbbea",
+      "size": 745,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/scripts/pack.py",
+      "sha": "68bc0886f6ef74e6e1d3fe6da0d6a296858a42d8",
+      "size": 5596,
+      "mode": "100755"
+    },
+    {
+      "path": "docx/ooxml/scripts/unpack.py",
+      "sha": "4938798813e52daf03ab859f3c2faeece7f3aeea",
+      "size": 1037,
+      "mode": "100755"
+    },
+    {
+      "path": "docx/ooxml/scripts/validate.py",
+      "sha": "508c5891faba622051a8d5566c118de7892d95bf",
+      "size": 1959,
+      "mode": "100755"
+    },
+    {
+      "path": "docx/ooxml/scripts/validation/__init__.py",
+      "sha": "db092ece7e21de98f87bd81471578259a1bc642f",
+      "size": 336,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/scripts/validation/base.py",
+      "sha": "0681b199c2f0539763eb115596acd82ca9c53bf3",
+      "size": 39892,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/scripts/validation/docx.py",
+      "sha": "602c47087ada8d5a10e90abc864f1225abcb2345",
+      "size": 9996,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/scripts/validation/pptx.py",
+      "sha": "66d5b1e2dba6d1b3dbcb290fa6ef1699980435e6",
+      "size": 12327,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/ooxml/scripts/validation/redlining.py",
+      "sha": "7ed425edf5336306b9eec87164e034d87decebb8",
+      "size": 11179,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/__init__.py",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "size": 1,
+      "mode": "100755"
+    },
+    {
+      "path": "docx/scripts/accept_changes.py",
+      "sha": "8e363161915d3720409bb8b6ef9bc4ade33b64e4",
+      "size": 4051,
+      "mode": "100755"
+    },
+    {
+      "path": "docx/scripts/comment.py",
+      "sha": "36e1c935f2aac390ed468d0637e83cea18decd64",
+      "size": 10694,
+      "mode": "100755"
+    },
+    {
+      "path": "docx/scripts/document.py",
+      "sha": "ae9328ddf3a15802bd6b669b3b28e5cfbc1186d3",
+      "size": 50409,
+      "mode": "100755"
+    },
+    {
+      "path": "docx/scripts/office/helpers/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/helpers/merge_runs.py",
+      "sha": "ad7c25eec0d064fbd9f5624b17b60e5dd49b5903",
+      "size": 5567,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/helpers/simplify_redlines.py",
+      "sha": "db963bb998d7d5a8517d8252ce82ec9ab28665bc",
+      "size": 5754,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/pack.py",
+      "sha": "db29ed8b1c3676a4980b2d67e9dfe432556d2e58",
+      "size": 4991,
+      "mode": "100755"
+    },
+    {
+      "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+      "sha": "6454ef9a94d52512e4905df61280a3fd1dafc0a4",
+      "size": 74984,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+      "sha": "afa4f463e3140a3f626c73f7966d689270d89b2c",
+      "size": 6956,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+      "sha": "64e66b8abd496d2e450c08110e40607e90b3fe13",
+      "size": 51302,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+      "sha": "687eea8297caa298581aa06c40ca40ef7b8a58bc",
+      "size": 624,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+      "sha": "6ac81b06b7a3ef916d677953084ae225504a77bc",
+      "size": 152039,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+      "sha": "1dbf05140d07fa014f18a5630acc0613d8058e52",
+      "size": 1231,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+      "sha": "f1af17db4e83b1c40152577eca4a575ab63a1ca7",
+      "size": 8862,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+      "sha": "0a185ab6ed0c2dd9b383a403c56c909bbab8b9a1",
+      "size": 14795,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
+      "sha": "14ef488865f3ae6150776220ebbcf4788f89066a",
+      "size": 83612,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+      "sha": "c20f3bf14720d34247e8e1302dc3c40f7b832099",
+      "size": 1269,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+      "sha": "ac60252262534e7b87523fd04d252f085b38bec0",
+      "size": 7328,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+      "sha": "424b8ba8d1f9ebb22ba72cdd174c8a2ade0ecf89",
+      "size": 6382,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+      "sha": "2bddce29214882eb9fdf2be8a50ed5bdd0c69dfc",
+      "size": 1248,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+      "sha": "8a8c18ba2d5caa7e60a365e77ae0d1b872141bb0",
+      "size": 880,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+      "sha": "5c42706a0d53c5e8b96818d9c29a292d1504f720",
+      "size": 2608,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+      "sha": "853c341c87feb51e10d757aea28b4185ae4c2731",
+      "size": 3507,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+      "sha": "da835ee82d5cc31be9fa9792512930f7ae3fb5ce",
+      "size": 7507,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+      "sha": "87ad2658fa51cb4c172f82d0fdf33a492a750eca",
+      "size": 23313,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+      "sha": "9e86f1b2be0d431cd3c250ddeaf4efabdbcb088b",
+      "size": 1367,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+      "sha": "d0be42e757f3cce533c1c80770239f0097d3de6b",
+      "size": 242277,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+      "sha": "8821dd183caf9c8c3b809e0e2d9e0df56c4e9ed9",
+      "size": 26148,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+      "sha": "ca2575c753be78cdaa96de56b3ff8770173c324d",
+      "size": 25279,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+      "sha": "dd079e603f5770176212776a1d565b108875cf64",
+      "size": 535,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+      "sha": "3dd6cf625a740398c2a4dc8abbe18e25e0ac5e9f",
+      "size": 5712,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+      "sha": "f1041e34ef365926f5670b896f5bb23e553ac36d",
+      "size": 4010,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+      "sha": "9c5b7a633411c2313ce839f748e4623bb0a70efe",
+      "size": 171367,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
+      "sha": "0f13678d80a762375223f060e23b56c7b2eac89e",
+      "size": 4646,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+      "sha": "a6de9d2733d3f0eea12ae87b24122495df1f0928",
+      "size": 1963,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+      "sha": "10e978b661fc291cbeea9ab0c248601cf216f96d",
+      "size": 2515,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
+      "sha": "4248bf7a39c793c9f319bae7d09f92983efe5368",
+      "size": 2856,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+      "sha": "56497467120b52b742756379959d4b2536be6df7",
+      "size": 1344,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/mce/mc.xsd",
+      "sha": "ef725457cf39116672e285d021be69b7ad022574",
+      "size": 3127,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/microsoft/wml-2010.xsd",
+      "sha": "f65f777730d82162f4248f03c703b1b85fda5fe2",
+      "size": 26549,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/microsoft/wml-2012.xsd",
+      "sha": "6b00755a9a8733f0fb171a47b25d0d7b4c70dee8",
+      "size": 3745,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/microsoft/wml-2018.xsd",
+      "sha": "f321d333a5e6ef98cbdfeeeaa334923e4cfc8a6c",
+      "size": 901,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/microsoft/wml-cex-2018.xsd",
+      "sha": "364c6a9b8df6e252bb5ae39e2ca031fcbfc4e8a5",
+      "size": 1778,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/microsoft/wml-cid-2016.xsd",
+      "sha": "fed9d15b7f504e14ac82793d79db2d7ad83d56ed",
+      "size": 1002,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+      "sha": "680cf15400cd57ce2bf17a58ecd29caa0d8a8422",
+      "size": 600,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/schemas/microsoft/wml-symex-2015.xsd",
+      "sha": "89ada90837b2db3f3d453212ae426520acedbbea",
+      "size": 745,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/soffice.py",
+      "sha": "c7f7e3289fdff196399fd6f3d6668b9aa68eec87",
+      "size": 5301,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/unpack.py",
+      "sha": "00152533ac0fa95109f74253ac6a475401fa6afe",
+      "size": 4052,
+      "mode": "100755"
+    },
+    {
+      "path": "docx/scripts/office/validate.py",
+      "sha": "03b01f6e3ba40e1408d0bd16d587154fa9798a87",
+      "size": 3668,
+      "mode": "100755"
+    },
+    {
+      "path": "docx/scripts/office/validators/__init__.py",
+      "sha": "db092ece7e21de98f87bd81471578259a1bc642f",
+      "size": 336,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/validators/base.py",
+      "sha": "db4a06a2291abf80bd9b000b6ff3b7f012e6dd2f",
+      "size": 32651,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/validators/docx.py",
+      "sha": "fec405e694790259824feebb95061f56a705621c",
+      "size": 16376,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/validators/pptx.py",
+      "sha": "09842aa99866fe270ecfeec6f7993495e1865f2b",
+      "size": 9824,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/office/validators/redlining.py",
+      "sha": "71c81b6bf4cacda322db32c87df7b2301c469933",
+      "size": 8918,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/templates/comments.xml",
+      "sha": "cd01a7d7155f9a78cf3d11470e2ce2b5ccdac640",
+      "size": 2603,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/templates/commentsExtended.xml",
+      "sha": "411003cc485356c560e29687ca359d64cd89d4b4",
+      "size": 2611,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/templates/commentsExtensible.xml",
+      "sha": "f5572d710826dd7a1f455af7487e2157ef01ada0",
+      "size": 2707,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/templates/commentsIds.xml",
+      "sha": "32f1629f2a8bb9aafebb0699349d0d799edce9f3",
+      "size": 2619,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/templates/people.xml",
+      "sha": "3803d2de0faa635687a48947b52ab98b9655f631",
+      "size": 115,
+      "mode": "100644"
+    },
+    {
+      "path": "docx/scripts/utilities.py",
+      "sha": "d92dae611d442cdfd498b2271a8221f98837be0a",
+      "size": 13694,
+      "mode": "100755"
+    },
+    {
+      "path": "json-canvas/SKILL.md",
+      "sha": "e9d6c4da9b6a9d7c40df7c9f00ceceb523643340",
+      "size": 14001,
+      "mode": "100644"
+    },
+    {
+      "path": "obsidian-bases/SKILL.md",
+      "sha": "6749a300a579985482098ce5ff1ee28743614907",
+      "size": 16409,
+      "mode": "100644"
+    },
+    {
+      "path": "obsidian-markdown/SKILL.md",
+      "sha": "fab73a0fa07ffa392c86ebca922f192fe826f1bf",
+      "size": 10801,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-anthropic/LICENSE.txt",
+      "sha": "c55ab42224874608473643de0a85736b7fec0730",
+      "size": 1467,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-anthropic/SKILL.md",
+      "sha": "4073be2ca4a9137a7d90053315e0e6571fbf053d",
+      "size": 8082,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-anthropic/forms.md",
+      "sha": "6e7e1e0d9e6ae17215db3e130aea3c3c546487e6",
+      "size": 11854,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-anthropic/reference.md",
+      "sha": "41400bf4fc67f15fb062d43695ec92f078226023",
+      "size": 16692,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-anthropic/scripts/check_bounding_boxes.py",
+      "sha": "2cc5e348f359b7aa7179e6a26772dacfdbbeba53",
+      "size": 2774,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-anthropic/scripts/check_bounding_boxes_test.py",
+      "sha": "1dbb463c878566001448eb1fcaa058980305f2f4",
+      "size": 8818,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-anthropic/scripts/check_fillable_fields.py",
+      "sha": "36dfb9513e2f54e051820b58c3cdd1f09bc6ff37",
+      "size": 268,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-anthropic/scripts/convert_pdf_to_images.py",
+      "sha": "7939cef56c1220dd9dd0d04ec9594b2fe089ee74",
+      "size": 1008,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-anthropic/scripts/create_validation_image.py",
+      "sha": "10eadd8124b1f94f9b1a78708c2d947a3f6773e7",
+      "size": 1258,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-anthropic/scripts/extract_form_field_info.py",
+      "sha": "64cd4703a4af80bf6abe16f4c3065d8abd55d173",
+      "size": 4300,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-anthropic/scripts/extract_form_structure.py",
+      "sha": "f219e7d5b5e30616b2259abb924253afd0240aee",
+      "size": 3945,
+      "mode": "100755"
+    },
+    {
+      "path": "pdf-anthropic/scripts/fill_fillable_fields.py",
+      "sha": "51c2600f3895723cac15ec3ffcd8a482e42f95d7",
+      "size": 3819,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-anthropic/scripts/fill_pdf_form_with_annotations.py",
+      "sha": "b430069fd016cff11560d0f2b95c63074736e5e4",
+      "size": 3235,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-fill-studio/SKILL.md",
+      "sha": "67e0c15dfa6dc0d3b3a01e2875acdbb51e541c4b",
+      "size": 2310,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-official/LICENSE.txt",
+      "sha": "c55ab42224874608473643de0a85736b7fec0730",
+      "size": 1467,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-official/SKILL.md",
+      "sha": "2adedebe0a1630e0f2942987334ff96f970b6519",
+      "size": 8081,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-official/forms.md",
+      "sha": "6e7e1e0d9e6ae17215db3e130aea3c3c546487e6",
+      "size": 11854,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-official/reference.md",
+      "sha": "41400bf4fc67f15fb062d43695ec92f078226023",
+      "size": 16692,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-official/scripts/check_bounding_boxes.py",
+      "sha": "2cc5e348f359b7aa7179e6a26772dacfdbbeba53",
+      "size": 2774,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-official/scripts/check_bounding_boxes_test.py",
+      "sha": "1dbb463c878566001448eb1fcaa058980305f2f4",
+      "size": 8818,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-official/scripts/check_fillable_fields.py",
+      "sha": "36dfb9513e2f54e051820b58c3cdd1f09bc6ff37",
+      "size": 268,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-official/scripts/convert_pdf_to_images.py",
+      "sha": "7939cef56c1220dd9dd0d04ec9594b2fe089ee74",
+      "size": 1008,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-official/scripts/create_validation_image.py",
+      "sha": "10eadd8124b1f94f9b1a78708c2d947a3f6773e7",
+      "size": 1258,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-official/scripts/extract_form_field_info.py",
+      "sha": "64cd4703a4af80bf6abe16f4c3065d8abd55d173",
+      "size": 4300,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-official/scripts/extract_form_structure.py",
+      "sha": "f219e7d5b5e30616b2259abb924253afd0240aee",
+      "size": 3945,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-official/scripts/fill_fillable_fields.py",
+      "sha": "51c2600f3895723cac15ec3ffcd8a482e42f95d7",
+      "size": 3819,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-official/scripts/fill_pdf_form_with_annotations.py",
+      "sha": "b430069fd016cff11560d0f2b95c63074736e5e4",
+      "size": 3235,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-processing-pro/FORMS.md",
+      "sha": "3bacb57d6256073a6b2175ba6a35ef865f315cda",
+      "size": 14006,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-processing-pro/OCR.md",
+      "sha": "daf3aa847db293290727c610565d83f2d1c35fd5",
+      "size": 2828,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-processing-pro/SKILL.md",
+      "sha": "3735b68bd4dc56ddd02d0bbbfd001ccddacacf01",
+      "size": 7029,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-processing-pro/TABLES.md",
+      "sha": "eb67f131153aa5ad361336fd6f8970d374d0964b",
+      "size": 14911,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-processing-pro/scripts/analyze_form.py",
+      "sha": "53c1536fc7eb14b7aa20bcd31e5a359187d49dd1",
+      "size": 8684,
+      "mode": "100755"
+    },
+    {
+      "path": "pdf-processing/FORMS.md",
+      "sha": "6e7e1e0d9e6ae17215db3e130aea3c3c546487e6",
+      "size": 11854,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-processing/SKILL.md",
+      "sha": "dbd43b45750b2630338bc9f9677ddb51541731a7",
+      "size": 8083,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-processing/reference.md",
+      "sha": "41400bf4fc67f15fb062d43695ec92f078226023",
+      "size": 16692,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-processing/scripts/check_bounding_boxes.py",
+      "sha": "2cc5e348f359b7aa7179e6a26772dacfdbbeba53",
+      "size": 2774,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-processing/scripts/check_fillable_fields.py",
+      "sha": "36dfb9513e2f54e051820b58c3cdd1f09bc6ff37",
+      "size": 268,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-processing/scripts/convert_pdf_to_images.py",
+      "sha": "7939cef56c1220dd9dd0d04ec9594b2fe089ee74",
+      "size": 1008,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-processing/scripts/create_validation_image.py",
+      "sha": "10eadd8124b1f94f9b1a78708c2d947a3f6773e7",
+      "size": 1258,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-processing/scripts/extract_form_field_info.py",
+      "sha": "64cd4703a4af80bf6abe16f4c3065d8abd55d173",
+      "size": 4300,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-processing/scripts/extract_form_structure.py",
+      "sha": "f219e7d5b5e30616b2259abb924253afd0240aee",
+      "size": 3945,
+      "mode": "100755"
+    },
+    {
+      "path": "pdf-processing/scripts/fill_fillable_fields.py",
+      "sha": "51c2600f3895723cac15ec3ffcd8a482e42f95d7",
+      "size": 3819,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf-processing/scripts/fill_pdf_form_with_annotations.py",
+      "sha": "b430069fd016cff11560d0f2b95c63074736e5e4",
+      "size": 3235,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf/LICENSE.txt",
+      "sha": "c55ab42224874608473643de0a85736b7fec0730",
+      "size": 1467,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf/SKILL.md",
+      "sha": "d3e046a5ae107a6cb23cfb16c219837094ab35d3",
+      "size": 8072,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf/forms.md",
+      "sha": "6e7e1e0d9e6ae17215db3e130aea3c3c546487e6",
+      "size": 11854,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf/reference.md",
+      "sha": "41400bf4fc67f15fb062d43695ec92f078226023",
+      "size": 16692,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf/scripts/check_bounding_boxes.py",
+      "sha": "2cc5e348f359b7aa7179e6a26772dacfdbbeba53",
+      "size": 2774,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf/scripts/check_bounding_boxes_test.py",
+      "sha": "1dbb463c878566001448eb1fcaa058980305f2f4",
+      "size": 8818,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf/scripts/check_fillable_fields.py",
+      "sha": "36dfb9513e2f54e051820b58c3cdd1f09bc6ff37",
+      "size": 268,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf/scripts/convert_pdf_to_images.py",
+      "sha": "7939cef56c1220dd9dd0d04ec9594b2fe089ee74",
+      "size": 1008,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf/scripts/create_validation_image.py",
+      "sha": "10eadd8124b1f94f9b1a78708c2d947a3f6773e7",
+      "size": 1258,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf/scripts/extract_form_field_info.py",
+      "sha": "64cd4703a4af80bf6abe16f4c3065d8abd55d173",
+      "size": 4300,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf/scripts/extract_form_structure.py",
+      "sha": "f219e7d5b5e30616b2259abb924253afd0240aee",
+      "size": 3945,
+      "mode": "100755"
+    },
+    {
+      "path": "pdf/scripts/fill_fillable_fields.py",
+      "sha": "51c2600f3895723cac15ec3ffcd8a482e42f95d7",
+      "size": 3819,
+      "mode": "100644"
+    },
+    {
+      "path": "pdf/scripts/fill_pdf_form_with_annotations.py",
+      "sha": "b430069fd016cff11560d0f2b95c63074736e5e4",
+      "size": 3235,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/LICENSE.txt",
+      "sha": "c55ab42224874608473643de0a85736b7fec0730",
+      "size": 1467,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/SKILL.md",
+      "sha": "0f35c3251a33ba7eb0c05e21a164040b375f4b1f",
+      "size": 9191,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/editing.md",
+      "sha": "f873e8a04ab20b5a79543ea28729149cfd70ef2c",
+      "size": 6885,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/pptxgenjs.md",
+      "sha": "6bfed908c9001d047b65995a8eb8b2097340da76",
+      "size": 12819,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/add_slide.py",
+      "sha": "13700df012007ae73e63e12555182b75d3899a4a",
+      "size": 6872,
+      "mode": "100755"
+    },
+    {
+      "path": "pptx-official/scripts/clean.py",
+      "sha": "3d13994cfeb46b70ca2d8ba2839688bc85021fd0",
+      "size": 9583,
+      "mode": "100755"
+    },
+    {
+      "path": "pptx-official/scripts/office/helpers/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/helpers/merge_runs.py",
+      "sha": "ad7c25eec0d064fbd9f5624b17b60e5dd49b5903",
+      "size": 5567,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/helpers/simplify_redlines.py",
+      "sha": "db963bb998d7d5a8517d8252ce82ec9ab28665bc",
+      "size": 5754,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/pack.py",
+      "sha": "db29ed8b1c3676a4980b2d67e9dfe432556d2e58",
+      "size": 4991,
+      "mode": "100755"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+      "sha": "6454ef9a94d52512e4905df61280a3fd1dafc0a4",
+      "size": 74984,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+      "sha": "afa4f463e3140a3f626c73f7966d689270d89b2c",
+      "size": 6956,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+      "sha": "64e66b8abd496d2e450c08110e40607e90b3fe13",
+      "size": 51302,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+      "sha": "687eea8297caa298581aa06c40ca40ef7b8a58bc",
+      "size": 624,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+      "sha": "6ac81b06b7a3ef916d677953084ae225504a77bc",
+      "size": 152039,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+      "sha": "1dbf05140d07fa014f18a5630acc0613d8058e52",
+      "size": 1231,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+      "sha": "f1af17db4e83b1c40152577eca4a575ab63a1ca7",
+      "size": 8862,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+      "sha": "0a185ab6ed0c2dd9b383a403c56c909bbab8b9a1",
+      "size": 14795,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
+      "sha": "14ef488865f3ae6150776220ebbcf4788f89066a",
+      "size": 83612,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+      "sha": "c20f3bf14720d34247e8e1302dc3c40f7b832099",
+      "size": 1269,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+      "sha": "ac60252262534e7b87523fd04d252f085b38bec0",
+      "size": 7328,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+      "sha": "424b8ba8d1f9ebb22ba72cdd174c8a2ade0ecf89",
+      "size": 6382,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+      "sha": "2bddce29214882eb9fdf2be8a50ed5bdd0c69dfc",
+      "size": 1248,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+      "sha": "8a8c18ba2d5caa7e60a365e77ae0d1b872141bb0",
+      "size": 880,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+      "sha": "5c42706a0d53c5e8b96818d9c29a292d1504f720",
+      "size": 2608,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+      "sha": "853c341c87feb51e10d757aea28b4185ae4c2731",
+      "size": 3507,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+      "sha": "da835ee82d5cc31be9fa9792512930f7ae3fb5ce",
+      "size": 7507,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+      "sha": "87ad2658fa51cb4c172f82d0fdf33a492a750eca",
+      "size": 23313,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+      "sha": "9e86f1b2be0d431cd3c250ddeaf4efabdbcb088b",
+      "size": 1367,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+      "sha": "d0be42e757f3cce533c1c80770239f0097d3de6b",
+      "size": 242277,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+      "sha": "8821dd183caf9c8c3b809e0e2d9e0df56c4e9ed9",
+      "size": 26148,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+      "sha": "ca2575c753be78cdaa96de56b3ff8770173c324d",
+      "size": 25279,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+      "sha": "dd079e603f5770176212776a1d565b108875cf64",
+      "size": 535,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+      "sha": "3dd6cf625a740398c2a4dc8abbe18e25e0ac5e9f",
+      "size": 5712,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+      "sha": "f1041e34ef365926f5670b896f5bb23e553ac36d",
+      "size": 4010,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+      "sha": "9c5b7a633411c2313ce839f748e4623bb0a70efe",
+      "size": 171367,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
+      "sha": "0f13678d80a762375223f060e23b56c7b2eac89e",
+      "size": 4646,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+      "sha": "a6de9d2733d3f0eea12ae87b24122495df1f0928",
+      "size": 1963,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+      "sha": "10e978b661fc291cbeea9ab0c248601cf216f96d",
+      "size": 2515,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
+      "sha": "4248bf7a39c793c9f319bae7d09f92983efe5368",
+      "size": 2856,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+      "sha": "56497467120b52b742756379959d4b2536be6df7",
+      "size": 1344,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/mce/mc.xsd",
+      "sha": "ef725457cf39116672e285d021be69b7ad022574",
+      "size": 3127,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/microsoft/wml-2010.xsd",
+      "sha": "f65f777730d82162f4248f03c703b1b85fda5fe2",
+      "size": 26549,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/microsoft/wml-2012.xsd",
+      "sha": "6b00755a9a8733f0fb171a47b25d0d7b4c70dee8",
+      "size": 3745,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/microsoft/wml-2018.xsd",
+      "sha": "f321d333a5e6ef98cbdfeeeaa334923e4cfc8a6c",
+      "size": 901,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/microsoft/wml-cex-2018.xsd",
+      "sha": "364c6a9b8df6e252bb5ae39e2ca031fcbfc4e8a5",
+      "size": 1778,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/microsoft/wml-cid-2016.xsd",
+      "sha": "fed9d15b7f504e14ac82793d79db2d7ad83d56ed",
+      "size": 1002,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+      "sha": "680cf15400cd57ce2bf17a58ecd29caa0d8a8422",
+      "size": 600,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/schemas/microsoft/wml-symex-2015.xsd",
+      "sha": "89ada90837b2db3f3d453212ae426520acedbbea",
+      "size": 745,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/soffice.py",
+      "sha": "c7f7e3289fdff196399fd6f3d6668b9aa68eec87",
+      "size": 5301,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/unpack.py",
+      "sha": "00152533ac0fa95109f74253ac6a475401fa6afe",
+      "size": 4052,
+      "mode": "100755"
+    },
+    {
+      "path": "pptx-official/scripts/office/validate.py",
+      "sha": "03b01f6e3ba40e1408d0bd16d587154fa9798a87",
+      "size": 3668,
+      "mode": "100755"
+    },
+    {
+      "path": "pptx-official/scripts/office/validators/__init__.py",
+      "sha": "db092ece7e21de98f87bd81471578259a1bc642f",
+      "size": 336,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/validators/base.py",
+      "sha": "db4a06a2291abf80bd9b000b6ff3b7f012e6dd2f",
+      "size": 32651,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/validators/docx.py",
+      "sha": "fec405e694790259824feebb95061f56a705621c",
+      "size": 16376,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/validators/pptx.py",
+      "sha": "09842aa99866fe270ecfeec6f7993495e1865f2b",
+      "size": 9824,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/office/validators/redlining.py",
+      "sha": "71c81b6bf4cacda322db32c87df7b2301c469933",
+      "size": 8918,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx-official/scripts/thumbnail.py",
+      "sha": "edcbdc0f81e7919fb2e6bb5b4a9f15bfa131f036",
+      "size": 8785,
+      "mode": "100755"
+    },
+    {
+      "path": "pptx/LICENSE.txt",
+      "sha": "c55ab42224874608473643de0a85736b7fec0730",
+      "size": 1467,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/SKILL.md",
+      "sha": "df5000e17ef60ecf400e65bfcd3c58ff88b604c3",
+      "size": 9182,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/editing.md",
+      "sha": "f873e8a04ab20b5a79543ea28729149cfd70ef2c",
+      "size": 6885,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/html2pptx.md",
+      "sha": "106adf72d281cee3868ddbdcb20ce750b8eca9c0",
+      "size": 19859,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml.md",
+      "sha": "951b3cf65aeae566dc8fe927ee7a69f5cc4b9580",
+      "size": 10388,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+      "sha": "6454ef9a94d52512e4905df61280a3fd1dafc0a4",
+      "size": 74984,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+      "sha": "afa4f463e3140a3f626c73f7966d689270d89b2c",
+      "size": 6956,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+      "sha": "64e66b8abd496d2e450c08110e40607e90b3fe13",
+      "size": 51302,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+      "sha": "687eea8297caa298581aa06c40ca40ef7b8a58bc",
+      "size": 624,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+      "sha": "6ac81b06b7a3ef916d677953084ae225504a77bc",
+      "size": 152039,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+      "sha": "1dbf05140d07fa014f18a5630acc0613d8058e52",
+      "size": 1231,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+      "sha": "f1af17db4e83b1c40152577eca4a575ab63a1ca7",
+      "size": 8862,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+      "sha": "0a185ab6ed0c2dd9b383a403c56c909bbab8b9a1",
+      "size": 14795,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/pml.xsd",
+      "sha": "14ef488865f3ae6150776220ebbcf4788f89066a",
+      "size": 83612,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+      "sha": "c20f3bf14720d34247e8e1302dc3c40f7b832099",
+      "size": 1269,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+      "sha": "ac60252262534e7b87523fd04d252f085b38bec0",
+      "size": 7328,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+      "sha": "424b8ba8d1f9ebb22ba72cdd174c8a2ade0ecf89",
+      "size": 6382,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+      "sha": "2bddce29214882eb9fdf2be8a50ed5bdd0c69dfc",
+      "size": 1248,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+      "sha": "8a8c18ba2d5caa7e60a365e77ae0d1b872141bb0",
+      "size": 880,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+      "sha": "5c42706a0d53c5e8b96818d9c29a292d1504f720",
+      "size": 2608,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+      "sha": "853c341c87feb51e10d757aea28b4185ae4c2731",
+      "size": 3507,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+      "sha": "da835ee82d5cc31be9fa9792512930f7ae3fb5ce",
+      "size": 7507,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+      "sha": "87ad2658fa51cb4c172f82d0fdf33a492a750eca",
+      "size": 23313,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+      "sha": "9e86f1b2be0d431cd3c250ddeaf4efabdbcb088b",
+      "size": 1367,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/sml.xsd",
+      "sha": "d0be42e757f3cce533c1c80770239f0097d3de6b",
+      "size": 242277,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+      "sha": "8821dd183caf9c8c3b809e0e2d9e0df56c4e9ed9",
+      "size": 26148,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+      "sha": "ca2575c753be78cdaa96de56b3ff8770173c324d",
+      "size": 25279,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+      "sha": "dd079e603f5770176212776a1d565b108875cf64",
+      "size": 535,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+      "sha": "3dd6cf625a740398c2a4dc8abbe18e25e0ac5e9f",
+      "size": 5712,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+      "sha": "f1041e34ef365926f5670b896f5bb23e553ac36d",
+      "size": 4010,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/wml.xsd",
+      "sha": "9c5b7a633411c2313ce839f748e4623bb0a70efe",
+      "size": 171367,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/ISO-IEC29500-4_2016/xml.xsd",
+      "sha": "0f13678d80a762375223f060e23b56c7b2eac89e",
+      "size": 4646,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+      "sha": "a6de9d2733d3f0eea12ae87b24122495df1f0928",
+      "size": 1963,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+      "sha": "10e978b661fc291cbeea9ab0c248601cf216f96d",
+      "size": 2515,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/ecma/fouth-edition/opc-digSig.xsd",
+      "sha": "4248bf7a39c793c9f319bae7d09f92983efe5368",
+      "size": 2856,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/ecma/fouth-edition/opc-relationships.xsd",
+      "sha": "56497467120b52b742756379959d4b2536be6df7",
+      "size": 1344,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/mce/mc.xsd",
+      "sha": "ef725457cf39116672e285d021be69b7ad022574",
+      "size": 3127,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/microsoft/wml-2010.xsd",
+      "sha": "f65f777730d82162f4248f03c703b1b85fda5fe2",
+      "size": 26549,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/microsoft/wml-2012.xsd",
+      "sha": "6b00755a9a8733f0fb171a47b25d0d7b4c70dee8",
+      "size": 3745,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/microsoft/wml-2018.xsd",
+      "sha": "f321d333a5e6ef98cbdfeeeaa334923e4cfc8a6c",
+      "size": 901,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/microsoft/wml-cex-2018.xsd",
+      "sha": "364c6a9b8df6e252bb5ae39e2ca031fcbfc4e8a5",
+      "size": 1778,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/microsoft/wml-cid-2016.xsd",
+      "sha": "fed9d15b7f504e14ac82793d79db2d7ad83d56ed",
+      "size": 1002,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+      "sha": "680cf15400cd57ce2bf17a58ecd29caa0d8a8422",
+      "size": 600,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/schemas/microsoft/wml-symex-2015.xsd",
+      "sha": "89ada90837b2db3f3d453212ae426520acedbbea",
+      "size": 745,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/scripts/pack.py",
+      "sha": "68bc0886f6ef74e6e1d3fe6da0d6a296858a42d8",
+      "size": 5596,
+      "mode": "100755"
+    },
+    {
+      "path": "pptx/ooxml/scripts/unpack.py",
+      "sha": "4938798813e52daf03ab859f3c2faeece7f3aeea",
+      "size": 1037,
+      "mode": "100755"
+    },
+    {
+      "path": "pptx/ooxml/scripts/validate.py",
+      "sha": "508c5891faba622051a8d5566c118de7892d95bf",
+      "size": 1959,
+      "mode": "100755"
+    },
+    {
+      "path": "pptx/ooxml/scripts/validation/__init__.py",
+      "sha": "db092ece7e21de98f87bd81471578259a1bc642f",
+      "size": 336,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/scripts/validation/base.py",
+      "sha": "0681b199c2f0539763eb115596acd82ca9c53bf3",
+      "size": 39892,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/scripts/validation/docx.py",
+      "sha": "602c47087ada8d5a10e90abc864f1225abcb2345",
+      "size": 9996,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/scripts/validation/pptx.py",
+      "sha": "66d5b1e2dba6d1b3dbcb290fa6ef1699980435e6",
+      "size": 12327,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/ooxml/scripts/validation/redlining.py",
+      "sha": "7ed425edf5336306b9eec87164e034d87decebb8",
+      "size": 11179,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/pptxgenjs.md",
+      "sha": "6bfed908c9001d047b65995a8eb8b2097340da76",
+      "size": 12819,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/add_slide.py",
+      "sha": "13700df012007ae73e63e12555182b75d3899a4a",
+      "size": 6872,
+      "mode": "100755"
+    },
+    {
+      "path": "pptx/scripts/clean.py",
+      "sha": "3d13994cfeb46b70ca2d8ba2839688bc85021fd0",
+      "size": 9583,
+      "mode": "100755"
+    },
+    {
+      "path": "pptx/scripts/html2pptx.js",
+      "sha": "437bf7c533ac155cba23c2ad8f60ebf2bdd3d76c",
+      "size": 37795,
+      "mode": "100755"
+    },
+    {
+      "path": "pptx/scripts/inventory.py",
+      "sha": "edda390e721f3e621002eb1986f50f1046d9a6ba",
+      "size": 38126,
+      "mode": "100755"
+    },
+    {
+      "path": "pptx/scripts/office/helpers/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/helpers/merge_runs.py",
+      "sha": "ad7c25eec0d064fbd9f5624b17b60e5dd49b5903",
+      "size": 5567,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/helpers/simplify_redlines.py",
+      "sha": "db963bb998d7d5a8517d8252ce82ec9ab28665bc",
+      "size": 5754,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/pack.py",
+      "sha": "db29ed8b1c3676a4980b2d67e9dfe432556d2e58",
+      "size": 4991,
+      "mode": "100755"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+      "sha": "6454ef9a94d52512e4905df61280a3fd1dafc0a4",
+      "size": 74984,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+      "sha": "afa4f463e3140a3f626c73f7966d689270d89b2c",
+      "size": 6956,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+      "sha": "64e66b8abd496d2e450c08110e40607e90b3fe13",
+      "size": 51302,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+      "sha": "687eea8297caa298581aa06c40ca40ef7b8a58bc",
+      "size": 624,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+      "sha": "6ac81b06b7a3ef916d677953084ae225504a77bc",
+      "size": 152039,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+      "sha": "1dbf05140d07fa014f18a5630acc0613d8058e52",
+      "size": 1231,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+      "sha": "f1af17db4e83b1c40152577eca4a575ab63a1ca7",
+      "size": 8862,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+      "sha": "0a185ab6ed0c2dd9b383a403c56c909bbab8b9a1",
+      "size": 14795,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
+      "sha": "14ef488865f3ae6150776220ebbcf4788f89066a",
+      "size": 83612,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+      "sha": "c20f3bf14720d34247e8e1302dc3c40f7b832099",
+      "size": 1269,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+      "sha": "ac60252262534e7b87523fd04d252f085b38bec0",
+      "size": 7328,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+      "sha": "424b8ba8d1f9ebb22ba72cdd174c8a2ade0ecf89",
+      "size": 6382,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+      "sha": "2bddce29214882eb9fdf2be8a50ed5bdd0c69dfc",
+      "size": 1248,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+      "sha": "8a8c18ba2d5caa7e60a365e77ae0d1b872141bb0",
+      "size": 880,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+      "sha": "5c42706a0d53c5e8b96818d9c29a292d1504f720",
+      "size": 2608,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+      "sha": "853c341c87feb51e10d757aea28b4185ae4c2731",
+      "size": 3507,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+      "sha": "da835ee82d5cc31be9fa9792512930f7ae3fb5ce",
+      "size": 7507,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+      "sha": "87ad2658fa51cb4c172f82d0fdf33a492a750eca",
+      "size": 23313,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+      "sha": "9e86f1b2be0d431cd3c250ddeaf4efabdbcb088b",
+      "size": 1367,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+      "sha": "d0be42e757f3cce533c1c80770239f0097d3de6b",
+      "size": 242277,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+      "sha": "8821dd183caf9c8c3b809e0e2d9e0df56c4e9ed9",
+      "size": 26148,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+      "sha": "ca2575c753be78cdaa96de56b3ff8770173c324d",
+      "size": 25279,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+      "sha": "dd079e603f5770176212776a1d565b108875cf64",
+      "size": 535,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+      "sha": "3dd6cf625a740398c2a4dc8abbe18e25e0ac5e9f",
+      "size": 5712,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+      "sha": "f1041e34ef365926f5670b896f5bb23e553ac36d",
+      "size": 4010,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+      "sha": "9c5b7a633411c2313ce839f748e4623bb0a70efe",
+      "size": 171367,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
+      "sha": "0f13678d80a762375223f060e23b56c7b2eac89e",
+      "size": 4646,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+      "sha": "a6de9d2733d3f0eea12ae87b24122495df1f0928",
+      "size": 1963,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+      "sha": "10e978b661fc291cbeea9ab0c248601cf216f96d",
+      "size": 2515,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
+      "sha": "4248bf7a39c793c9f319bae7d09f92983efe5368",
+      "size": 2856,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+      "sha": "56497467120b52b742756379959d4b2536be6df7",
+      "size": 1344,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/mce/mc.xsd",
+      "sha": "ef725457cf39116672e285d021be69b7ad022574",
+      "size": 3127,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/microsoft/wml-2010.xsd",
+      "sha": "f65f777730d82162f4248f03c703b1b85fda5fe2",
+      "size": 26549,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/microsoft/wml-2012.xsd",
+      "sha": "6b00755a9a8733f0fb171a47b25d0d7b4c70dee8",
+      "size": 3745,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/microsoft/wml-2018.xsd",
+      "sha": "f321d333a5e6ef98cbdfeeeaa334923e4cfc8a6c",
+      "size": 901,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/microsoft/wml-cex-2018.xsd",
+      "sha": "364c6a9b8df6e252bb5ae39e2ca031fcbfc4e8a5",
+      "size": 1778,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/microsoft/wml-cid-2016.xsd",
+      "sha": "fed9d15b7f504e14ac82793d79db2d7ad83d56ed",
+      "size": 1002,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+      "sha": "680cf15400cd57ce2bf17a58ecd29caa0d8a8422",
+      "size": 600,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/schemas/microsoft/wml-symex-2015.xsd",
+      "sha": "89ada90837b2db3f3d453212ae426520acedbbea",
+      "size": 745,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/soffice.py",
+      "sha": "c7f7e3289fdff196399fd6f3d6668b9aa68eec87",
+      "size": 5301,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/unpack.py",
+      "sha": "00152533ac0fa95109f74253ac6a475401fa6afe",
+      "size": 4052,
+      "mode": "100755"
+    },
+    {
+      "path": "pptx/scripts/office/validate.py",
+      "sha": "03b01f6e3ba40e1408d0bd16d587154fa9798a87",
+      "size": 3668,
+      "mode": "100755"
+    },
+    {
+      "path": "pptx/scripts/office/validators/__init__.py",
+      "sha": "db092ece7e21de98f87bd81471578259a1bc642f",
+      "size": 336,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/validators/base.py",
+      "sha": "db4a06a2291abf80bd9b000b6ff3b7f012e6dd2f",
+      "size": 32651,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/validators/docx.py",
+      "sha": "fec405e694790259824feebb95061f56a705621c",
+      "size": 16376,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/validators/pptx.py",
+      "sha": "09842aa99866fe270ecfeec6f7993495e1865f2b",
+      "size": 9824,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/office/validators/redlining.py",
+      "sha": "71c81b6bf4cacda322db32c87df7b2301c469933",
+      "size": 8918,
+      "mode": "100644"
+    },
+    {
+      "path": "pptx/scripts/rearrange.py",
+      "sha": "2519911f152beb7c2cf300354b5c4a88a1ea3c10",
+      "size": 8514,
+      "mode": "100755"
+    },
+    {
+      "path": "pptx/scripts/replace.py",
+      "sha": "8f7a8b1ba38c62fa190c158f96182ed795b9ddc1",
+      "size": 13594,
+      "mode": "100755"
+    },
+    {
+      "path": "pptx/scripts/thumbnail.py",
+      "sha": "edcbdc0f81e7919fb2e6bb5b4a9f15bfa131f036",
+      "size": 8785,
+      "mode": "100755"
+    },
+    {
+      "path": "spreadsheet/LICENSE.txt",
+      "sha": "13e25df86ce06eb6488e6a6bc5c5847f5dedc352",
+      "size": 10776,
+      "mode": "100644"
+    },
+    {
+      "path": "spreadsheet/SKILL.md",
+      "sha": "9dda205d39821917fc96597a6d00b56bec1d415c",
+      "size": 5108,
+      "mode": "100644"
+    },
+    {
+      "path": "spreadsheet/agents/openai.yaml",
+      "sha": "c6949d1e1bea09ae05d38a7c6f025696532cce29",
+      "size": 349,
+      "mode": "100644"
+    },
+    {
+      "path": "spreadsheet/assets/spreadsheet-small.svg",
+      "sha": "1f3b91b105fa5b4841c594ade8d49ddeac0dc89c",
+      "size": 1482,
+      "mode": "100644"
+    },
+    {
+      "path": "spreadsheet/assets/spreadsheet.png",
+      "sha": "bd24ca40f69f48fcaabaa23570848cdfa3c9de7e",
+      "size": 3077,
+      "mode": "100644"
+    },
+    {
+      "path": "spreadsheet/references/examples/openpyxl/create_basic_spreadsheet.py",
+      "sha": "b4c58898ab6e82a1a5bc2207c02b84d64377b45e",
+      "size": 1456,
+      "mode": "100644"
+    },
+    {
+      "path": "spreadsheet/references/examples/openpyxl/create_spreadsheet_with_styling.py",
+      "sha": "7ff951cded66b498190f1639e160671b1b4d6c9e",
+      "size": 3180,
+      "mode": "100644"
+    },
+    {
+      "path": "spreadsheet/references/examples/openpyxl/read_existing_spreadsheet.py",
+      "sha": "fd0df4085c10d9d4006ba33c522317d7e4628d23",
+      "size": 1622,
+      "mode": "100644"
+    },
+    {
+      "path": "spreadsheet/references/examples/openpyxl/styling_spreadsheet.py",
+      "sha": "37dacdfb874f9a4fa9bf033d7904fa14cd172371",
+      "size": 1998,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/LICENSE.txt",
+      "sha": "c55ab42224874608473643de0a85736b7fec0730",
+      "size": 1467,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/SKILL.md",
+      "sha": "9d530a16a3765ad78bcc04223e42cb28763464fc",
+      "size": 11472,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/recalc.py",
+      "sha": "102e157b0b6392090b2ec3e602ee8fe37fe6c7a3",
+      "size": 6408,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/helpers/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/helpers/merge_runs.py",
+      "sha": "ad7c25eec0d064fbd9f5624b17b60e5dd49b5903",
+      "size": 5567,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/helpers/simplify_redlines.py",
+      "sha": "db963bb998d7d5a8517d8252ce82ec9ab28665bc",
+      "size": 5754,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/pack.py",
+      "sha": "db29ed8b1c3676a4980b2d67e9dfe432556d2e58",
+      "size": 4991,
+      "mode": "100755"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+      "sha": "6454ef9a94d52512e4905df61280a3fd1dafc0a4",
+      "size": 74984,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+      "sha": "afa4f463e3140a3f626c73f7966d689270d89b2c",
+      "size": 6956,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+      "sha": "64e66b8abd496d2e450c08110e40607e90b3fe13",
+      "size": 51302,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+      "sha": "687eea8297caa298581aa06c40ca40ef7b8a58bc",
+      "size": 624,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+      "sha": "6ac81b06b7a3ef916d677953084ae225504a77bc",
+      "size": 152039,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+      "sha": "1dbf05140d07fa014f18a5630acc0613d8058e52",
+      "size": 1231,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+      "sha": "f1af17db4e83b1c40152577eca4a575ab63a1ca7",
+      "size": 8862,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+      "sha": "0a185ab6ed0c2dd9b383a403c56c909bbab8b9a1",
+      "size": 14795,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
+      "sha": "14ef488865f3ae6150776220ebbcf4788f89066a",
+      "size": 83612,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+      "sha": "c20f3bf14720d34247e8e1302dc3c40f7b832099",
+      "size": 1269,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+      "sha": "ac60252262534e7b87523fd04d252f085b38bec0",
+      "size": 7328,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+      "sha": "424b8ba8d1f9ebb22ba72cdd174c8a2ade0ecf89",
+      "size": 6382,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+      "sha": "2bddce29214882eb9fdf2be8a50ed5bdd0c69dfc",
+      "size": 1248,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+      "sha": "8a8c18ba2d5caa7e60a365e77ae0d1b872141bb0",
+      "size": 880,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+      "sha": "5c42706a0d53c5e8b96818d9c29a292d1504f720",
+      "size": 2608,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+      "sha": "853c341c87feb51e10d757aea28b4185ae4c2731",
+      "size": 3507,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+      "sha": "da835ee82d5cc31be9fa9792512930f7ae3fb5ce",
+      "size": 7507,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+      "sha": "87ad2658fa51cb4c172f82d0fdf33a492a750eca",
+      "size": 23313,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+      "sha": "9e86f1b2be0d431cd3c250ddeaf4efabdbcb088b",
+      "size": 1367,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+      "sha": "d0be42e757f3cce533c1c80770239f0097d3de6b",
+      "size": 242277,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+      "sha": "8821dd183caf9c8c3b809e0e2d9e0df56c4e9ed9",
+      "size": 26148,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+      "sha": "ca2575c753be78cdaa96de56b3ff8770173c324d",
+      "size": 25279,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+      "sha": "dd079e603f5770176212776a1d565b108875cf64",
+      "size": 535,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+      "sha": "3dd6cf625a740398c2a4dc8abbe18e25e0ac5e9f",
+      "size": 5712,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+      "sha": "f1041e34ef365926f5670b896f5bb23e553ac36d",
+      "size": 4010,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+      "sha": "9c5b7a633411c2313ce839f748e4623bb0a70efe",
+      "size": 171367,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
+      "sha": "0f13678d80a762375223f060e23b56c7b2eac89e",
+      "size": 4646,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+      "sha": "a6de9d2733d3f0eea12ae87b24122495df1f0928",
+      "size": 1963,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+      "sha": "10e978b661fc291cbeea9ab0c248601cf216f96d",
+      "size": 2515,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
+      "sha": "4248bf7a39c793c9f319bae7d09f92983efe5368",
+      "size": 2856,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+      "sha": "56497467120b52b742756379959d4b2536be6df7",
+      "size": 1344,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/mce/mc.xsd",
+      "sha": "ef725457cf39116672e285d021be69b7ad022574",
+      "size": 3127,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/microsoft/wml-2010.xsd",
+      "sha": "f65f777730d82162f4248f03c703b1b85fda5fe2",
+      "size": 26549,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/microsoft/wml-2012.xsd",
+      "sha": "6b00755a9a8733f0fb171a47b25d0d7b4c70dee8",
+      "size": 3745,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/microsoft/wml-2018.xsd",
+      "sha": "f321d333a5e6ef98cbdfeeeaa334923e4cfc8a6c",
+      "size": 901,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/microsoft/wml-cex-2018.xsd",
+      "sha": "364c6a9b8df6e252bb5ae39e2ca031fcbfc4e8a5",
+      "size": 1778,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/microsoft/wml-cid-2016.xsd",
+      "sha": "fed9d15b7f504e14ac82793d79db2d7ad83d56ed",
+      "size": 1002,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+      "sha": "680cf15400cd57ce2bf17a58ecd29caa0d8a8422",
+      "size": 600,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/schemas/microsoft/wml-symex-2015.xsd",
+      "sha": "89ada90837b2db3f3d453212ae426520acedbbea",
+      "size": 745,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/soffice.py",
+      "sha": "c7f7e3289fdff196399fd6f3d6668b9aa68eec87",
+      "size": 5301,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/unpack.py",
+      "sha": "00152533ac0fa95109f74253ac6a475401fa6afe",
+      "size": 4052,
+      "mode": "100755"
+    },
+    {
+      "path": "xlsx-official/scripts/office/validate.py",
+      "sha": "03b01f6e3ba40e1408d0bd16d587154fa9798a87",
+      "size": 3668,
+      "mode": "100755"
+    },
+    {
+      "path": "xlsx-official/scripts/office/validators/__init__.py",
+      "sha": "db092ece7e21de98f87bd81471578259a1bc642f",
+      "size": 336,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/validators/base.py",
+      "sha": "db4a06a2291abf80bd9b000b6ff3b7f012e6dd2f",
+      "size": 32651,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/validators/docx.py",
+      "sha": "fec405e694790259824feebb95061f56a705621c",
+      "size": 16376,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/validators/pptx.py",
+      "sha": "09842aa99866fe270ecfeec6f7993495e1865f2b",
+      "size": 9824,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/office/validators/redlining.py",
+      "sha": "71c81b6bf4cacda322db32c87df7b2301c469933",
+      "size": 8918,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx-official/scripts/recalc.py",
+      "sha": "f472e9a5d04583dc14869f36aa4252a533639ad6",
+      "size": 5782,
+      "mode": "100755"
+    },
+    {
+      "path": "xlsx/LICENSE.txt",
+      "sha": "c55ab42224874608473643de0a85736b7fec0730",
+      "size": 1467,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/SKILL.md",
+      "sha": "c5c881be9ebaa2bfcdd02f97de2ebd711ab78803",
+      "size": 11463,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/recalc.py",
+      "sha": "102e157b0b6392090b2ec3e602ee8fe37fe6c7a3",
+      "size": 6408,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/helpers/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/helpers/merge_runs.py",
+      "sha": "ad7c25eec0d064fbd9f5624b17b60e5dd49b5903",
+      "size": 5567,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/helpers/simplify_redlines.py",
+      "sha": "db963bb998d7d5a8517d8252ce82ec9ab28665bc",
+      "size": 5754,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/pack.py",
+      "sha": "db29ed8b1c3676a4980b2d67e9dfe432556d2e58",
+      "size": 4991,
+      "mode": "100755"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+      "sha": "6454ef9a94d52512e4905df61280a3fd1dafc0a4",
+      "size": 74984,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+      "sha": "afa4f463e3140a3f626c73f7966d689270d89b2c",
+      "size": 6956,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+      "sha": "64e66b8abd496d2e450c08110e40607e90b3fe13",
+      "size": 51302,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+      "sha": "687eea8297caa298581aa06c40ca40ef7b8a58bc",
+      "size": 624,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+      "sha": "6ac81b06b7a3ef916d677953084ae225504a77bc",
+      "size": 152039,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+      "sha": "1dbf05140d07fa014f18a5630acc0613d8058e52",
+      "size": 1231,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+      "sha": "f1af17db4e83b1c40152577eca4a575ab63a1ca7",
+      "size": 8862,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+      "sha": "0a185ab6ed0c2dd9b383a403c56c909bbab8b9a1",
+      "size": 14795,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
+      "sha": "14ef488865f3ae6150776220ebbcf4788f89066a",
+      "size": 83612,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+      "sha": "c20f3bf14720d34247e8e1302dc3c40f7b832099",
+      "size": 1269,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+      "sha": "ac60252262534e7b87523fd04d252f085b38bec0",
+      "size": 7328,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+      "sha": "424b8ba8d1f9ebb22ba72cdd174c8a2ade0ecf89",
+      "size": 6382,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+      "sha": "2bddce29214882eb9fdf2be8a50ed5bdd0c69dfc",
+      "size": 1248,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+      "sha": "8a8c18ba2d5caa7e60a365e77ae0d1b872141bb0",
+      "size": 880,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+      "sha": "5c42706a0d53c5e8b96818d9c29a292d1504f720",
+      "size": 2608,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+      "sha": "853c341c87feb51e10d757aea28b4185ae4c2731",
+      "size": 3507,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+      "sha": "da835ee82d5cc31be9fa9792512930f7ae3fb5ce",
+      "size": 7507,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+      "sha": "87ad2658fa51cb4c172f82d0fdf33a492a750eca",
+      "size": 23313,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+      "sha": "9e86f1b2be0d431cd3c250ddeaf4efabdbcb088b",
+      "size": 1367,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+      "sha": "d0be42e757f3cce533c1c80770239f0097d3de6b",
+      "size": 242277,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+      "sha": "8821dd183caf9c8c3b809e0e2d9e0df56c4e9ed9",
+      "size": 26148,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+      "sha": "ca2575c753be78cdaa96de56b3ff8770173c324d",
+      "size": 25279,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+      "sha": "dd079e603f5770176212776a1d565b108875cf64",
+      "size": 535,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+      "sha": "3dd6cf625a740398c2a4dc8abbe18e25e0ac5e9f",
+      "size": 5712,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+      "sha": "f1041e34ef365926f5670b896f5bb23e553ac36d",
+      "size": 4010,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+      "sha": "9c5b7a633411c2313ce839f748e4623bb0a70efe",
+      "size": 171367,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
+      "sha": "0f13678d80a762375223f060e23b56c7b2eac89e",
+      "size": 4646,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+      "sha": "a6de9d2733d3f0eea12ae87b24122495df1f0928",
+      "size": 1963,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+      "sha": "10e978b661fc291cbeea9ab0c248601cf216f96d",
+      "size": 2515,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
+      "sha": "4248bf7a39c793c9f319bae7d09f92983efe5368",
+      "size": 2856,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+      "sha": "56497467120b52b742756379959d4b2536be6df7",
+      "size": 1344,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/mce/mc.xsd",
+      "sha": "ef725457cf39116672e285d021be69b7ad022574",
+      "size": 3127,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/microsoft/wml-2010.xsd",
+      "sha": "f65f777730d82162f4248f03c703b1b85fda5fe2",
+      "size": 26549,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/microsoft/wml-2012.xsd",
+      "sha": "6b00755a9a8733f0fb171a47b25d0d7b4c70dee8",
+      "size": 3745,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/microsoft/wml-2018.xsd",
+      "sha": "f321d333a5e6ef98cbdfeeeaa334923e4cfc8a6c",
+      "size": 901,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/microsoft/wml-cex-2018.xsd",
+      "sha": "364c6a9b8df6e252bb5ae39e2ca031fcbfc4e8a5",
+      "size": 1778,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/microsoft/wml-cid-2016.xsd",
+      "sha": "fed9d15b7f504e14ac82793d79db2d7ad83d56ed",
+      "size": 1002,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+      "sha": "680cf15400cd57ce2bf17a58ecd29caa0d8a8422",
+      "size": 600,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/schemas/microsoft/wml-symex-2015.xsd",
+      "sha": "89ada90837b2db3f3d453212ae426520acedbbea",
+      "size": 745,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/soffice.py",
+      "sha": "c7f7e3289fdff196399fd6f3d6668b9aa68eec87",
+      "size": 5301,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/unpack.py",
+      "sha": "00152533ac0fa95109f74253ac6a475401fa6afe",
+      "size": 4052,
+      "mode": "100755"
+    },
+    {
+      "path": "xlsx/scripts/office/validate.py",
+      "sha": "03b01f6e3ba40e1408d0bd16d587154fa9798a87",
+      "size": 3668,
+      "mode": "100755"
+    },
+    {
+      "path": "xlsx/scripts/office/validators/__init__.py",
+      "sha": "db092ece7e21de98f87bd81471578259a1bc642f",
+      "size": 336,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/validators/base.py",
+      "sha": "db4a06a2291abf80bd9b000b6ff3b7f012e6dd2f",
+      "size": 32651,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/validators/docx.py",
+      "sha": "fec405e694790259824feebb95061f56a705621c",
+      "size": 16376,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/validators/pptx.py",
+      "sha": "09842aa99866fe270ecfeec6f7993495e1865f2b",
+      "size": 9824,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/office/validators/redlining.py",
+      "sha": "71c81b6bf4cacda322db32c87df7b2301c469933",
+      "size": 8918,
+      "mode": "100644"
+    },
+    {
+      "path": "xlsx/scripts/recalc.py",
+      "sha": "f472e9a5d04583dc14869f36aa4252a533639ad6",
+      "size": 5782,
+      "mode": "100755"
+    }
+  ],
+  "rootLicense": {
+    "path": "LICENSE",
+    "sha": "b92d7062bc207a15cf2fee3d04280fec730c8440",
+    "size": 1075
+  },
+  "notes": [
+    "The source pdf-processing/SKILL.md refers to a proprietary LICENSE.txt, but that folder has no LICENSE.txt in the selected source tree.",
+    "Nine other folders retain Anthropic proprietary licenses; those terms prohibit copying and retention outside the Services. Review applicable agreements before using or sharing."
+  ]
+}

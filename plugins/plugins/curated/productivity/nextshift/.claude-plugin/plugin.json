@@ -1,0 +1,15 @@
+{
+  "name": "nextshift",
+  "displayName": "nextshift",
+  "version": "0.1.1",
+  "description": "Hand over between Claude Code sessions like a shift change: a small state file in your repo, a resume briefing at session start, and checkpoints before limits, compaction or exit.",
+  "author": {
+    "name": "Unthinkable (Florian Gresak)",
+    "url": "https://unthinkable-epq.pages.dev"
+  },
+  "homepage": "https://github.com/NoxDuo/nextshift",
+  "repository": "https://github.com/NoxDuo/nextshift",
+  "license": "MIT",
+  "network": { "hosts": [] },
+  "keywords": ["handoff", "resume", "session", "state", "long-running", "autonomous", "checkpoint", "usage-limits"]
+}
