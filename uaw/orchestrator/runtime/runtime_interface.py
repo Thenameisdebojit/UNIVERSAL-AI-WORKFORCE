@@ -1,0 +1,16 @@
+from abc import ABC, abstractmethod
+from uaw.orchestrator.models import ExecutionRequest, ExecutionResult
+
+
+class AgentRuntime(ABC):
+    """Async contract for future isolated adapters; no production adapter is registered in Phase 4.1."""
+    @abstractmethod
+    async def validate(self, request: ExecutionRequest) -> bool: ...
+    @abstractmethod
+    async def prepare(self, request: ExecutionRequest) -> None: ...
+    @abstractmethod
+    async def execute(self, request: ExecutionRequest) -> ExecutionResult: ...
+    @abstractmethod
+    async def collect_result(self, request: ExecutionRequest) -> ExecutionResult: ...
+    @abstractmethod
+    async def terminate(self, request: ExecutionRequest) -> None: ...

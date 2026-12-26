@@ -1,0 +1,7 @@
+{
+  "status": "unavailable",
+  "checked_at": "2026-12-20T21:11:06.654542+00:00",
+  "error": "RuntimeError: Catalogue fetch skipped by --offline",
+  "results": [],
+  "counts": {}
+}

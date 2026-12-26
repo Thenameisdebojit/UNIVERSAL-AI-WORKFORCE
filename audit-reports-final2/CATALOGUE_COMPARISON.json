@@ -1,0 +1,37 @@
+{
+  "status": "unavailable",
+  "checked_at": "2026-12-20T21:13:18.282882+00:00",
+  "catalogue_version": {
+    "schemaVersion": "1.2.0",
+    "generatedAt": "2026-12-20T04:49:41Z",
+    "sha256": "bdf8aa590d19b3c5729462f889d07003fb2d22015d47c75e6d25169a932e269c",
+    "count": 2176,
+    "counts": {
+      "agents": 424,
+      "commands": 288,
+      "mcps": 200,
+      "settings": 90,
+      "hooks": 66,
+      "skills": 1036,
+      "loops": 18,
+      "mods": 54
+    },
+    "source": "https://www.aitmpl.com/api/v1/version.json"
+  },
+  "snapshot_date": "2026-12-20T04:49:41Z",
+  "categories": {
+    "agents": 424,
+    "commands": 288,
+    "mcps": 200,
+    "settings": 90,
+    "hooks": 66,
+    "skills": 1036,
+    "loops": 18,
+    "mods": 54
+  },
+  "official_count": 2176,
+  "error": "Only version metadata was inspected. The full catalogue body was not fetched, so component-level comparison was not completed.",
+  "results": [],
+  "counts": {},
+  "comparison_completed": false
+}
